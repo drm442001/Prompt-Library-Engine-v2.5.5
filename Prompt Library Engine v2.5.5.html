@@ -37,11 +37,15 @@
 .mgs-lib-root .mgs-lib-chip{font-size:.72rem;background:var(--panel);border:1px solid var(--line2);border-radius:var(--mgs-lib-radius-pill);padding:.22rem .6rem;color:var(--ink2)}
 .mgs-lib-root .mgs-lib-chip b{color:var(--mgs-lib-color-14)}
 .tabs-hidden{display:none !important}
-.mgs-lib-root .mgs-lib-sticky-header{position:sticky;top:0;z-index:100;background:var(--bg);background-color:#0f1220;box-shadow:var(--mgs-lib-shadow-sticky);margin:0 0 1rem;padding:.45rem 0 .7rem}
+.mgs-lib-root .mgs-lib-sticky-header{position:sticky;top:0;z-index:100;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.35rem .65rem;background:var(--bg);background-color:#0f1220;box-shadow:var(--mgs-lib-shadow-sticky);margin:0 0 1rem;padding:.45rem 0 .7rem}
 .mgs-lib-root .mgs-lib-sticky-header:not(.tabs-hidden){animation:mgs-lib-tabs-in .22s ease-out}
 @keyframes mgs-lib-tabs-in{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
-.mgs-lib-root .mgs-lib-selected-prompt-name{font-weight:800;font-size:1rem;line-height:1.35;padding:8px 16px;background:var(--bg);text-align:center;overflow-wrap:anywhere}
-.mgs-lib-root .mgs-lib-sticky-header .mgs-lib-tabbar{margin:0}
+.mgs-lib-root .mgs-lib-selected-prompt-name{flex:0 0 100%;font-weight:800;font-size:1rem;line-height:1.35;padding:8px 16px;background:var(--bg);text-align:center;overflow-wrap:anywhere}
+.mgs-lib-root .mgs-lib-sticky-header .mgs-lib-tabbar{flex:0 1 auto;margin:0}
+.mgs-lib-root .mgs-lib-sticky-prompt-controls{display:flex;flex:0 1 auto;align-items:center;justify-content:center;gap:.35rem;min-width:0}
+.mgs-lib-root .mgs-lib-sticky-prompt-controls label{font-size:.76rem;font-weight:700;color:var(--dim);white-space:nowrap}
+.mgs-lib-root .mgs-lib-sticky-prompt-controls select{width:auto;min-width:170px;max-width:min(34vw,320px);min-height:44px;padding:.45rem .6rem;font-size:.86rem}
+.mgs-lib-root .mgs-lib-sticky-prompt-controls .mgs-lib-btn{min-height:44px;padding:.45rem .65rem;white-space:nowrap}
 .mgs-lib-root .mgs-lib-tabbar{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin:0 0 1rem}
 .mgs-lib-root .mgs-lib-tab{display:inline-flex;align-items:center;gap:.45rem;background:var(--mgs-lib-color-15);border:1px solid var(--line2);
   border-radius:var(--mgs-lib-radius-pill);padding:.5rem 1rem;font-size:.86rem;font-weight:650;color:var(--ink2);cursor:pointer;min-height:44px}
@@ -209,7 +213,7 @@
 @media (max-width:1366px){.mgs-lib-root{padding:1.2rem .8rem 5rem}.mgs-lib-root .mgs-lib-layout{grid-template-columns:240px minmax(0,1fr)}}
 @media (max-width:1024px){.mgs-lib-root{padding:1.1rem .75rem 5rem}.mgs-lib-root .mgs-lib-layout{grid-template-columns:220px minmax(0,1fr);gap:.7rem}.mgs-lib-root .mgs-lib-card,.mgs-lib-root .mgs-lib-lane{padding:.9rem}}
 @media (max-width:768px){.mgs-lib-root .mgs-lib-layout{grid-template-columns:1fr}.mgs-lib-root .mgs-lib-listwrap{position:static;max-width:100%}.mgs-lib-root .mgs-lib-plist{max-height:38vh}.mgs-lib-root .mgs-lib-cardhead{flex-direction:column;align-items:flex-start}.mgs-lib-root .mgs-lib-sectop:not(.section-header){flex-direction:column;align-items:flex-start}.mgs-lib-root .section-header-buttons{width:100%;margin-left:0;justify-content:flex-end}.mgs-lib-root .mgs-lib-btnrow{width:100%}.mgs-lib-root .mgs-lib-toolbar{width:100%}}
-@media (max-width:480px){.mgs-lib-root{padding:1rem .6rem 5rem;}.mgs-lib-root header.mgs-lib-hd h1{font-size:1.3rem}.mgs-lib-root header.mgs-lib-hd p{font-size:.8rem}.mgs-lib-root .mgs-lib-tab{flex:1 1 48%;font-size:.78rem;min-height:42px}.mgs-lib-root .mgs-lib-card,.mgs-lib-root .mgs-lib-lane,.mgs-lib-root .mgs-lib-sec,.mgs-lib-root .mgs-lib-field,.mgs-lib-root .mgs-lib-slot,.mgs-lib-root .mgs-lib-listwrap,.mgs-lib-root .mgs-lib-uploader{max-width:100%;overflow-wrap:anywhere}.mgs-lib-root .mgs-lib-cbtn{white-space:normal;word-break:break-word;flex:1 1 100%;justify-content:center;min-height:44px}.mgs-lib-root .mgs-lib-btn{flex:1 1 auto;min-width:0;white-space:normal;word-break:break-word}.mgs-lib-root .mgs-lib-libpill{max-width:100%;flex-wrap:wrap}.mgs-lib-root .mgs-lib-menu-list{min-width:180px;max-width:calc(100vw - 16px);left:0;right:auto}.mgs-lib-root textarea,.mgs-lib-root input[type="text"],.mgs-lib-root select{max-width:100%;font-size:16px}.mgs-lib-root .mgs-lib-var select,.mgs-lib-root .mgs-lib-var input{max-width:100%}.mgs-lib-root .mgs-lib-val{max-width:100%;overflow-wrap:anywhere;word-break:break-word}}
+@media (max-width:480px){.mgs-lib-root .mgs-lib-sticky-header{gap:.3rem;padding:.35rem 0 .5rem}.mgs-lib-root .mgs-lib-sticky-header .mgs-lib-tab{flex:0 1 auto;padding:.45rem .6rem;font-size:.72rem}.mgs-lib-root .mgs-lib-sticky-prompt-controls{flex:1 1 100%;gap:.25rem}.mgs-lib-root .mgs-lib-sticky-prompt-controls label{display:none}.mgs-lib-root .mgs-lib-sticky-prompt-controls select{flex:1 1 130px;min-width:120px;max-width:none}.mgs-lib-root .mgs-lib-sticky-prompt-controls .mgs-lib-btn{padding:.4rem .5rem;font-size:.72rem}.mgs-lib-root{padding:1rem .6rem 5rem;}.mgs-lib-root header.mgs-lib-hd h1{font-size:1.3rem}.mgs-lib-root header.mgs-lib-hd p{font-size:.8rem}.mgs-lib-root .mgs-lib-tab{flex:1 1 48%;font-size:.78rem;min-height:42px}.mgs-lib-root .mgs-lib-card,.mgs-lib-root .mgs-lib-lane,.mgs-lib-root .mgs-lib-sec,.mgs-lib-root .mgs-lib-field,.mgs-lib-root .mgs-lib-slot,.mgs-lib-root .mgs-lib-listwrap,.mgs-lib-root .mgs-lib-uploader{max-width:100%;overflow-wrap:anywhere}.mgs-lib-root .mgs-lib-cbtn{white-space:normal;word-break:break-word;flex:1 1 100%;justify-content:center;min-height:44px}.mgs-lib-root .mgs-lib-btn{flex:1 1 auto;min-width:0;white-space:normal;word-break:break-word}.mgs-lib-root .mgs-lib-libpill{max-width:100%;flex-wrap:wrap}.mgs-lib-root .mgs-lib-menu-list{min-width:180px;max-width:calc(100vw - 16px);left:0;right:auto}.mgs-lib-root textarea,.mgs-lib-root input[type="text"],.mgs-lib-root select{max-width:100%;font-size:16px}.mgs-lib-root .mgs-lib-var select,.mgs-lib-root .mgs-lib-var input{max-width:100%}.mgs-lib-root .mgs-lib-val{max-width:100%;overflow-wrap:anywhere;word-break:break-word}}
 @media (max-width:360px){.mgs-lib-root{padding:.8rem .5rem 5rem;}.mgs-lib-root header.mgs-lib-hd h1{font-size:1.2rem}.mgs-lib-root .mgs-lib-tab{flex:1 1 100%;font-size:.8rem}.mgs-lib-root .mgs-lib-card,.mgs-lib-root .mgs-lib-lane{padding:.75rem;border-radius:var(--mgs-lib-radius-xl)}.mgs-lib-root .mgs-lib-sec,.mgs-lib-root .mgs-lib-field{padding:.6rem}.mgs-lib-root .mgs-lib-cbtn{font-size:.75rem;padding:.5rem .6rem;flex:1 1 100%}.mgs-lib-root .mgs-lib-btn{font-size:.78rem;padding:.5rem .7rem}.mgs-lib-root .mgs-lib-menu-list{min-width:160px;max-width:calc(100vw - 12px);font-size:.78rem}.mgs-lib-root .mgs-lib-listwrap{padding:.5rem}.mgs-lib-root .mgs-lib-plist{max-height:32vh}.mgs-lib-root .mgs-lib-count{font-size:.7rem}.mgs-lib-root .mgs-lib-val{font-size:.84rem}.mgs-lib-root .mgs-lib-lab{font-size:.7rem}}
 @media (max-width:560px){.mgs-lib-root{padding:.9rem .55rem 5rem;}.mgs-lib-root header.mgs-lib-hd h1{font-size:1.28rem}
   .mgs-lib-root .mgs-lib-tab{flex:1 1 44%;justify-content:center;font-size:.8rem}
@@ -236,6 +240,7 @@
   <div class="mgs-lib-sticky-header tabs-hidden" id="tab-container" aria-hidden="true">
     <div class="mgs-lib-selected-prompt-name" id="selectedPromptName" aria-live="polite" aria-atomic="true">No Prompt Selected</div>
     <div class="mgs-lib-tabbar" id="tabbar" role="tablist" aria-label="Engine workspaces"></div>
+    <div class="mgs-lib-sticky-prompt-controls" id="stickyPromptControls" aria-label="Prompt navigation"></div>
   </div>
 
   <div class="mgs-lib-notice" id="notice" role="status" aria-live="polite"></div>
@@ -1507,7 +1512,7 @@ var PLX = (function () {
   var PAY = {}, PID2KEY = {}, LASTBTN = null, TMAP = {};
   var DOM_CACHE = Object.create(null);
   var STATIC_DOM_IDS = [
-    'app', 'statusline', 'selectedPromptName', 'tab-container', 'tabbar', 'notice', 'panel-library',
+    'app', 'statusline', 'selectedPromptName', 'tab-container', 'tabbar', 'stickyPromptControls', 'notice', 'panel-library',
     'panel-image', 'panel-publisher', 'dropzone', 'fileInput', 'browseBtn', 'templateBtn', 'sampleBtn',
     'clearBtn', 'pasteArea', 'pasteName', 'pasteBtn', 'libbar', 'search', 'clearSearchBtn', 'plist',
     'count', 'libbody', 'imagebody', 'pubbody', 'toast'
@@ -2204,6 +2209,7 @@ var PLX = (function () {
     if (!bar) return;
     var L = lib(), p = selectedPrompt();
     syncSelectedPromptName(p);
+    renderStickyPromptControls(L, p);
     var signature = [S.tab, L ? L.id : '', L ? L.prompts.length : 0, p ? p.errCount : 0].join('|');
     if (signature === TABBAR_SIGNATURE && bar.childElementCount === TABS.length) return;
     var html = [];
@@ -2215,6 +2221,21 @@ var PLX = (function () {
     });
     bar.innerHTML = html.join('');
     TABBAR_SIGNATURE = signature;
+  }
+  function renderStickyPromptControls(L, p) {
+    var controls = el('stickyPromptControls');
+    if (!controls) return;
+    if (!L || !p) { controls.innerHTML = ''; return; }
+    var selectedIndex = L.prompts.indexOf(p), html = [];
+    html.push('<label for="stickyPromptSelector">Selected prompt</label>');
+    html.push('<select id="stickyPromptSelector" aria-label="Select the active prompt">');
+    L.prompts.forEach(function (prompt) {
+      html.push('<option value="' + escA(prompt.uid) + '"' + (prompt.uid === p.uid ? ' selected' : '') + '>#' + escT(prompt.num) + ' · ' + escT(prompt.fields.title || '(untitled)') + '</option>');
+    });
+    html.push('</select>');
+    html.push('<button type="button" class="mgs-lib-btn" data-action="publisher-prev" aria-label="Previous prompt"' + (selectedIndex <= 0 ? ' disabled aria-disabled="true"' : '') + '>← Previous</button>');
+    html.push('<button type="button" class="mgs-lib-btn" data-action="publisher-next" aria-label="Next prompt"' + (selectedIndex >= L.prompts.length - 1 ? ' disabled aria-disabled="true"' : '') + '>Next →</button>');
+    controls.innerHTML = html.join('');
   }
   function setTab(id) {
     if (S.tab === id) return;
@@ -3291,20 +3312,6 @@ var PLX = (function () {
     var metadataStatus = validatePublisherMetadata(p, publisherSlugIndex);
     var selectedCategory = publisherCategory(publisherCategoryValue(p));
     var blocked = C.blockPublishOnRoleError && (role === 'conflict' || role === 'reversed');
-    var selectedPromptIndex = L.prompts.indexOf(p);
-    out.push('<div class="mgs-lib-toolbar" style="justify-content:space-between;align-items:flex-end">');
-    out.push('<div class="mgs-lib-image-prompt-picker"><label class="mgs-lib-lab" for="publisherPromptSelector">Selected prompt</label>');
-    out.push('<select id="publisherPromptSelector" class="mgs-lib-prompt-selector" data-action="publisher-selectprompt" aria-label="Select the active Blog Publisher prompt">');
-    L.prompts.forEach(function (optionPrompt) {
-      out.push('<option value="' + escA(optionPrompt.uid) + '"' + (optionPrompt.uid === p.uid ? ' selected' : '') + '>#' + escT(optionPrompt.num) + ' · ' + escT(optionPrompt.fields.title || '(untitled)') + '</option>');
-    });
-    out.push('</select></div>');
-    out.push('<div class="mgs-lib-btnrow">' +
-      '<button type="button" class="mgs-lib-btn" data-action="publisher-prev" aria-label="Previous prompt"' + (selectedPromptIndex <= 0 ? ' disabled aria-disabled="true"' : '') + '>← Previous</button>' +
-      '<button type="button" class="mgs-lib-btn" data-action="publisher-next" aria-label="Next prompt"' + (selectedPromptIndex >= L.prompts.length - 1 ? ' disabled aria-disabled="true"' : '') + '>Next →</button>' +
-      '</div>');
-    out.push('<div><span class="mgs-lib-lab">Publishing · Prompt Library Engine v' + escT(PLX.VERSION) + ' · Enterprise Production</span><h2 class="mgs-lib-cardtitle" style="margin-top:.2rem">#' + escT(p.num) + ' · ' + escT(publisherTitleValue(p) || '(untitled)') + '</h2>' +
-      '<div class="mgs-lib-kv"><span>Full Body source: <b>Sections 6 + 7 + 9</b></span><span>Section 3 <b>never</b> included</span><span>mode: <b>' + escT(currentMode(p)) + '</b></span></div></div>');
     if (blocked) out.push('<div class="mgs-lib-issue mgs-lib-error"><b>ERROR</b> · ' + escT(role === 'reversed' ? 'Before/After roles look reversed.' : 'Both image slots claim the same role.') + ' Copying is blocked until the Image Studio pair is correct (configurable).</div>');
 
     out.push('<div class="mgs-lib-lane"><h3>Blogger field mapping</h3><div class="mgs-lib-fields">');
@@ -3407,7 +3414,6 @@ var PLX = (function () {
     scope.addEventListener('change', function (event) {
       var node = event.target;
       if (!node) return;
-      if (node.id === 'publisherPromptSelector') { selectPrompt(node.value); return; }
       if (node.matches && node.matches('textarea[data-action="ovr"]')) {
         var p = selectedPrompt(); if (p) commitPublisherField(node, p);
         return;
@@ -3676,6 +3682,7 @@ var PLX = (function () {
   }
   document.addEventListener('change', function (e) {
     var n = e.target;
+    if (n && n.id === 'stickyPromptSelector') { selectPrompt(n.value); return; }
     if (n.dataset && n.dataset.action === 'preset') {
       S.preset = n.value; LS.set(C.lsPresetKey, n.value);
       S.dirty = { library: true, image: true, publisher: true }; touchAll(); render(); return;
