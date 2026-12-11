@@ -1422,68 +1422,6 @@ var PLX = (function () {
     return is;
   }
 
-  /* SEO validation is deliberately warning-only and never blocks export. */
-  function validateSEO(p, supplied) {
-    p = p || { fields: {} };
-    var f = p.fields || {};
-    var s = supplied || p.seo || {};
-    var warnings = [];
-    function warn(code, field, message) {
-      warnings.push({ level: 'warn', code: code, field: field, msg: message });
-    }
-    function text(value) { return String(value == null ? '' : value).trim(); }
-    function jsonValue(value) {
-      if (value && typeof value === 'object') return value;
-      if (!text(value)) return null;
-      try { return JSON.parse(value); } catch (e) { return false; }
-    }
-
-    var title = text(s.title || f.title);
-    if (!title) warn('SEO_TITLE_EMPTY', 'title', 'SEO title is empty.');
-    else if (title.length < 50 || title.length > 60) warn('SEO_TITLE_LENGTH', 'title', 'SEO title should be 50-60 characters; found ' + title.length + '.');
-
-    var description = text(s.metaDescription || s.description || f.search);
-    if (!description) warn('SEO_META_EMPTY', 'metaDescription', 'Meta description is empty.');
-    else if (description.length < CFG.searchMin || description.length > CFG.searchMax) {
-      warn('SEO_META_LENGTH', 'metaDescription', 'Meta description should be ' + CFG.searchMin + '-' + CFG.searchMax + ' characters; found ' + description.length + '.');
-    }
-
-    var faq = jsonValue(s.faqJsonLd || s.faq || '');
-    if (!faq) warn('SEO_FAQ_JSONLD_EMPTY', 'faqJsonLd', 'FAQ JSON-LD is missing.');
-    else if (faq === false || faq['@type'] !== 'FAQPage' || !Array.isArray(faq.mainEntity)) {
-      warn('SEO_FAQ_JSONLD_INVALID', 'faqJsonLd', 'FAQ JSON-LD must contain @type FAQPage and a mainEntity array.');
-    }
-
-    var breadcrumb = jsonValue(s.breadcrumbJsonLd || s.breadcrumb || '');
-    if (!breadcrumb) warn('SEO_BREADCRUMB_JSONLD_EMPTY', 'breadcrumbJsonLd', 'Breadcrumb JSON-LD is missing.');
-    else if (breadcrumb === false || breadcrumb['@type'] !== 'BreadcrumbList' || !Array.isArray(breadcrumb.itemListElement)) {
-      warn('SEO_BREADCRUMB_JSONLD_INVALID', 'breadcrumbJsonLd', 'Breadcrumb JSON-LD must contain @type BreadcrumbList and an itemListElement array.');
-    }
-
-    var alt = text(s.imageAlt || s.alt || f.altThumb || f.altBefore || f.altAfter);
-    if (!alt) warn('SEO_IMAGE_ALT_EMPTY', 'imageAlt', 'Image alt text is empty.');
-    else if (alt.length > CFG.altMax) warn('SEO_IMAGE_ALT_LONG', 'imageAlt', 'Image alt text exceeds ' + CFG.altMax + ' characters.');
-
-    var canonical = text(s.canonicalUrl || s.canonical);
-    if (!canonical) warn('SEO_CANONICAL_EMPTY', 'canonicalUrl', 'Canonical URL is missing.');
-    else if (!/^https?:\/\/[^\s]+$/i.test(canonical)) warn('SEO_CANONICAL_INVALID', 'canonicalUrl', 'Canonical URL must be an absolute HTTP or HTTPS URL.');
-
-    var og = s.ogTags || s.openGraph || {};
-    if (typeof og === 'string') {
-      og = {
-        'og:title': /property=["']og:title["']/i.test(og),
-        'og:description': /property=["']og:description["']/i.test(og),
-        'og:image': /property=["']og:image["']/i.test(og),
-        'og:url': /property=["']og:url["']/i.test(og)
-      };
-    }
-    ['og:title', 'og:description', 'og:image', 'og:url'].forEach(function (key) {
-      if (!og || !og[key]) warn('SEO_OG_MISSING', key, 'Open Graph tag ' + key + ' is missing.');
-    });
-
-    return warnings;
-  }
-
   /* Responsive audit is read-only: it measures rendered UI and reports only. */
   function responsiveLayoutAudit(root, widths) {
     root = root || document.querySelector('.mgs-lib-root');
@@ -1535,7 +1473,7 @@ var PLX = (function () {
     extractStep4: extractStep4, analyzeCustomization: analyzeCustomization, applyValues: applyValues,
     countIn: countIn, shortTitle: shortTitle, sanitizeFileName: sanitizeFileName, filenames: filenames,
     APPROVED_LABELS: VALIDATION_LABEL_WHITELIST, APPROVED_CATEGORIES: VALIDATION_CATEGORY_WHITELIST,
-    detectRole: detectRole, derive: derive, validate: validate, validatePromptFields: validatePromptFields, validateSEO: validateSEO, responsiveLayoutAudit: responsiveLayoutAudit, thumbnailAltFromTitle: thumbnailAltFromTitle,
+    detectRole: detectRole, derive: derive, validate: validate, validatePromptFields: validatePromptFields, responsiveLayoutAudit: responsiveLayoutAudit, thumbnailAltFromTitle: thumbnailAltFromTitle,
     extractFeatures: extractFeatures, cleanTitle: cleanTitle, cleanInline: cleanInline,
     stripBullets: stripBullets, normSection: normSection, PRESET_NAMES: PRESET_NAMES, THUMB_TEMPLATES: THUMB_TEMPLATES,
     PROTECTION: PROTECTION, escT: escT, escA: escA, attr: attr, escRe: escRe, jsSafe: jsSafe, trim: trim,
@@ -1564,7 +1502,6 @@ var PLX = (function () {
     slugManual: {},  /* libId|num -> true when the Publisher slug was manually chosen */
     images: {},      /* libId|num -> { before:{}, after:{}, thumb:{} } */
     mode: 'original',/* 'original' | 'customized' */
-    universalExportMode: 'public',
     rev: 0
   };
   var PAY = {}, PID2KEY = {}, LASTBTN = null, TMAP = {};
@@ -1579,13 +1516,6 @@ var PLX = (function () {
   var TABBAR_SIGNATURE = null, LIBBAR_SIGNATURE = null, STATUSLINE_SIGNATURE = null;
   var PREVIEW_RENDER_TOKEN = 0, PREVIEW_TASK_ID = null, PREVIEW_TASK_KIND = '';
   var LAZY_PREVIEW_PROMPT_LIMIT = 80, LAZY_PREVIEW_SOURCE_LIMIT = 500000;
-  function localISODate() {
-    var date = new Date();
-    return date.getFullYear() + '-' + ('0' + (date.getMonth() + 1)).slice(-2) + '-' + ('0' + date.getDate()).slice(-2);
-  }
-  var SEO_STORAGE_KEY = C.lsNamespace + '.seo-generator';
-  var SEO_SETTINGS = { siteBaseUrl: '', publishDate: localISODate(), imageUrl: '' };
-  var SEO_PROMPT_STATE = Object.create(null);
   var BOOTED = false;
 
   function cacheDomRefs() {
@@ -1625,19 +1555,6 @@ var PLX = (function () {
     if (v && PLX.THUMB_TEMPLATES[v]) { S.preset = v; LS.set(C.lsPresetKey, v); }
     else if (!v) { S.preset = 'premium_dark'; }
   }
-  function loadSEOSettings() {
-    var raw = LS.get(SEO_STORAGE_KEY), saved;
-    if (!raw) return;
-    try { saved = JSON.parse(raw); } catch (e) { return; }
-    if (!saved || typeof saved !== 'object') return;
-    if (typeof saved.siteBaseUrl === 'string') SEO_SETTINGS.siteBaseUrl = saved.siteBaseUrl;
-    if (typeof saved.publishDate === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(saved.publishDate)) SEO_SETTINGS.publishDate = saved.publishDate;
-    if (typeof saved.imageUrl === 'string') SEO_SETTINGS.imageUrl = saved.imageUrl;
-  }
-  function saveSEOSettings() {
-    try { LS.set(SEO_STORAGE_KEY, JSON.stringify(SEO_SETTINGS)); } catch (e) { }
-  }
-
   /* ---------------- toast + clipboard ---------------- */
   var toastT, copySeq = 0;
   function toast(msg, bad) {
@@ -2528,7 +2445,7 @@ var PLX = (function () {
       var key = pkey(p);
       cleanupImageState(S.images[key]);
       delete S.images[key]; delete S.custom[key]; delete S.customMode[key];
-      delete S.overrides[key]; delete S.slugManual[key]; delete PAY[key]; delete SEO_PROMPT_STATE[key];
+      delete S.overrides[key]; delete S.slugManual[key]; delete PAY[key];
     });
   }
   function removeLib(id) {
@@ -2543,7 +2460,7 @@ var PLX = (function () {
     cancelLazyPreview();
     Object.keys(S.images).forEach(function (key) { cleanupImageState(S.images[key]); });
     S.libs = []; S.byId = {}; S.activeLib = null; S.selected = null;
-    S.custom = {}; S.customMode = {}; S.overrides = {}; S.slugManual = {}; S.images = {}; PAY = {}; SEO_PROMPT_STATE = Object.create(null);
+    S.custom = {}; S.customMode = {}; S.overrides = {}; S.slugManual = {}; S.images = {}; PAY = {};
     LIBRARY_LIST_STATE = { signature: null, selectedUid: null, buttons: Object.create(null) };
     TABBAR_SIGNATURE = null; LIBBAR_SIGNATURE = null; LASTBTN = null;
     if (typeof MENU_STATE !== 'undefined') MENU_STATE.menus = [];
@@ -3148,299 +3065,6 @@ var PLX = (function () {
     var ovr = overridesFor(p);
     return trim(ovr.permalink !== undefined ? ovr.permalink : (p.fields.permalink || payload(p, 'copyPermalink') || ''));
   }
-  function seoPromptState(p) {
-    var key = pkey(p);
-    if (!SEO_PROMPT_STATE[key]) SEO_PROMPT_STATE[key] = { faqJsonLd: '', output: '' };
-    return SEO_PROMPT_STATE[key];
-  }
-  function normalizeSEOBaseURL(value) {
-    var raw = trim(value), parsed;
-    if (!raw || /[\u0000-\u001f\u007f]/.test(raw)) return '';
-    try { parsed = new URL(raw); } catch (e) { return ''; }
-    if ((parsed.protocol !== 'http:' && parsed.protocol !== 'https:') || !parsed.hostname || parsed.username || parsed.password || parsed.search || parsed.hash) return '';
-    return parsed.origin + parsed.pathname.replace(/\/+$/g, '');
-  }
-  function normalizeSEOImageURL(value) {
-    var raw = trim(value), parsed;
-    if (!raw) return '';
-    if (/[\u0000-\u001f\u007f]/.test(raw)) return null;
-    try { parsed = new URL(raw); } catch (e) { return null; }
-    if (parsed.protocol !== 'https:' || !parsed.hostname || parsed.username || parsed.password) return null;
-    return parsed.href;
-  }
-  function seoDateParts(value) {
-    var match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(value || ''));
-    if (!match) return null;
-    var year = Number(match[1]), month = Number(match[2]), day = Number(match[3]);
-    var date = new Date(Date.UTC(year, month - 1, day));
-    if (date.getUTCFullYear() !== year || date.getUTCMonth() + 1 !== month || date.getUTCDate() !== day) return null;
-    return { year: match[1], month: match[2], day: match[3] };
-  }
-  function generateSEOAlt(title) {
-    title = trim(title);
-    if (!title) return '';
-    var value = trim(PLX.thumbnailAltFromTitle(title, ''));
-    if (value.length > C.altMax) value = value.slice(0, C.altMax).replace(/\s+\S*$/g, '').replace(/\s+$/g, '');
-    return value;
-  }
-  function schemaTypeMatches(node, wanted) {
-    if (!node || typeof node !== 'object') return false;
-    var types = node['@type'];
-    if (!Array.isArray(types)) types = [types];
-    for (var i = 0; i < types.length; i++) {
-      var value = String(types[i] || '').replace(/\/+$/g, '');
-      if (value === wanted || value.slice(-(wanted.length + 1)) === '/' + wanted || value.slice(-(wanted.length + 1)) === '#' + wanted) return true;
-    }
-    return false;
-  }
-  function hasSchemaOrgContext(context) {
-    if (Array.isArray(context)) {
-      for (var i = 0; i < context.length; i++) if (hasSchemaOrgContext(context[i])) return true;
-      return false;
-    }
-    if (typeof context === 'string') return /^https?:\/\/schema\.org\/?$/i.test(context);
-    if (context && typeof context === 'object') return /^https?:\/\/schema\.org\/?$/i.test(String(context['@vocab'] || ''));
-    return false;
-  }
-  function jsonLDNodes(data) {
-    if (Array.isArray(data)) return data;
-    if (data && Array.isArray(data['@graph'])) return data['@graph'];
-    return data ? [data] : [];
-  }
-  function validateSEOJSONLD(input) {
-    var data = input, errors = [];
-    if (typeof input === 'string') {
-      if (!trim(input)) return { valid: false, errors: ['JSON-LD is empty.'], data: null };
-      try { data = JSON.parse(input); } catch (e) { return { valid: false, errors: ['JSON-LD is not valid JSON.'], data: null }; }
-    }
-    if (!data || typeof data !== 'object') return { valid: false, errors: ['JSON-LD must be a JSON object or array of typed objects.'], data: null };
-    var nodes = jsonLDNodes(data);
-    if (!nodes.length) errors.push('JSON-LD must contain at least one typed schema node.');
-    var rootContext = Array.isArray(data) ? null : data['@context'];
-    if (!Array.isArray(data) && !hasSchemaOrgContext(rootContext)) errors.push('JSON-LD @context must identify https://schema.org.');
-    nodes.forEach(function (node, index) {
-      if (!node || typeof node !== 'object' || Array.isArray(node) || !node['@type']) errors.push('JSON-LD node ' + (index + 1) + ' must have an @type.');
-      if (!hasSchemaOrgContext(node && node['@context']) && !hasSchemaOrgContext(rootContext)) errors.push('JSON-LD node ' + (index + 1) + ' is missing a Schema.org context.');
-    });
-    return { valid: errors.length === 0, errors: errors, data: data };
-  }
-  function findFAQNode(data) {
-    if (schemaTypeMatches(data, 'FAQPage')) return data;
-    var nodes = jsonLDNodes(data);
-    for (var i = 0; i < nodes.length; i++) if (schemaTypeMatches(nodes[i], 'FAQPage')) return nodes[i];
-    return null;
-  }
-  function validateFAQSchema(input) {
-    if (input == null || (typeof input === 'string' && !trim(input))) return { valid: true, optional: true, errors: [], data: null, faq: null };
-    var jsonResult = validateSEOJSONLD(input), errors = jsonResult.errors.slice(), faq = jsonResult.valid ? findFAQNode(jsonResult.data) : null;
-    if (jsonResult.valid && !faq) errors.push('FAQ JSON-LD must contain an @type FAQPage node.');
-    if (faq) {
-      if (!Array.isArray(faq.mainEntity) || !faq.mainEntity.length) errors.push('FAQPage mainEntity must contain at least one Question.');
-      else faq.mainEntity.forEach(function (question, index) {
-        if (!schemaTypeMatches(question, 'Question')) errors.push('FAQ item ' + (index + 1) + ' must have @type Question.');
-        if (!trim(question && question.name)) errors.push('FAQ item ' + (index + 1) + ' must include a Question name.');
-        var answers = question && question.acceptedAnswer;
-        if (!Array.isArray(answers)) answers = answers ? [answers] : [];
-        if (!answers.length) errors.push('FAQ item ' + (index + 1) + ' must include an accepted Answer.');
-        else answers.forEach(function (answer, answerIndex) {
-          if (!schemaTypeMatches(answer, 'Answer')) errors.push('FAQ item ' + (index + 1) + ', answer ' + (answerIndex + 1) + ' must have @type Answer.');
-          if (!trim(answer && answer.text)) errors.push('FAQ item ' + (index + 1) + ', answer ' + (answerIndex + 1) + ' must include answer text.');
-        });
-      });
-    }
-    return { valid: errors.length === 0, optional: false, errors: errors, data: jsonResult.data, faq: faq };
-  }
-  function removeSchemaContext(node, id) {
-    var clone = {};
-    Object.keys(node || {}).forEach(function (key) { if (key !== '@context') clone[key] = node[key]; });
-    if (id && !clone['@id']) clone['@id'] = id;
-    return clone;
-  }
-  function safeJSONLDText(value) {
-    return JSON.stringify(value, null, 2).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
-  }
-  function generateSEOMetadata(p, supplied) {
-    supplied = supplied || {};
-    if (!p) return { valid: false, errors: ['Select a prompt first.'], warnings: [], html: '', canonicalUrl: '', ogUrl: '', twitterUrl: '', alt: '', description: '', jsonLd: null, jsonLdText: '' };
-    var promptSEO = seoPromptState(p);
-    var baseInput = supplied.siteBaseUrl !== undefined ? supplied.siteBaseUrl : (supplied.baseUrl !== undefined ? supplied.baseUrl : SEO_SETTINGS.siteBaseUrl);
-    var dateInput = supplied.publishDate !== undefined ? supplied.publishDate : (supplied.date !== undefined ? supplied.date : SEO_SETTINGS.publishDate);
-    var imageInput = supplied.imageUrl !== undefined ? supplied.imageUrl : SEO_SETTINGS.imageUrl;
-    var faqInput = supplied.faqJsonLd !== undefined ? supplied.faqJsonLd : promptSEO.faqJsonLd;
-    var descriptionInput = supplied.metaDescription !== undefined ? supplied.metaDescription : (supplied.description !== undefined ? supplied.description : publisherSearchValue(p));
-    var base = normalizeSEOBaseURL(baseInput), date = seoDateParts(dateInput);
-    var title = trim(String(publisherTitleValue(p) || '').replace(/\s+/g, ' '));
-    var slug = publisherSlugValue(p);
-    if (!slug && !S.slugManual[pkey(p)]) slug = uniquePublisherSlug(p, publisherTitleSlug(title));
-    var description = trim(String(descriptionInput || '').replace(/\s+/g, ' '));
-    var alt = generateSEOAlt(title), errors = [], warnings = [];
-    var imageUrl = normalizeSEOImageURL(imageInput);
-    var faqValidation = validateFAQSchema(faqInput);
-    if (!base) errors.push('Enter a valid Blogger site URL using HTTP or HTTPS, without a query or fragment.');
-    if (!date) errors.push('Choose a valid Blogger publication date.');
-    if (!slug || !publisherSlugIsCanonical(slug)) errors.push('A canonical lowercase Blogger permalink is required.');
-    else if (slugUsedByOtherPublisherPrompt(p, slug, buildPublisherSlugIndex(lib()))) errors.push('The Blogger permalink is already used by another prompt; choose a unique slug before exporting SEO metadata.');
-    if (!title) errors.push('Prompt Title is required for SEO metadata.');
-    if (!description) errors.push('Meta Description is required.');
-    else if (description.length < C.searchMin || description.length > C.searchMax) errors.push('Meta Description must be ' + C.searchMin + '–' + C.searchMax + ' characters; found ' + description.length + '.');
-    if (trim(imageInput) && imageUrl === null) errors.push('Image URL must be an absolute HTTPS URL.');
-    if (!faqValidation.valid) faqValidation.errors.forEach(function (message) { errors.push(message); });
-    var canonicalUrl = base && date && slug && publisherSlugIsCanonical(slug) ? base + '/' + date.year + '/' + date.month + '/' + slug + '.html' : '';
-    var blogURL = canonicalUrl ? new URL(canonicalUrl) : null;
-    var breadcrumb = canonicalUrl ? {
-      '@type': 'BreadcrumbList',
-      '@id': canonicalUrl + '#breadcrumb',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: blogURL.hostname, item: base },
-        { '@type': 'ListItem', position: 2, name: title, item: canonicalUrl }
-      ]
-    } : null;
-    var article = canonicalUrl ? {
-      '@type': 'BlogPosting',
-      '@id': canonicalUrl + '#blogposting',
-      mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
-      headline: title,
-      description: description,
-      url: canonicalUrl,
-      datePublished: date ? date.year + '-' + date.month + '-' + date.day : undefined,
-      image: imageUrl || undefined,
-      articleSection: publisherCategoryValue(p) || undefined
-    } : null;
-    var graph = [];
-    if (article) graph.push(article);
-    if (breadcrumb) graph.push(breadcrumb);
-    if (faqValidation.valid && faqValidation.faq) graph.push(removeSchemaContext(faqValidation.faq, canonicalUrl ? canonicalUrl + '#faq' : ''));
-    var jsonLd = graph.length ? { '@context': 'https://schema.org', '@graph': graph } : null;
-    var jsonLdText = jsonLd ? safeJSONLDText(jsonLd) : '';
-    var generatedJSONLDValidation = jsonLd ? validateSEOJSONLD(jsonLdText) : { valid: false, errors: ['Generated JSON-LD is missing.'] };
-    if (!generatedJSONLDValidation.valid) generatedJSONLDValidation.errors.forEach(function (message) { errors.push('Generated ' + message); });
-    var seoWarnings = PLX.validateSEO(p, {
-      title: title,
-      metaDescription: description,
-      faqJsonLd: faqValidation.valid && faqValidation.faq ? JSON.stringify(faqValidation.data) : '',
-      breadcrumbJsonLd: breadcrumb || '',
-      imageAlt: alt,
-      canonicalUrl: canonicalUrl,
-      ogTags: { 'og:title': !!title, 'og:description': !!description, 'og:image': !!imageUrl, 'og:url': !!canonicalUrl }
-    });
-    seoWarnings.forEach(function (warning) {
-      if (warning.code === 'SEO_FAQ_JSONLD_EMPTY' || warning.code === 'SEO_BREADCRUMB_JSONLD_EMPTY' ||
-          warning.code === 'SEO_TITLE_EMPTY' || warning.code === 'SEO_META_EMPTY' || warning.code === 'SEO_META_LENGTH' ||
-          warning.code === 'SEO_CANONICAL_EMPTY' || warning.code === 'SEO_CANONICAL_INVALID' || warning.code === 'SEO_FAQ_JSONLD_INVALID') return;
-      warnings.push(warning);
-    });
-    var valid = errors.length === 0, html = '';
-    if (valid) {
-      var tags = [], seen = Object.create(null);
-      function pushTag(key, value) { if (seen[key]) return; seen[key] = true; tags.push(value); }
-      pushTag('canonical', '<link rel="canonical" href="' + escA(canonicalUrl) + '" />');
-      pushTag('description', '<meta name="description" content="' + escA(description) + '" />');
-      pushTag('og:type', '<meta property="og:type" content="article" />');
-      pushTag('og:title', '<meta property="og:title" content="' + escA(title) + '" />');
-      pushTag('og:description', '<meta property="og:description" content="' + escA(description) + '" />');
-      pushTag('og:url', '<meta property="og:url" content="' + escA(canonicalUrl) + '" />');
-      if (imageUrl) {
-        pushTag('og:image', '<meta property="og:image" content="' + escA(imageUrl) + '" />');
-        pushTag('og:image:alt', '<meta property="og:image:alt" content="' + escA(alt) + '" />');
-      }
-      pushTag('twitter:card', '<meta name="twitter:card" content="' + (imageUrl ? 'summary_large_image' : 'summary') + '" />');
-      pushTag('twitter:title', '<meta name="twitter:title" content="' + escA(title) + '" />');
-      pushTag('twitter:description', '<meta name="twitter:description" content="' + escA(description) + '" />');
-      pushTag('twitter:url', '<meta name="twitter:url" content="' + escA(canonicalUrl) + '" />');
-      if (imageUrl) {
-        pushTag('twitter:image', '<meta name="twitter:image" content="' + escA(imageUrl) + '" />');
-        pushTag('twitter:image:alt', '<meta name="twitter:image:alt" content="' + escA(alt) + '" />');
-      }
-      pushTag('jsonld', '<script type="application/ld+json">' + jsonLdText + '<' + '/script>');
-      html = '<!-- MGS SEO metadata: replace the previous MGS-generated block to avoid duplicate tags. -->\n' + tags.join('\n');
-    }
-    return {
-      valid: valid, errors: errors, warnings: warnings, title: title, slug: slug,
-      siteBaseUrl: base, publishDate: date ? date.year + '-' + date.month + '-' + date.day : '',
-      canonicalUrl: canonicalUrl, ogUrl: canonicalUrl, twitterUrl: canonicalUrl,
-      imageUrl: imageUrl || '', alt: alt, description: description,
-      descriptionLength: description.length, descriptionValid: !!description && description.length >= C.searchMin && description.length <= C.searchMax,
-      faqValid: faqValidation.valid, faqErrors: faqValidation.errors,
-      jsonLd: jsonLd, jsonLdText: jsonLdText, jsonLdValid: generatedJSONLDValidation.valid,
-      html: html
-    };
-  }
-  function seoGeneratorStatus(result) {
-    if (!result) return 'SEO metadata has not been generated.';
-    var messages = result.errors.slice();
-    if (result.warnings.length) messages = messages.concat(result.warnings.map(function (warning) { return warning.msg; }));
-    if (!messages.length) return 'SEO metadata is valid and ready for Blogger.';
-    return (result.valid ? 'Ready with warnings: ' : 'Not ready: ') + messages.join(' ');
-  }
-  function seoGeneratorPanelHTML(p, result) {
-    var state = seoPromptState(p), output = state.output || '';
-    if (!result.valid) { state.output = ''; output = ''; }
-    var descriptionClass = result.descriptionValid ? 'mgs-lib-info' : 'mgs-lib-error';
-    var statusClass = result.valid ? (result.warnings.length ? 'mgs-lib-warn' : 'mgs-lib-info') : 'mgs-lib-error';
-    return '<div class="mgs-lib-sec" id="seoGeneratorPanel">' +
-      '<div class="mgs-lib-sectop"><span class="mgs-lib-lab">Blogger SEO Generator <em>canonical · Open Graph · Twitter Card · JSON-LD</em></span></div>' +
-      '<p class="mgs-lib-mini">Blogger post URLs use /YYYY/MM/permalink.html. Set your blog URL and publication date; generated tags are emitted once, with one combined JSON-LD graph.</p>' +
-      '<div class="mgs-lib-fields">' +
-      '<label class="mgs-lib-field"><span class="mgs-lib-field-title">Blogger site URL</span><input type="url" data-action="seo-setting" data-seo-field="siteBaseUrl" value="' + escA(SEO_SETTINGS.siteBaseUrl) + '" placeholder="https://www.example.com" aria-label="Blogger site URL" /></label>' +
-      '<label class="mgs-lib-field"><span class="mgs-lib-field-title">Publication date</span><input type="date" data-action="seo-setting" data-seo-field="publishDate" value="' + escA(SEO_SETTINGS.publishDate) + '" aria-label="Blogger publication date" /></label>' +
-      '<label class="mgs-lib-field"><span class="mgs-lib-field-title">Social image URL (optional)</span><input type="url" data-action="seo-setting" data-seo-field="imageUrl" value="' + escA(SEO_SETTINGS.imageUrl) + '" placeholder="https://www.example.com/image.jpg" aria-label="Social image URL" /></label>' +
-      '<label class="mgs-lib-field"><span class="mgs-lib-field-title">Auto ALT from Prompt Title</span><textarea id="seoGeneratedAlt" rows="2" readonly aria-label="Generated image alternative text">' + escT(result.alt) + '</textarea></label>' +
-      '<div id="seoDescriptionValidation" class="mgs-lib-issue ' + descriptionClass + '" role="status">Meta Description: ' + result.descriptionLength + ' / ' + C.searchMin + '–' + C.searchMax + ' characters.</div>' +
-      '<label class="mgs-lib-field"><span class="mgs-lib-field-title">FAQ JSON-LD (optional; paste JSON, not a script tag)</span><textarea rows="5" data-action="seo-setting" data-seo-field="faqJsonLd" aria-label="FAQ JSON-LD">' + escT(state.faqJsonLd || '') + '</textarea></label>' +
-      '<div id="seoGeneratorStatus" class="mgs-lib-issue ' + statusClass + '" role="status" aria-live="polite">' + escT(seoGeneratorStatus(result)) + '</div>' +
-      '<div class="mgs-lib-btnrow"><button type="button" class="mgs-lib-btn mgs-lib-main" data-action="generate-seo-metadata">Generate Blogger Metadata</button>' +
-      '<button type="button" class="mgs-lib-btn" data-action="copy-seo-metadata"' + (!output ? ' disabled' : '') + '>Copy SEO Metadata</button>' +
-      '<button type="button" class="mgs-lib-btn" data-action="download-seo-metadata"' + (!output ? ' disabled' : '') + '>Download SEO Metadata</button></div>' +
-      '<label class="mgs-lib-field"><span class="mgs-lib-field-title">Blogger-safe metadata snippet</span><textarea id="seoMetadataOutput" rows="14" readonly aria-label="Generated Blogger SEO metadata">' + escT(output) + '</textarea></label>' +
-      '</div></div>';
-  }
-  function refreshSEOGeneratorPanel(p, result) {
-    if (!p) return;
-    var state = seoPromptState(p);
-    result = result || generateSEOMetadata(p);
-    if (!result.valid) state.output = '';
-    var status = document.getElementById('seoGeneratorStatus');
-    var description = document.getElementById('seoDescriptionValidation');
-    var alt = document.getElementById('seoGeneratedAlt');
-    var output = document.getElementById('seoMetadataOutput');
-    var copyButton = document.querySelector('#seoGeneratorPanel [data-action="copy-seo-metadata"]');
-    var downloadButton = document.querySelector('#seoGeneratorPanel [data-action="download-seo-metadata"]');
-    if (status) { status.className = 'mgs-lib-issue ' + (result.valid ? (result.warnings.length ? 'mgs-lib-warn' : 'mgs-lib-info') : 'mgs-lib-error'); status.textContent = seoGeneratorStatus(result); }
-    if (description) { description.className = 'mgs-lib-issue ' + (result.descriptionValid ? 'mgs-lib-info' : 'mgs-lib-error'); description.textContent = 'Meta Description: ' + result.descriptionLength + ' / ' + C.searchMin + '–' + C.searchMax + ' characters.'; }
-    if (alt && alt.value !== result.alt) alt.value = result.alt;
-    if (output && output.value !== state.output) output.value = state.output;
-    if (copyButton) copyButton.disabled = !state.output;
-    if (downloadButton) downloadButton.disabled = !state.output;
-  }
-  function updateSEOGeneratorField(p, field, value) {
-    if (!p || !field) return;
-    value = String(value == null ? '' : value);
-    var changed = false;
-    if (field === 'faqJsonLd') {
-      var state = seoPromptState(p);
-      if (state.faqJsonLd !== value) { state.faqJsonLd = value; state.output = ''; changed = true; }
-    } else if (field === 'siteBaseUrl' || field === 'publishDate' || field === 'imageUrl') {
-      if (SEO_SETTINGS[field] !== value) {
-        SEO_SETTINGS[field] = value;
-        Object.keys(SEO_PROMPT_STATE).forEach(function (key) { SEO_PROMPT_STATE[key].output = ''; });
-        saveSEOSettings(); changed = true;
-      }
-    }
-    if (changed) refreshSEOGeneratorPanel(p);
-  }
-  function generateSEOForUI(p) {
-    var result = generateSEOMetadata(p), state = seoPromptState(p);
-    state.output = result.valid ? result.html : '';
-    refreshSEOGeneratorPanel(p, result);
-    return result;
-  }
-  function invalidateSEOGeneratorOutput(p) {
-    if (!p) return;
-    var state = SEO_PROMPT_STATE[pkey(p)];
-    if (state) state.output = '';
-    var selected = selectedPrompt();
-    if (selected && pkey(selected) === pkey(p)) refreshSEOGeneratorPanel(p);
-  }
   function publisherCategory(value) {
     var text = trim(value).toLowerCase();
     for (var i = 0; i < MGS_CATEGORY_WHITELIST.length; i++) {
@@ -3496,7 +3120,6 @@ var PLX = (function () {
     S.overrides[k].category = category;
     S.overrides[k].labels = normalizePublisherLabels(publisherLabelsValue(p), category);
     touch(p);
-    invalidateSEOGeneratorOutput(p);
     S.dirty.publisher = true; S.dirty.library = true;
   }
   function publisherSlugIsCanonical(value) {
@@ -3617,21 +3240,11 @@ var PLX = (function () {
     });
     return { valid: errors.length === 0, errors: errors, labelErrors: labelErrors, title: title, category: category, labels: normalized, permalink: slug, search: search };
   }
-  function validatePublisherLibraryMetadata(L, slugIndex) {
-    var invalid = null, prompts = L && L.prompts || [];
-    for (var i = 0; i < prompts.length; i++) {
-      var rawSlug = publisherSlugValue(prompts[i]);
-      if (!slugIndex && rawSlug && publisherSlugIsCanonical(rawSlug)) slugIndex = buildPublisherSlugIndex(L);
-      var status = validatePublisherMetadata(prompts[i], slugIndex, rawSlug);
-      if (!status.valid) { invalid = { prompt: prompts[i], errors: status.errors }; break; }
-    }
-    return { valid: !invalid, invalid: invalid };
-  }
   function metadataStatusHTML(status) {
     if (status.valid) return '<b>Ready to publish.</b> Required metadata is trimmed, approved, and unique.';
     return '<b>Metadata needs attention:</b><br>' + status.errors.map(function (message) { return escT(message); }).join('<br>');
   }
-  function refreshPublisherMetadataStatus(p, status, libraryStatus, slugIndex) {
+  function refreshPublisherMetadataStatus(p, status, slugIndex) {
     if (!p) return;
     var L = lib(), scope = el('pubbody');
     if (!slugIndex) {
@@ -3639,26 +3252,11 @@ var PLX = (function () {
       if (currentSlug && publisherSlugIsCanonical(currentSlug)) slugIndex = buildPublisherSlugIndex(L);
     }
     status = status || validatePublisherMetadata(p, slugIndex);
-    libraryStatus = libraryStatus || validatePublisherLibraryMetadata(L, slugIndex);
     var node = scope && scope.querySelector('#publisherMetadataValidation');
     if (node) {
       node.className = 'mgs-lib-issue ' + (status.valid ? 'mgs-lib-info' : 'mgs-lib-error');
       node.innerHTML = metadataStatusHTML(status);
     }
-    var postButton = scope && scope.querySelector('[data-action="downloadpost"]');
-    var libraryButton = scope && scope.querySelector('[data-action="downloadlibrary"]');
-    var universalButton = scope && scope.querySelector('[data-action="downloaduniversal"]');
-    if (postButton) {
-      postButton.disabled = !status.valid;
-      postButton.setAttribute('aria-disabled', String(!status.valid));
-      postButton.title = status.valid ? '' : 'Complete the required Publisher metadata before exporting.';
-    }
-    [libraryButton, universalButton].forEach(function (button) {
-      if (!button) return;
-      button.disabled = !libraryStatus.valid;
-      button.setAttribute('aria-disabled', String(!libraryStatus.valid));
-      button.title = libraryStatus.valid ? '' : 'Complete approved metadata for every prompt before exporting.';
-    });
     var imageRole = slotStatus(imgState(p));
     var imageBlocked = C.blockPublishOnRoleError && (imageRole === 'conflict' || imageRole === 'reversed');
     var labelsBlocked = !status.category || status.labelErrors.length > 0;
@@ -3691,18 +3289,22 @@ var PLX = (function () {
     var publisherSlugIndex = buildPublisherSlugIndex(L);
     var ovr = overridesFor(p), out = [], st = imgState(p), role = slotStatus(st);
     var metadataStatus = validatePublisherMetadata(p, publisherSlugIndex);
-    var libraryMetadataStatus = validatePublisherLibraryMetadata(L, publisherSlugIndex);
     var selectedCategory = publisherCategory(publisherCategoryValue(p));
     var blocked = C.blockPublishOnRoleError && (role === 'conflict' || role === 'reversed');
+    var selectedPromptIndex = L.prompts.indexOf(p);
     out.push('<div class="mgs-lib-toolbar" style="justify-content:space-between;align-items:flex-end">');
+    out.push('<div class="mgs-lib-image-prompt-picker"><label class="mgs-lib-lab" for="publisherPromptSelector">Selected prompt</label>');
+    out.push('<select id="publisherPromptSelector" class="mgs-lib-prompt-selector" data-action="publisher-selectprompt" aria-label="Select the active Blog Publisher prompt">');
+    L.prompts.forEach(function (optionPrompt) {
+      out.push('<option value="' + escA(optionPrompt.uid) + '"' + (optionPrompt.uid === p.uid ? ' selected' : '') + '>#' + escT(optionPrompt.num) + ' · ' + escT(optionPrompt.fields.title || '(untitled)') + '</option>');
+    });
+    out.push('</select></div>');
+    out.push('<div class="mgs-lib-btnrow">' +
+      '<button type="button" class="mgs-lib-btn" data-action="publisher-prev" aria-label="Previous prompt"' + (selectedPromptIndex <= 0 ? ' disabled aria-disabled="true"' : '') + '>← Previous</button>' +
+      '<button type="button" class="mgs-lib-btn" data-action="publisher-next" aria-label="Next prompt"' + (selectedPromptIndex >= L.prompts.length - 1 ? ' disabled aria-disabled="true"' : '') + '>Next →</button>' +
+      '</div>');
     out.push('<div><span class="mgs-lib-lab">Publishing · Prompt Library Engine v' + escT(PLX.VERSION) + ' · Enterprise Production</span><h2 class="mgs-lib-cardtitle" style="margin-top:.2rem">#' + escT(p.num) + ' · ' + escT(publisherTitleValue(p) || '(untitled)') + '</h2>' +
       '<div class="mgs-lib-kv"><span>Full Body source: <b>Sections 6 + 7 + 9</b></span><span>Section 3 <b>never</b> included</span><span>mode: <b>' + escT(currentMode(p)) + '</b></span></div></div>');
-    out.push('<div class="mgs-lib-btnrow">' +
-      '<button type="button" class="mgs-lib-btn mgs-lib-main btn-copy-prompt" data-action="copy" data-prompt="copyFullBody"' + (blocked ? ' data-blocked="1"' : '') + '>Copy Full Body</button>' +
-      '<button type="button" class="mgs-lib-btn" data-action="downloadpost"' + (!metadataStatus.valid ? ' disabled aria-disabled="true" title="Complete the required Publisher metadata before exporting."' : '') + '>Download post HTML</button>' +
-      '<button type="button" class="mgs-lib-btn" data-action="downloadlibrary"' + (!libraryMetadataStatus.valid ? ' disabled aria-disabled="true" title="Complete approved metadata for every prompt before exporting."' : '') + '>Download library HTML</button>' +
-      '<button type="button" class="mgs-lib-btn mgs-lib-spec" data-action="downloaduniversal"' + (!libraryMetadataStatus.valid ? ' disabled aria-disabled="true" title="Complete approved metadata for every prompt before exporting."' : '') + '>Download Universal Card JSON</button>' +
-      '</div></div>');
     if (blocked) out.push('<div class="mgs-lib-issue mgs-lib-error"><b>ERROR</b> · ' + escT(role === 'reversed' ? 'Before/After roles look reversed.' : 'Both image slots claim the same role.') + ' Copying is blocked until the Image Studio pair is correct (configurable).</div>');
 
     out.push('<div class="mgs-lib-lane"><h3>Blogger field mapping</h3><div class="mgs-lib-fields">');
@@ -3713,7 +3315,7 @@ var PLX = (function () {
       { key: 'altThumb', label: 'Thumbnail Alt', sec: 'Section 4', copyKey: 'copyThumbAlt', btnLabel: 'Copy Thumbnail Alt', rows: 2 },
       { key: 'altBefore', label: 'Before Alt', sec: 'Section 5', copyKey: 'copyBeforeAlt', btnLabel: 'Copy Before Alt', rows: 2 },
       { key: 'altAfter', label: 'After Alt', sec: 'Section 5', copyKey: 'copyAfterAlt', btnLabel: 'Copy After Alt', rows: 2 },
-      { key: '__body', label: 'Prompt + Negative + How To Use', sec: 'Sections 6 + 7 + 9', copyKey: 'copyFullBody', btnLabel: 'Copy Full Body', rows: 14, isBody: true },
+      { key: '__body', label: 'Prompt + Negative + How To Use', sec: 'Sections 6 + 7 + 9', rows: 14, isBody: true },
       { key: 'labels', label: 'Labels', sec: 'Section 11', copyKey: 'copyLabels', btnLabel: 'Copy Labels', rows: 2 },
       { key: 'permalink', label: 'Permalink', sec: 'Section 12', copyKey: 'copyPermalink', btnLabel: 'Copy Permalink', rows: 2 },
       { key: 'search', label: 'Search Description', sec: 'Section 13', copyKey: 'copySearchDesc', btnLabel: 'Copy Search Description', rows: 2 }
@@ -3747,8 +3349,8 @@ var PLX = (function () {
       else out.push('<span class="mgs-lib-field-title">' + escT(row.label) + '</span>');
       out.push('<span class="mgs-lib-src" data-base-label="' + escA(baseLabel) + '">' + escT(currentLabel) + '</span></div>');
       var copyBlocked = blocked || (key === 'title' && !publisherTitleValue(p));
-      out.push('<div class="section-header-buttons"><button type="button" class="mgs-lib-cbtn btn-copy-prompt" data-action="copy" data-prompt="' + row.copyKey + '"' + (copyBlocked ? ' data-blocked="1"' : '') + '>' + escT(row.btnLabel) + '</button>');
-      if (row.isBody) out.push('<button type="button" class="mgs-lib-cbtn btn-copy-prompt" data-action="copybodytext" data-prompt="copyFullBody">Copy from this box</button>');
+      out.push('<div class="section-header-buttons">');
+      if (!row.isBody) out.push('<button type="button" class="mgs-lib-cbtn btn-copy-prompt" data-action="copy" data-prompt="' + row.copyKey + '"' + (copyBlocked ? ' data-blocked="1"' : '') + '>' + escT(row.btnLabel) + '</button>');
       if (edited) out.push('<button type="button" class="mgs-lib-cbtn mgs-lib-ghost" data-action="revert" data-field="' + key + '">' + (key === 'permalink' ? 'Restore auto-generated slug' : 'Revert to library value') + '</button>');
       out.push('</div></div>');
       out.push('<textarea rows="' + row.rows + '" data-action="ovr" data-field="' + key + '" aria-label="' + escA(row.label) + ' for Blogger">' + escA(val) + '</textarea>');
@@ -3759,24 +3361,7 @@ var PLX = (function () {
 
     out.push('</div></div>');
     out.push('<div id="publisherMetadataValidation" class="mgs-lib-issue ' + (metadataStatus.valid ? 'mgs-lib-info' : 'mgs-lib-error') + '" role="status" aria-live="polite">' + metadataStatusHTML(metadataStatus) + '</div>');
-    out.push('<div class="mgs-lib-kv" style="margin:.4rem 0 .8rem"><span>Library and Universal Card exports require approved metadata for every prompt in this library.</span></div>');
-
-    out.push(seoGeneratorPanelHTML(p, generateSEOMetadata(p)));
-
-    out.push('<div class="mgs-lib-sec"><div class="mgs-lib-sectop"><span class="mgs-lib-lab">Output options</span></div>');
-    out.push('<label class="mgs-lib-check" style="align-items:center"><span>Universal Card export mode</span><select id="universalExportMode" data-action="universal-export-mode" aria-label="Universal Card export mode">' +
-      '<option value="public"' + (S.universalExportMode === 'public' ? ' selected' : '') + '>PUBLIC BLOGGER</option>' +
-      '<option value="private"' + (S.universalExportMode === 'private' ? ' selected' : '') + '>PRIVATE LIBRARY</option>' +
-      '</select></label>');
-    out.push('<label class="mgs-lib-check"><input type="checkbox" data-action="cfg" data-cfg="bodyExtras"' + (C.bodyExtras === 'v2.4' ? ' checked' : '') + ' />' +
-      '<span>Include legacy extras in Full Body (Introduction, Section 8, Expected Output, Tips) — reproduces v2.4 payloads byte-for-byte</span></label>');
-    out.push('<label class="mgs-lib-check"><input type="checkbox" data-action="cfg" data-cfg="bannerStyle"' + (C.bannerStyle === 'numbered' ? ' checked' : '') + ' />' +
-      '<span>Use numbered section banners instead of NAME: labels</span></label>');
-    out.push('<label class="mgs-lib-check"><input type="checkbox" data-action="cfg" data-cfg="blockPublishOnRoleError"' + (C.blockPublishOnRoleError ? ' checked' : '') + ' />' +
-      '<span>Block copy/export while the Before/After image pair has a role error</span></label>');
-    out.push('</div>');
-
-    /* validation + SEO */
+    /* validation */
     out.push('<details class="mgs-lib-sec"><summary class="mgs-lib-sectop" style="cursor:pointer"><span class="mgs-lib-lab">Validation Center <em>ERROR / WARNING / INFO</em></span>' +
       '<span class="mgs-lib-src">' + p.errCount + ' error · ' + p.warnCount + ' warning · ' + p.diagCount + ' info</span></summary>');
     var vis = p.issues.filter(function (i) { return i.code !== 'MD_RESIDUE'; });
@@ -3807,7 +3392,7 @@ var PLX = (function () {
     out.push('</div>');
     wrap.innerHTML = out.join('');
     wirePublisherControls();
-    refreshPublisherMetadataStatus(p, metadataStatus, libraryMetadataStatus, publisherSlugIndex);
+    refreshPublisherMetadataStatus(p, metadataStatus, publisherSlugIndex);
   }
   function wirePublisherControls() {
     var scope = el('pubbody');
@@ -3815,10 +3400,6 @@ var PLX = (function () {
     scope.__plxPublisherDelegated = true;
     scope.addEventListener('input', function (event) {
       var node = event.target;
-      if (node && node.dataset && node.dataset.action === 'seo-setting') {
-        var seoPrompt = selectedPrompt(); if (seoPrompt) updateSEOGeneratorField(seoPrompt, node.dataset.seoField, node.value);
-        return;
-      }
       if (!node || !node.matches || !node.matches('textarea[data-action="ovr"]')) return;
       var p = selectedPrompt();
       if (p) setOverride(p, node.dataset.field, node.value, node);
@@ -3826,10 +3407,7 @@ var PLX = (function () {
     scope.addEventListener('change', function (event) {
       var node = event.target;
       if (!node) return;
-      if (node.dataset && node.dataset.action === 'seo-setting') {
-        var seoPrompt = selectedPrompt(); if (seoPrompt) updateSEOGeneratorField(seoPrompt, node.dataset.seoField, node.value);
-        return;
-      }
+      if (node.id === 'publisherPromptSelector') { selectPrompt(node.value); return; }
       if (node.matches && node.matches('textarea[data-action="ovr"]')) {
         var p = selectedPrompt(); if (p) commitPublisherField(node, p);
         return;
@@ -3862,18 +3440,6 @@ var PLX = (function () {
       refreshPublisherMetadataStatus(p);
     }
   }
-  function preparePublisherMetadata(p) {
-    if (!p) return;
-    var scope = el('pubbody');
-    if (scope && pkey(selectedPrompt() || {}) === pkey(p)) {
-      scope.querySelectorAll('textarea[data-action="ovr"]').forEach(function (node) {
-        if (node.dataset.field !== '__body') commitPublisherField(node, p);
-      });
-    }
-    ensurePublisherSlugs(lib());
-    syncPublisherSlugInput(p);
-    refreshPublisherMetadataStatus(p);
-  }
   function isOverrideNow(p, field) { var k = pkey(p); return !!(S.overrides[k] && S.overrides[k][field] !== undefined); }
   function chip(k, v) { return '<span class="mgs-lib-s">' + escT(k) + ': <b>' + escT(String(v)) + '</b></span>'; }
   function setOverride(p, field, value, node) {
@@ -3892,7 +3458,6 @@ var PLX = (function () {
       syncPublisherSlugInput(p);
     }
     touch(p);
-    if (field === 'title' || field === 'labels' || field === 'permalink' || field === 'search') invalidateSEOGeneratorOutput(p);
     S.dirty.publisher = true; S.dirty.library = true;
     if (field === 'title' && pkey(selectedPrompt() || {}) === k) {
       var publisherScope = el('pubbody'), publisherHeading = publisherScope && publisherScope.querySelector('.mgs-lib-cardtitle');
@@ -3918,7 +3483,7 @@ var PLX = (function () {
     } else if (!manualOverride && btn) btn.parentNode.removeChild(btn);
   }
 
-  /* ---------------- export (fixes the v2.4 empty-article defect) ---------------- */
+  /* ---------------- download helper (used by the template download) ---------------- */
   function download(name, content, type) {
     var blob = new Blob([content], { type: type || 'text/plain;charset=utf-8' });
     var a = document.createElement('a');
@@ -3926,422 +3491,6 @@ var PLX = (function () {
     document.body.appendChild(a); a.click();
     setTimeout(function () { try { URL.revokeObjectURL(a.href); } catch (e) { } document.body.removeChild(a); }, 1200);
   }
-  /*
-   * Blogger export sanitizer. Remove markup-only spacing and normalize
-   * repeated line breaks without dropping user-authored text. The explicitly
-   * protected elements below are left wholly untouched; this keeps code
-   * samples, JSON-LD/FAQ schema, and embedded application code intact.
-   */
-  function sanitizeBloggerHTML(html) {
-    var source = String(html == null ? '' : html);
-    var isDocument = /^\s*(?:<!doctype\b|<html(?:\s|>))/i.test(source);
-    var parsed = new DOMParser().parseFromString(source, 'text/html');
-    var root = isDocument ? parsed.documentElement : parsed.body;
-    var protectedTags = { PRE: true, CODE: true, TEXTAREA: true, SCRIPT: true, STYLE: true };
-    var emptyWrapperTags = { P: true, DIV: true, SPAN: true };
-    var softBreakTags = { BR: true, WBR: true };
-    var visibleVoidTags = {
-      IMG: true, INPUT: true, HR: true, IFRAME: true, EMBED: true, OBJECT: true,
-      VIDEO: true, AUDIO: true, CANVAS: true, SVG: true, MATH: true
-    };
-    var blockTags = {
-      ADDRESS: true, ARTICLE: true, ASIDE: true, BLOCKQUOTE: true, BODY: true,
-      CAPTION: true, DD: true, DETAILS: true, DIALOG: true, DIV: true, DL: true,
-      DT: true, FIELDSET: true, FIGCAPTION: true, FIGURE: true, FOOTER: true,
-      FORM: true, H1: true, H2: true, H3: true, H4: true, H5: true, H6: true,
-      HEADER: true, HR: true, HTML: true, LEGEND: true, LI: true, MAIN: true,
-      MENU: true, NAV: true, OL: true, P: true, PRE: true, SECTION: true,
-      SUMMARY: true, TABLE: true, TBODY: true, TD: true, TFOOT: true, TH: true,
-      THEAD: true, TR: true, UL: true
-    };
-
-    function isProtectedElement(node) {
-      return !!(node && node.nodeType === 1 && protectedTags[node.tagName]);
-    }
-    function isBlockElement(node) {
-      return !!(node && node.nodeType === 1 && blockTags[node.tagName]);
-    }
-    function nearestContentSibling(node, direction) {
-      var sibling = node[direction];
-      while (sibling) {
-        if (sibling.nodeType === 8 ||
-            (sibling.nodeType === 3 && !/\S/.test(sibling.nodeValue))) {
-          sibling = sibling[direction];
-          continue;
-        }
-        return sibling;
-      }
-      return null;
-    }
-    function betweenBlockElements(node) {
-      return isBlockElement(nearestContentSibling(node, 'previousSibling')) &&
-        isBlockElement(nearestContentSibling(node, 'nextSibling'));
-    }
-    function collapseLineBreaks(value) {
-      return String(value).replace(/\r\n?/g, '\n').replace(/\n(?:[ \t]*\n)+/g, '\n');
-    }
-    function trimTrailingBlankLines(value) {
-      return String(value).replace(/[ \t]*(?:\r?\n[ \t]*)+$/g, '');
-    }
-    function hasVisibleContent(node) {
-      if (!node) return false;
-      if (node.nodeType === 3) return /\S/.test(node.nodeValue);
-      if (node.nodeType !== 1) return false;
-      if (softBreakTags[node.tagName]) return false;
-      if (visibleVoidTags[node.tagName]) {
-        return !(node.tagName === 'INPUT' && String(node.type).toLowerCase() === 'hidden');
-      }
-      for (var child = node.firstChild; child; child = child.nextSibling) {
-        if (hasVisibleContent(child)) return true;
-      }
-      return false;
-    }
-    function clean(parent) {
-      if (!parent || parent.nodeType !== 1 || isProtectedElement(parent)) return;
-      for (var child = parent.firstChild; child;) {
-        var next = child.nextSibling;
-        if (child.nodeType === 3) {
-          if (!/\S/.test(child.nodeValue)) {
-            var before = nearestContentSibling(child, 'previousSibling');
-            var after = nearestContentSibling(child, 'nextSibling');
-            if (betweenBlockElements(child) || !before || !after || isBlockElement(before) || isBlockElement(after)) {
-              parent.removeChild(child);
-            } else {
-              /* Preserve inline word separation without retaining blank lines. */
-              child.nodeValue = ' ';
-            }
-          } else {
-            var normalizedText = collapseLineBreaks(child.nodeValue);
-            if (!nearestContentSibling(child, 'nextSibling')) {
-              normalizedText = trimTrailingBlankLines(normalizedText);
-            }
-            child.nodeValue = normalizedText;
-          }
-        } else if (child.nodeType === 1) {
-          if (!isProtectedElement(child)) clean(child);
-          if (emptyWrapperTags[child.tagName] && !hasVisibleContent(child)) {
-            parent.removeChild(child);
-          }
-        }
-        child = next;
-      }
-      var lastChild = parent.lastChild;
-      while (lastChild && lastChild.nodeType === 8) lastChild = lastChild.previousSibling;
-      if (lastChild && lastChild.nodeType === 3) {
-        lastChild.nodeValue = trimTrailingBlankLines(lastChild.nodeValue);
-      }
-    }
-
-    clean(root);
-    var result = isDocument ? '<!DOCTYPE html>' + parsed.documentElement.outerHTML : parsed.body.innerHTML;
-    /* Remove any remaining terminal blank lines without touching protected data. */
-    return trimTrailingBlankLines(result);
-  }
-  /*
-   * Blogger/XML finalization. DOM serialization has already escaped text and
-   * attributes as &amp;, &lt; and &gt;; this final guard prevents a raw CDATA
-   * terminator from breaking an XML wrapper while preserving its decoded text.
-   */
-  function bloggerXmlSafeHTML(source) {
-    return String(source == null ? '' : source).replace(/\]\]>/g, ']]&gt;');
-  }
-
-  function sectionBlockExport(label, text, copyLabel) {
-    /* Empty source sections are omitted so Blogger receives no empty containers. */
-    if (!hasText(text)) return '';
-    var parts = [];
-    parts.push('<div class="mgs-lib-sec"><div class="mgs-lib-sectop"><span class="mgs-lib-lab">' + escT(label) + '</span>');
-    if (text) parts.push('<button type="button" class="mgs-lib-cbtn" data-prompt="' + escA(text) + '">' + escT(copyLabel || 'Copy') + '</button>');
-    parts.push('</div><div class="mgs-lib-val">' + (text ? escT(text) : '<i>not available in the source file</i>') + '</div></div>');
-    return parts.join('');
-  }
-  var EXPORT_SCRIPT = [
-    '<' + 'script>(function(){',
-    'var last=null,tt,seq=0;',
-    'function rb(b){if(!b)return;var o=b.getAttribute("data-label");if(o!==null)b.textContent=o;b.classList.remove("mgs-lib-copied");}',
-    'function toastCopy(message,bad){var t=document.getElementById("toast");if(!t){t=document.createElement("div");t.id="toast";t.className="mgs-lib-toast";t.setAttribute("role","status");t.setAttribute("aria-live","polite");document.body.appendChild(t);}t.textContent=message;t.style.background=bad?"#7a2020":"#1e7d54";t.classList.add("mgs-lib-show");clearTimeout(tt);tt=setTimeout(function(){t.classList.remove("mgs-lib-show")},1600);}',
-    'function copiedMessage(b){var label=(b.getAttribute("data-label")||b.textContent||"").toLowerCase();if(/copy *negative *prompt/.test(label))return "Negative Prompt Copied";if(/copy *(?:ai *)?tools?/.test(label))return "AI Tool Copied";if(/prompt/.test(label)||/copy title/.test(label))return "Prompt Copied";return "Copied!";}',
-    'function ok(b,id){if(id!==seq)return;if(last&&last!==b)rb(last);if(b.getAttribute("data-label")===null)b.setAttribute("data-label",b.textContent);b.classList.add("mgs-lib-copied");b.textContent="Copied!";last=b;toastCopy(copiedMessage(b),false);}',
-    'function fail(id){if(id===seq)toastCopy("Copy failed — select the text and copy manually.",true);}',
-    'function fallback(x,b,id){if(id!==seq)return;if(window.clipboardData&&typeof window.clipboardData.setData==="function"){try{if(window.clipboardData.setData("Text",x)){ok(b,id);return;}}catch(e){}}',
-    'var active=document.activeElement,a=document.createElement("textarea"),copied=false;a.value=x;a.setAttribute("readonly","");a.setAttribute("aria-hidden","true");a.setAttribute("tabindex","-1");',
-    'a.style.cssText="position:fixed;left:0;top:0;width:2em;height:2em;padding:0;margin:0;border:0;outline:0;box-shadow:none;background:transparent;color:transparent;opacity:0.01;font-size:16px;pointer-events:none;";',
-    'try{(document.body||document.documentElement).appendChild(a);try{a.focus({preventScroll:true})}catch(f){a.focus()}a.select();if(a.setSelectionRange)a.setSelectionRange(0,a.value.length);if(typeof document.execCommand==="function")copied=!!document.execCommand("copy");}catch(e){copied=false;}finally{if(a.parentNode)a.parentNode.removeChild(a);if(active&&active!==a&&typeof active.focus==="function"&&document.documentElement.contains(active)){try{active.focus({preventScroll:true})}catch(f){try{active.focus()}catch(ignored){}}}}',
-    'if(copied)ok(b,id);else fail(id);}',
-    'function buttonFor(node){if(node&&node.nodeType!==1)node=node.parentNode;while(node&&node!==document){if(node.getAttribute&&node.hasAttribute("data-prompt"))return node;node=node.parentNode;}return null;}',
-    'function copy(b){var id=++seq;if(last){rb(last);last=null;}var x=b.getAttribute("data-prompt");if(x===null||x===""){toastCopy("Nothing to copy",true);return;}',
-    'function done(){ok(b,id)}function useFallback(){if(id===seq)fallback(x,b,id)}',
-    'try{var c=navigator.clipboard;if(c&&typeof c.writeText==="function"){var p=c.writeText(x);if(p&&typeof p.then==="function")p.then(done,useFallback);else useFallback();}else useFallback();}catch(e){useFallback();}}',
-    'document.addEventListener("click",function(e){var b=buttonFor(e.target);if(b)copy(b);});',
-    'var s=document.getElementById("search"),cs=[].slice.call(document.querySelectorAll(".mgs-lib-card")),c=document.getElementById("count");',
-    'if(s)s.addEventListener("input",function(){var q=s.value.trim().toLowerCase(),n=0;cs.forEach(function(x){var m=!q||x.getAttribute("data-search").indexOf(q)!==-1;x.style.display=m?"":"none";if(m)n++;});if(c)c.textContent="Showing "+n+" of "+cs.length+" prompts";});',
-    '})' + '();<' + '/script>'
-  ].join('');
-  function exportLibraryHTML(L) {
-    var css = (document.querySelector('style') || { outerHTML: '' }).outerHTML;
-    var parts = [];
-    parts.push('<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />');
-    parts.push('<title>' + escT(L.sourceName) + '</title>');
-    parts.push('<style>body{background:#0f1220;margin:0}</style>');
-    parts.push(css);
-    parts.push('</head><body style="background:#0f1220"><div class="mgs-lib-root"><header class="mgs-lib-hd"><h1>' + escT(L.sourceName) + '</h1>');
-    parts.push('<p>' + L.prompts.length + ' prompts · exported by Prompt Library Engine v' + PLX.VERSION + ' · ' + escT(tierLabel(L.tier)) + '</p></header>');
-    parts.push('<div class="mgs-lib-searchbar" style="position:sticky;top:0;background:#0f1220;padding:.5rem 0;z-index:5"><input type="text" id="search" placeholder="Search title or label..." aria-label="Search prompts" /><div class="mgs-lib-count" id="count"></div></div>');
-    var missing = 0, blocks = 0;
-    L.prompts.forEach(function (p) {
-      var set = payloads(p).original;
-      var card = [];
-      card.push('<article class="mgs-lib-card" data-search="' + escA((p.fields.title + ' ' + p.fields.labels).toLowerCase()) + '">');
-      card.push('<div class="mgs-lib-cardhead"><span class="mgs-lib-num">#' + escT(p.num) + '</span><h2 class="mgs-lib-cardtitle">' + escT(p.fields.title || '(untitled)') + '</h2></div>');
-      card.push(sectionBlockExport('Section 1 · Title', set.copyTitle, 'Copy Title'));
-      card.push(sectionBlockExport('Section 2 · Introduction', p.fields.intro, 'Copy Introduction'));
-      card.push(sectionBlockExport('Section 3 · Before Image Prompt', set.copyBeforePrompt, 'Copy Before Prompt'));
-      card.push(sectionBlockExport('Section 4 · Thumbnail Alt', set.copyThumbAlt, 'Copy Thumbnail Alt'));
-      card.push(sectionBlockExport('Section 5 · Before Alt', set.copyBeforeAlt, 'Copy Before Alt'));
-      card.push(sectionBlockExport('Section 5 · After Alt', set.copyAfterAlt, 'Copy After Alt'));
-      card.push(sectionBlockExport('Section 6 · Prompt', set.copyPrompt, 'Copy Prompt'));
-      card.push(sectionBlockExport('Section 7 · Negative Prompt', set.copyNegative, 'Copy Negative Prompt'));
-      card.push(sectionBlockExport('Section 8 · Compatible AI Tools', p.fields.tools, 'Copy Tools'));
-      card.push(sectionBlockExport('Section 9 · How To Use This Prompt', p.fields.howto, 'Copy How To Use'));
-      card.push(sectionBlockExport('Section 10 · Thumbnail Generator', set.copyThumbPrompt, 'Copy Thumbnail Prompt'));
-      card.push(sectionBlockExport('Section 11 · Labels (SEO)', set.copyLabels, 'Copy Labels'));
-      card.push(sectionBlockExport('Section 12 · Permalink', set.copyPermalink, 'Copy Permalink'));
-      card.push(sectionBlockExport('Section 13 · Search Description', set.copySearchDesc, 'Copy Search Description'));
-      card.push(sectionBlockExport('Blog Full Body (6+7+9)', set.copyFullBody, 'Copy Full Body'));
-      card.push(sectionBlockExport('Image file names', set.filenames.before + '\n' + set.filenames.after + '\n' + set.filenamesShort.thumb, 'Copy file names'));
-      card.push('</article>');
-      var html = card.join('');
-      if (/NaN/.test(html)) missing++;
-      blocks += (html.match(/class="mgs-lib-sec"/g) || []).length;
-      parts.push(html);
-    });
-    parts.push('<div class="mgs-lib-toast" id="toast"></div>');
-    parts.push(EXPORT_SCRIPT);
-    parts.push('</div></body></html>');
-    var cleanDocument = sanitizeBloggerHTML(parts.join('\n'));
-    return { doc: bloggerXmlSafeHTML(cleanDocument), secCount: blocks, nanCount: missing };
-  }
-    function postHTML(p) {
-    var set = payload(p, 'copyFullBody'), st = imgState(p);
-    var parts = [];
-    parts.push('<!-- Generated by Prompt Library Engine v' + PLX.VERSION + ' · Full Body = Sections 6 + 7 + 9 -->');
-    parts.push('<h2>' + escT(publisherTitleValue(p)) + '</h2>');
-    if (p.fields.intro) parts.push('<p>' + escT(p.fields.intro) + '</p>');
-    if (st.before || st.after) {
-      if (st.before) parts.push('<figure><img alt="' + escA(payload(p, 'copyBeforeAlt') || p.fields.title || 'Before image') + '" src="BEFORE_IMAGE_URL" />' + (st.before.name ? '' : '') + '</figure>');
-      if (st.after) parts.push('<figure><img alt="' + escA(payload(p, 'copyAfterAlt') || p.fields.title || 'After image') + '" src="AFTER_IMAGE_URL" /></figure>');
-    }
-    String(set).split('\n\n').forEach(function (blk) {
-      var head = /^(PROMPT|NEGATIVE PROMPT|HOW TO USE THIS PROMPT|[A-Z][A-Z &+]{3,}):\s*/.exec(blk);
-      if (head) { parts.push('<h3>' + escT(head[1]) + '</h3>'); blk = blk.slice(head[0].length); }
-      var lines = blk.split('\n').map(trim).filter(Boolean);
-      if (lines.length && lines.every(function (l) { return /^[-*•]/.test(l); })) {
-        parts.push('<ul>' + lines.map(function (l) { return '<li>' + escT(l.replace(/^[-*•+>]+\s*/, '')) + '</li>'; }).join('') + '</ul>');
-      } else if (blk) parts.push('<p>' + escT(blk).replace(/\n/g, '<br />') + '</p>');
-    });
-    var cleanPost = sanitizeBloggerHTML(parts.join('\n'));
-    return bloggerXmlSafeHTML(cleanPost);
-  }
-
-  /* ---------------- Universal Card v2.1 Compatibility Layer (PLE-11) - Engine only, do not modify Universal Card source ---------------- */
-  /* PLE-11: Verify Export Structure mapping Engine -> Universal Card without modifying Universal Card source */
-  function universalCardExportMode(opts) {
-    opts = opts || {};
-    var requested = opts.exportMode || opts.visibility || opts.audience;
-    if (!requested && /^(?:public|private)(?:$|[-_\s])/i.test(String(opts.mode || ''))) requested = opts.mode;
-    var normalized = String(requested || 'public').toLowerCase().replace(/[_\s]+/g, '-');
-    return normalized.indexOf('private') === 0 ? 'private' : 'public';
-  }
-  function universalCardPublicSettings(settings) {
-    var source = String(settings == null ? '' : settings);
-    var bar = '============================';
-    var marker = '\n\n' + bar + '\nBEFORE IMAGE PROMPT\n' + bar + '\n';
-    var start = source.indexOf(marker);
-    if (start < 0) return source;
-    var nextHeader = source.indexOf('\n\n' + bar + '\n', start + marker.length);
-    return nextHeader < 0 ? source.slice(0, start) : source.slice(0, start) + source.slice(nextHeader);
-  }
-  function toUniversalCard(p, opts) {
-    opts = opts || {};
-    var mode = (opts.mode === 'original' || opts.mode === 'customized') ? opts.mode : currentMode(p);
-    var exportMode = universalCardExportMode(opts);
-    var includeBeforePrompt = exportMode === 'private';
-    var set = payloads(p)[mode] || payloads(p).original;
-    var setOriginal = payloads(p).original;
-    var setCustomized = payloads(p).customized || setOriginal;
-    var d = PLX.derive(p, { mode: mode, values: valuesFor(p), preset: S.preset, suffix: p.suffix || C.defaultSuffix });
-    var dOriginal = PLX.derive(p, { mode: 'original', values: {}, preset: S.preset, suffix: p.suffix || C.defaultSuffix });
-    var dCustom = PLX.derive(p, { mode: 'customized', values: valuesFor(p), preset: S.preset, suffix: p.suffix || C.defaultSuffix });
-    var currentBeforePrompt = set.copyBeforePrompt || d.S3 || p.fields.before || '';
-    var originalBeforePrompt = setOriginal.copyBeforePrompt || dOriginal.S3 || p.fields.before || '';
-    var customizedBeforePrompt = setCustomized.copyBeforePrompt || dCustom.S3 || p.fields.before || '';
-    var allSettingsText = set.copyAllSettings || d.allSettings || '';
-    var settingsText = includeBeforePrompt ? allSettingsText : universalCardPublicSettings(allSettingsText);
-    var cardSettings = {
-      exportMode: exportMode,
-      promptMode: mode,
-      thumbnailPreset: S.preset || 'premium_dark',
-      thumbnailSize: C.thumbSize,
-      thumbnailFormat: C.thumbFormat,
-      filenameSuffix: p.suffix || C.defaultSuffix,
-      bodyExtras: C.bodyExtras,
-      bannerStyle: C.bannerStyle,
-      includeBeforePrompt: includeBeforePrompt
-    };
-    // Field mapping verified for Universal Card v2.1 expected structure
-    // Engine Field -> Universal Card Field per PLE-11 spec table
-    // Prompt Title -> Card Title, Before Prompt -> Before Prompt, Prompt -> Main Prompt, Negative -> Negative, HowTo -> HowTo, Labels/Permalink/Search -> same
-    return {
-      version: '2.1',
-      exportMode: exportMode,
-      settings: settingsText,
-      settingsData: cardSettings,
-      // Strict mapping per PLE-11 table
-      cardTitle: set.copyTitle || p.fields.title || '',
-      promptTitle: set.copyTitle || p.fields.title || '',
-      title: set.copyTitle || p.fields.title || '',
-      beforePrompt: includeBeforePrompt ? currentBeforePrompt : '',
-      mainPrompt: set.copyPrompt || d.S6 || p.fields.prompt || '',
-      prompt: set.copyPrompt || d.S6 || p.fields.prompt || '',
-      negativePrompt: set.copyNegative || d.S7 || p.fields.negative || '',
-      howToUse: set.copyHowto || d.S9 || p.fields.howto || '',
-      labels: set.copyLabels || p.fields.labels || '',
-      permalink: set.copyPermalink || p.fields.permalink || '',
-      searchDescription: set.copySearchDesc || p.fields.search || '',
-      aiToolBadge: set.copyTools || p.fields.tools || '',
-      tips: set.copyTips || p.fields.tips || '',
-      warning: (p.issues || []).filter(function (i) { return i.level === 'warn'; }).map(function (i) { return i.msg || ''; }).filter(Boolean).join('\n'),
-      rating: p.rating || p.fields.rating || '',
-      // Extended compatibility for Universal Card popup formatting
-      thumbnailPrompt: set.copyThumbPromptProtected || d.thumbWithProtection || set.copyThumbPrompt || d.thumb || '',
-      thumbnailAlt: set.copyThumbAlt || '',
-      beforeAlt: set.copyBeforeAlt || '',
-      afterAlt: set.copyAfterAlt || '',
-      fullBody: set.copyFullBody || '',
-      filenames: set.filenames || d.filenames || {},
-      filenamesShort: set.filenamesShort || d.filenamesShort || {},
-      imageSliderUrls: (function () {
-        var images = imgState(p) || {};
-        return {
-          before: safeImageURL(images.before && images.before.url),
-          after: safeImageURL(images.after && images.after.url)
-        };
-      }()),
-      mode: mode,
-      promptNumber: p.num || '',
-      sourceName: (lib() && lib().sourceName) || '',
-      // Placeholder Compatibility per PLE-11 C
-      original: {
-        promptTitle: setOriginal.copyTitle || p.fields.title || '',
-        cardTitle: setOriginal.copyTitle || p.fields.title || '',
-        beforePrompt: includeBeforePrompt ? originalBeforePrompt : '',
-        mainPrompt: setOriginal.copyPrompt || dOriginal.S6 || p.fields.prompt || '',
-        prompt: setOriginal.copyPrompt || dOriginal.S6 || p.fields.prompt || '',
-        negativePrompt: setOriginal.copyNegative || dOriginal.S7 || p.fields.negative || '',
-        howToUse: setOriginal.copyHowto || dOriginal.S9 || p.fields.howto || '',
-        // Original must preserve [] placeholders
-        hasPlaceholders: /\[[^\]]+\]/.test(setOriginal.copyPrompt || p.fields.prompt || '')
-      },
-      customized: {
-        promptTitle: setCustomized.copyTitle || p.fields.title || '',
-        cardTitle: setCustomized.copyTitle || p.fields.title || '',
-        beforePrompt: includeBeforePrompt ? customizedBeforePrompt : '',
-        mainPrompt: setCustomized.copyPrompt || dCustom.S6 || p.fields.prompt || '',
-        prompt: setCustomized.copyPrompt || dCustom.S6 || p.fields.prompt || '',
-        negativePrompt: setCustomized.copyNegative || dCustom.S7 || p.fields.negative || '',
-        howToUse: setCustomized.copyHowto || dCustom.S9 || p.fields.howto || '',
-        // Customized must be compatible with popup (no [] placeholders)
-        isCompatible: !/\[[^\]]+\]/.test(setCustomized.copyPrompt || '')
-      },
-      // Metadata Compatibility per PLE-11 D
-      metadata: {
-        title: set.copyTitle || p.fields.title || '',
-        category: (String(set.copyLabels || p.fields.labels || '').split(',')[0] || '').trim(),
-        labels: set.copyLabels || p.fields.labels || '',
-        searchDescription: set.copySearchDesc || p.fields.search || '',
-        permalink: set.copyPermalink || p.fields.permalink || ''
-      }
-    };
-  }
-  /*
-   * Universal Card v2.1 compatibility validator.
-   * This is intentionally payload-only: it does not inspect or modify any XML
-   * or Universal Card source markup.
-   */
-  function validateUniversalCardPayload(payload) {
-    var data = payload || {};
-    var cards = Array.isArray(data.cards)
-      ? data.cards
-      : (data.universalCard && Array.isArray(data.universalCard.cards) ? data.universalCard.cards : []);
-    var checks = [
-      { key: 'promptTitle', label: 'Prompt Title', required: true, type: 'string' },
-      { key: 'prompt', label: 'Prompt Text', required: true, type: 'string' },
-      { key: 'negativePrompt', label: 'Negative Prompt', required: false, type: 'string' },
-      { key: 'aiToolBadge', label: 'AI Tool Badge', required: false, type: 'string' },
-      { key: 'beforePrompt', label: 'Before Image Prompt', required: false, type: 'string' },
-      { key: 'tips', label: 'Tips', required: false, type: 'string' },
-      { key: 'warning', label: 'Warning', required: false, type: 'string' },
-      { key: 'rating', label: 'Rating', required: false, type: 'rating' },
-      { key: 'imageSliderUrls', label: 'Image Slider URLs', required: false, type: 'urls' }
-    ];
-    var results = cards.map(function (card, index) {
-      var item = { index: index, valid: true, checks: {} };
-      checks.forEach(function (check) {
-        var value = card[check.key];
-        var valid = true;
-        if (check.required && (value == null || String(value).trim() === '')) valid = false;
-        if (value != null && check.type === 'string' && typeof value !== 'string') valid = false;
-        if (value != null && check.type === 'array' && !Array.isArray(value)) valid = false;
-        if (value != null && check.type === 'rating' && typeof value !== 'string' && typeof value !== 'number') valid = false;
-        if (value != null && check.type === 'urls') {
-          valid = value && typeof value === 'object' &&
-            typeof (value.before || '') === 'string' &&
-            typeof (value.after || '') === 'string' &&
-            (!value.before || !!safeImageURL(value.before)) &&
-            (!value.after || !!safeImageURL(value.after));
-        }
-        item.checks[check.key] = { label: check.label, valid: valid, present: value != null && value !== '' };
-        if (!valid) item.valid = false;
-      });
-      return item;
-    });
-    return {
-      version: '2.1',
-      valid: data.version === '2.1' && cards.length > 0 && results.every(function (r) { return r.valid; }),
-      payloadVersionValid: data.version === '2.1',
-      cardCount: cards.length,
-      cards: results
-    };
-  }
-
-  function exportUniversalCard(L, opts) {
-    opts = opts || {};
-    var exportMode = universalCardExportMode(opts);
-    var cards = (L.prompts || []).map(function (p) { return toUniversalCard(p, opts); });
-    var data = {
-      version: '2.1',
-      exportMode: exportMode,
-      engineVersion: PLX.VERSION,
-      sourceName: L.sourceName || '',
-      tier: L.tier || '',
-      totalPrompts: cards.length,
-      exportedAt: new Date().toISOString(),
-      cards: cards,
-      // Universal Card v2.1 expected top-level structure
-      universalCard: {
-        version: '2.1',
-        exportMode: exportMode,
-        cards: cards
-      }
-    };
-    data.compatibilityValidation = validateUniversalCardPayload(data);
-    return data;
-  }
-  function exportUniversalCardJSON(L, opts) {
-    var data = exportUniversalCard(L, opts);
-    return JSON.stringify(data, null, 2);
-  }
-
 
   /* ---------------- render loop ---------------- */
   function render(opt) {
@@ -4453,6 +3602,15 @@ var PLX = (function () {
     if (!t) return;
     var a = t.dataset.action, p = selectedPrompt();
     if (a === 'switch-tab') { setTab(t.dataset.tab); return; }
+    if (a === 'publisher-prev' || a === 'publisher-next') {
+      var Lnav = lib(), currentNavPrompt = selectedPrompt();
+      if (Lnav && currentNavPrompt) {
+        var navIndex = Lnav.prompts.indexOf(currentNavPrompt), navDelta = a === 'publisher-prev' ? -1 : 1;
+        var nextPrompt = Lnav.prompts[navIndex + navDelta];
+        if (nextPrompt) selectPrompt(nextPrompt.uid);
+      }
+      return;
+    }
     if (a === 'select-prompt') { selectPrompt(t.dataset.promptUid); return; }
     if (a === 'activate-library') {
       var activeLibrary = S.byId[t.dataset.libraryId];
@@ -4489,66 +3647,6 @@ var PLX = (function () {
     }
     if (a === 'swapslots') { if (p) { var s3 = imgState(p); var tmp = s3.before; s3.before = s3.after; s3.after = tmp; S.dirty.image = true; S.dirty.publisher = true; render(); } return; }
     if (a === 'clearimages') { if (p) { var s4 = imgState(p); ['before', 'after', 'thumb'].forEach(function (k) { revokeImageURL(s4[k]); s4[k] = null; }); S.dirty.image = true; S.dirty.publisher = true; render(); } return; }
-    if (a === 'generate-seo-metadata') { if (p) generateSEOForUI(p); return; }
-    if (a === 'copy-seo-metadata') {
-      if (!p) return;
-      var seoCopyResult = generateSEOForUI(p);
-      if (seoCopyResult.valid) copyText(seoCopyResult.html, t);
-      return;
-    }
-    if (a === 'download-seo-metadata') {
-      if (!p) return;
-      var seoDownloadResult = generateSEOForUI(p);
-      if (!seoDownloadResult.valid) return;
-      var seoFileSlug = publisherSlugValue(p) || publisherSlug(publisherTitleValue(p)) || 'blogger-post';
-      download(seoFileSlug + '-seo-metadata.html', seoDownloadResult.html, 'text/html;charset=utf-8');
-      toast('SEO metadata is ready for Blogger.');
-      return;
-    }
-    if (a === 'downloadlibrary') {
-      var L = lib(); if (!L) { toast('No library', true); return; }
-      if (p) preparePublisherMetadata(p);
-      ensurePublisherSlugs(L);
-      var invalidLibraryMetadata = validatePublisherLibraryMetadata(L).invalid;
-      if (invalidLibraryMetadata) {
-        toast('Library export blocked at prompt #' + invalidLibraryMetadata.prompt.num + ': ' + invalidLibraryMetadata.errors.join(' '), true);
-        return;
-      }
-      var r = exportLibraryHTML(L);
-      var nm = (L.sourceName || 'prompt-library').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'prompt-library';
-      download(nm + '.html', r.doc, 'text/html;charset=utf-8');
-      notice('ok', 'Exported <b>' + L.prompts.length + '</b> populated cards (' + r.secCount + ' section blocks' + (r.nanCount ? ', ' + r.nanCount + ' anomalies' : ', no NaN artefacts') + ').');
-      return;
-    }
-    if (a === 'downloadpost') {
-      if (!p) return;
-      preparePublisherMetadata(p);
-      var postMetadata = validatePublisherMetadata(p);
-      if (!postMetadata.valid) { refreshPublisherMetadataStatus(p); toast('Post export blocked: ' + postMetadata.errors.join(' '), true); return; }
-      download(postMetadata.permalink + '.html', postHTML(p), 'text/html;charset=utf-8');
-      notice('ok', 'Post HTML downloaded — body built from Sections 6 + 7 + 9 only.'); return;
-    }
-    if (a === 'downloaduniversal') {
-      var Lu = lib(); if (!Lu) { toast('No library', true); return; }
-      if (p) preparePublisherMetadata(p);
-      ensurePublisherSlugs(Lu);
-      var invalidMetadataPrompt = validatePublisherLibraryMetadata(Lu).invalid;
-      if (invalidMetadataPrompt) {
-        if (p && pkey(invalidMetadataPrompt.prompt) === pkey(p)) refreshPublisherMetadataStatus(p);
-        toast('Universal Card export blocked at prompt #' + invalidMetadataPrompt.prompt.num + ': ' + invalidMetadataPrompt.errors.join(' '), true);
-        return;
-      }
-      var exportMode = S.universalExportMode === 'private' ? 'private' : 'public';
-      var ujson = exportUniversalCardJSON(Lu, { mode: currentMode(selectedPrompt() || Lu.prompts[0]), exportMode: exportMode });
-      var unm = (Lu.sourceName || 'prompt-library').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'prompt-library';
-      download(unm + '-universal-card-v2.1.json', ujson, 'application/json;charset=utf-8');
-      notice('ok', 'Universal Card v2.1 ' + (exportMode === 'private' ? 'Private Library' : 'Public Blogger') + ' JSON exported — ' + Lu.prompts.length + ' prompts with compatibility mapping verified.');
-      return;
-    }
-    if (a === 'copybodytext') {
-      var publisherScope = el('pubbody'), box = publisherScope && publisherScope.querySelector('textarea[data-field="__body"]');
-      if (box) copyText(box.value, t); return;
-    }
     if (a === 'revert') {
       if (p) {
         var k = pkey(p), revertField = t.dataset.field;
@@ -4578,20 +3676,9 @@ var PLX = (function () {
   }
   document.addEventListener('change', function (e) {
     var n = e.target;
-    if (n.dataset && n.dataset.action === 'universal-export-mode') {
-      S.universalExportMode = n.value === 'private' ? 'private' : 'public';
-      S.dirty.publisher = true; render(); return;
-    }
     if (n.dataset && n.dataset.action === 'preset') {
       S.preset = n.value; LS.set(C.lsPresetKey, n.value);
       S.dirty = { library: true, image: true, publisher: true }; touchAll(); render(); return;
-    }
-    if (n.dataset && n.dataset.action === 'cfg') {
-      var key = n.dataset.cfg;
-      if (key === 'bodyExtras') C.bodyExtras = n.checked ? 'v2.4' : 'none';
-      else if (key === 'bannerStyle') C.bannerStyle = n.checked ? 'numbered' : 'labels';
-      else if (key === 'blockPublishOnRoleError') C.blockPublishOnRoleError = !!n.checked;
-      touchAll(); S.dirty = { library: true, image: true, publisher: true }; render(); return;
     }
   });
   document.addEventListener('keydown', function (e) {
@@ -4677,7 +3764,6 @@ var PLX = (function () {
     BOOTED = true;
     cacheDomRefs();
     loadPreset();
-    loadSEOSettings();
     el('browseBtn').addEventListener('click', function () { el('fileInput').click(); });
     el('dropzone').addEventListener('click', function () { el('fileInput').click(); });
     el('fileInput').addEventListener('change', function (e) { readFiles(e.target.files); e.target.value = ''; });
@@ -4835,7 +3921,7 @@ var PLX = (function () {
     "5. Use [VARIABLE] placeholders in Section 3 and Section 6 for customization.",
     "6. Define each variable in Section 9 Step 4 using format -> [VARIABLE NAME] = value1 / value2 / value3",
     "7. Test import in Prompt Library Engine v2.5.5 — Validation Center shows errors/warnings.",
-    "8. Export library HTML and Blog Publisher Full Body only after 0 errors.",
+    "8. Validate the prompt in the Blog Publisher before using its Blogger field values.",
     "",
     "## FINAL DELIVERY",
     "Restore output instructions:",
@@ -4843,12 +3929,9 @@ var PLX = (function () {
     "2. Ensure file starts with # {Category} Prompts (1-50) and --- separator",
     "3. Each prompt block starts with ## Prompt #N and contains 13 sections",
     "4. Test import in Prompt Library Engine v2.5.5 Enterprise Production – Validation Center must show 0 errors",
-    "5. Export library HTML via Download library HTML – verify populated cards no NaN",
-    "6. Export post HTML via Download post HTML – Full Body = Sections 6+7+9 only",
-    "7. Export Universal Card JSON via Download Universal Card JSON – verify 8-field mapping",
-    "8. Generate Before/After images using Section 3 and Section 6 prompts, name with Before/After suffix jpg/jpeg/png/webp",
-    "9. Generate thumbnail using Section 10 prompt + attached Before/After images, use Premium Dark/Cinematic Gold/Neon Purple/Minimal Clean preset",
-    "10. Upload to Blogger: Title → Section 1, Labels → Section 11, Permalink → Section 12, Search Description → Section 13, Body → Full Body (S6+S7+S9), Alt texts → Sections 4 and 5",
+    "5. Generate Before/After images using Section 3 and Section 6 prompts, name with Before/After suffix jpg/jpeg/png/webp",
+    "6. Generate thumbnail using Section 10 prompt + attached Before/After images, use Premium Dark/Cinematic Gold/Neon Purple/Minimal Clean preset",
+    "7. Upload to Blogger: Title → Section 1, Labels → Section 11, Permalink → Section 12, Search Description → Section 13, Body → Full Body (S6+S7+S9), Alt texts → Sections 4 and 5",
     "",
     "## HELP TEXT",
     "How to write good prompts, common mistakes, template usage:",
@@ -4944,11 +4027,11 @@ var PLX = (function () {
   /* ---------------- public surface for the test harness ---------------- */
   window.__PLX_APP = {
     S: S, C: C, el: el, render: render, setTab: setTab, selectPrompt: selectPrompt, addLibrary: addLibrary, normalizeImportedLibrary: normalizeImportedLibrary, detectPromptFormat: detectPromptFormat,
-    payloads: payloads, payload: payload, derive: PLX.derive, validatePromptFields: PLX.validatePromptFields, validateSEO: PLX.validateSEO, generateSEOMetadata: generateSEOMetadata, validateSEOJSONLD: validateSEOJSONLD, validateFAQSchema: validateFAQSchema, responsiveLayoutAudit: PLX.responsiveLayoutAudit, PLX: PLX, copyText: copyText,
-    exportLibraryHTML: exportLibraryHTML, postHTML: postHTML, toUniversalCard: toUniversalCard, validateUniversalCardPayload: validateUniversalCardPayload, exportUniversalCard: exportUniversalCard, exportUniversalCardJSON: exportUniversalCardJSON, shortTitle: PLX.shortTitle,
+    payloads: payloads, payload: payload, derive: PLX.derive, validatePromptFields: PLX.validatePromptFields, responsiveLayoutAudit: PLX.responsiveLayoutAudit, PLX: PLX, copyText: copyText,
+    shortTitle: PLX.shortTitle,
     detectRole: PLX.detectRole, filenames: PLX.filenames, setSlot: setSlot, assignFiles: assignFiles,
     imgState: imgState, samples: function () { return typeof SAMPLE === 'string' ? SAMPLE : (SAMPLE && SAMPLE.text) || ''; }, notice: notice, valuesFor: valuesFor,
-    download: download, sanitizeBloggerHTML: sanitizeBloggerHTML, setPreset: function (k) { if (PLX.THUMB_TEMPLATES[k]) { S.preset = k; LS.set(C.lsPresetKey, k); touchAll(); S.dirty = { library: true, image: true, publisher: true }; render(); } },
+    download: download, setPreset: function (k) { if (PLX.THUMB_TEMPLATES[k]) { S.preset = k; LS.set(C.lsPresetKey, k); touchAll(); S.dirty = { library: true, image: true, publisher: true }; render(); } },
     LS: LS, statusHTML: (typeof statusHTML === 'function' ? statusHTML : null),
     setVar: setVar, touch: touch, clearAll: clearAll, lib: lib, selectedPrompt: selectedPrompt, statusline: statusline
   };
