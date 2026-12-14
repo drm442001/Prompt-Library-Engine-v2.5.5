@@ -69,7 +69,7 @@ Tool-specific tips:
 Split-screen image: left side shows a scanned 1950s portrait covered in dust specks, vertical scratches, a corner crease and yellowed borders; right side shows the cleaned professional result with defects closed, authentic grain retained and natural archival contrast. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SCRATCH REMOVAL" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, HD Enhance, vintage-restoration, dust-removal
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 dust-scratch-removal-vintage-photo-prompt
@@ -149,7 +149,7 @@ Tool-specific tips:
 Split-screen image: left side shows a close-up studio portrait with active acne, redness, oily shine and uneven tone; right side shows the clean professional result with clear even skin, visible pores and a controlled matte finish. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BLEMISH CLEANUP" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, HD Enhance, skin-retouch, blemish-removal
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 acne-blemish-removal-studio-portrait-prompt
@@ -228,7 +228,7 @@ Tool-specific tips:
 Split-screen image: left side shows a close-up smile with yellow-brown staining, dull matte enamel, dry cracked lips and a dark gap shadow; right side shows the clean professional result with a natural bright shade, visible enamel ridges and healthy lip texture. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NATURAL WHITENING" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, beauty-retouch, teeth-whitening, smile-cleanup
+Photo Editing, Photo Retouch, Photo Cleaning
 
 **12 · PERMALINK**
 teeth-stain-removal-whitening-prompt
@@ -308,7 +308,7 @@ Tool-specific tips:
 Split-screen image: left side shows a headshot where thick flash glare and a window ghost hide the eyes behind eyeglasses; right side shows the clean professional result with clear lenses, sharp visible eyes and an intact frame. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "LENS CLEANUP" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, HD Enhance, glasses-glare, headshot-edit
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 eyeglass-glare-reflection-removal-prompt
@@ -388,7 +388,7 @@ Tool-specific tips:
 Split-screen image: left side shows a birthday flash snapshot with strong red-eye in both children's eyes and a hard wall shadow behind them; right side shows the corrected professional result with natural dark pupils, true iris colour and the same candid expression. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "RED EYE FIX" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, event-photography, red-eye-removal, family-photos
+Photo Editing, Photo Retouch, Photo Cleaning
 
 **12 · PERMALINK**
 red-eye-removal-flash-portrait-prompt
@@ -467,7 +467,7 @@ Tool-specific tips:
 Split-screen image: left side shows a mature portrait under hard light with deeply carved lines, uneven pigmentation and dry crepe texture; right side shows the corrected professional result with softened line depth, even tone and character fully preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "WRINKLE SOFTENING" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, mature-portrait, wrinkle-reduction, skin-texture
+Photo Editing, Photo Retouch, Photo Cleaning
 
 **12 · PERMALINK**
 wrinkle-smoothing-mature-portrait-prompt
@@ -547,7 +547,7 @@ Tool-specific tips:
 Split-screen image: left side shows a family portrait in a cluttered living room with cables, toys, a laundry basket and wall marks; right side shows the cleaned result with rebuilt wall and floor, matched light and the subjects untouched. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DECLUTTER" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Background Change, AI Background, declutter, interior-cleanup
+Photo Editing, Photo Cleaning, Background Change
 
 **12 · PERMALINK**
 background-clutter-removal-interiors-prompt
@@ -627,7 +627,7 @@ Tool-specific tips:
 Split-screen image: left side shows an outdoor portrait veiled by milky flare with hexagonal ghosts, a bright streak and washed-out skin; right side shows the cleaned professional result with restored contrast, recovered highlights and true skin tone. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FLARE REMOVAL" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, HD Enhance, Color Grading, flare-removal, outdoor-photography
+Photo Editing, Photo Cleaning, Color Grading, HD Enhance
 
 **12 · PERMALINK**
 lens-flare-sun-glare-removal-prompt
@@ -707,7 +707,7 @@ Tool-specific tips:
 Split-screen image: left side shows a mountain lake landscape cut by power cables with a pole, transmission tower, bin and distant people; right side shows the cleaned result with continuous clouds, an unbroken ridge and a reconstructed shoreline. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SCENE CLEANUP" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Background Change, Nature Background, object-removal, landscape-edit
+Photo Editing, Photo Cleaning, Background Change
 
 **12 · PERMALINK**
 landscape-object-removal-prompt
@@ -786,7 +786,7 @@ Tool-specific tips:
 Split-screen image: left side shows a glossy print scan covered in fingerprint ridges, an oily smudge film, dust specks and a bright reflection band; right side shows the cleaned result with surface marks gone, true blacks and print grain preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SCAN CLEANUP" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, scan-cleaning, print-restoration, archival
+Photo Editing, Photo Retouch, Photo Cleaning
 
 **12 · PERMALINK**
 print-scan-fingerprint-smudge-removal-prompt
@@ -865,7 +865,7 @@ Tool-specific tips:
 Split-screen image: left side shows a faded colour print with milky shadows, yellow cast and washed highlights; right side shows the same print with full tonal range, period-accurate colour and recovered detail. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FADED TO RESTORED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, HD Enhance, vintage-restoration, color-restoration
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 faded-photo-color-contrast-recovery-prompt
@@ -944,7 +944,7 @@ Tool-specific tips:
 Split-screen image: left side shows a scanned photograph crossed by white creases, a crack network and chipped edges; right side shows the same image with continuity rebuilt and grain, tone and texture matched. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CRACKS REPAIRED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, HD Enhance, vintage-restoration, scan-repair
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 crack-crease-repair-scanned-photos-prompt
@@ -1023,7 +1023,7 @@ Tool-specific tips:
 Split-screen image: left side shows a mold- and water-damaged print with black speckling, tide lines and brown staining; right side shows the cleaned version with staining lifted and paper texture, tone and detail rebuilt. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DAMAGE REMOVED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, HD Enhance, vintage-restoration, water-damage-repair
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 mold-water-damage-stain-removal-prompt
@@ -1102,7 +1102,7 @@ Tool-specific tips:
 Split-screen image: left side shows a noisy low light night portrait with chroma speckling, muddled shadows and a banded background; right side shows the same frame with clean shadows, smooth tonal transitions and preserved skin and hair detail. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NOISE REDUCTION" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, HD Enhance, Photo Retouch, low-light-photography, noise-reduction
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 low-light-noise-reduction-grain-cleanup-prompt
@@ -1181,7 +1181,7 @@ Tool-specific tips:
 Split-screen image: left side shows a blurry family photo with missed focus, smeared edges and indistinct eyes; right side shows the same frame with recovered edge definition, readable eyes and original grain and tone preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SOFT TO SHARP" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, HD Enhance, Photo Retouch, portrait-restoration, sharpening
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 blurry-photo-sharpening-recovery-prompt
@@ -1260,7 +1260,7 @@ Tool-specific tips:
 Split-screen image: left side shows a product photograph with blown highlights, crushed shadows and visible softbox glare; right side shows the cleaned result with recovered highlights, opened contact shadow and true-to-life colour. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PRODUCT TONES FIXED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, HD Enhance, product-photography, ecommerce
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 product-shadow-highlight-cleanup-prompt
@@ -1339,7 +1339,7 @@ Tool-specific tips:
 Split-screen image: left side shows a window photograph with a reflected photographer, ceiling lights and blind lines veiling the view; right side shows the recovered frame with reflections lifted, glass cast corrected and verticals still straight. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "REFLECTIONS GONE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, HD Enhance, Background Change, real-estate, reflections
+Photo Editing, Photo Cleaning, HD Enhance, Background Change
 
 **12 · PERMALINK**
 window-mirror-reflection-removal-prompt
@@ -1418,7 +1418,7 @@ Tool-specific tips:
 Split-screen image: left side shows a personal photo covered by a translucent tiled watermark, a logo block and a credit overlay; right side shows the same frame with the marks removed and texture, grain and focus rebuilt. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "MARKS REMOVED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, HD Enhance, watermark-removal, personal-use
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 watermark-logo-removal-personal-photos-prompt
@@ -1497,7 +1497,7 @@ Tool-specific tips:
 Split-screen image: left side shows a portrait covered in backlit flyaway strands, wisps across the forehead and frizz along the parting; right side shows the cleaned result with stray hairs gone and natural texture, volume and edge light preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FLYAWAYS GONE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, HD Enhance, hair-cleanup, bridal-portraits
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 flyaway-hair-cleanup-portrait-prompt
@@ -1576,7 +1576,7 @@ Tool-specific tips:
 Split-screen image: left side shows a bridal portrait with mascara smudged under the eyes, lipstick on the teeth and cracked powder catching flash; right side shows the cleaned result with transfers removed and skin texture, makeup colour and expression intact. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SMUDGE REMOVED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, Wedding Edit, makeup-cleanup, bridal-portraits
+Photo Editing, Photo Retouch, Photo Cleaning, Wedding Edit
 
 **12 · PERMALINK**
 makeup-smudge-cleanup-bridal-portrait-prompt
@@ -1655,7 +1655,7 @@ Tool-specific tips:
 Split-screen image: left side shows a landscape under a flat hazy sky crossed by power lines, wires and blurred birds; right side shows the cleaned frame with a defined believable sky, clutter removed and the foreground light unchanged. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SKY CLEANUP" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Background Change, HD Enhance, nature-background, landscape
+Photo Editing, Photo Cleaning, HD Enhance, Background Change
 
 **12 · PERMALINK**
 sky-cloud-cleanup-outdoor-photo-prompt
@@ -1734,7 +1734,7 @@ Tool-specific tips:
 Split-screen image: left side shows a wedding group photo with a cropped stranger at the edge, a waiter crossing behind and faces visible in the gaps; right side shows the same group with unwanted people removed, background rebuilt and spacing kept natural. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "GUESTS REMOVED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Background Change, Photo Retouch, event-photography, people-removal
+Photo Editing, Photo Retouch, Photo Cleaning, Background Change
 
 **12 · PERMALINK**
 people-removal-group-event-photo-prompt
@@ -1813,7 +1813,7 @@ Tool-specific tips:
 Split-screen image: left side shows a bedroom listing photo filled with wardrobes, clutter, cables and furniture marks; right side shows the same room emptied with rebuilt carpet, walls and lighting and verticals kept straight. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "ROOM EMPTIED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Background Change, AI Background, real-estate, declutter
+Photo Editing, Photo Cleaning, Background Change
 
 **12 · PERMALINK**
 furniture-removal-real-estate-interiors-prompt
@@ -1892,7 +1892,7 @@ Tool-specific tips:
 Split-screen image: left side shows a black car outdoors covered in tree, building and photographer reflections, dust, water spots and swirl marks; right side shows the cleaned paint with controlled reflections and recovered depth while colour and panel lines stay exact. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PAINT CLEANED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, HD Enhance, car-cleaning, automotive
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 car-reflection-surface-detail-cleaning-prompt
@@ -1971,7 +1971,7 @@ Tool-specific tips:
 Split-screen image: left side shows a dog portrait with red-eye flash, tear staining, matted fur and debris in the coat; right side shows the cleaned portrait with bright natural eyes, groomed fur texture and every identifying marking preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PET PORTRAIT FIXED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, HD Enhance, pet-photography, animal-portrait
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 pet-eye-fur-cleanup-portrait-prompt
@@ -2050,7 +2050,7 @@ Tool-specific tips:
 Split-screen image: left side shows a menu photo of a plated burger with crumbs on the board, sauce drips on the rim and stray lettuce leaves; right side shows the cleaned frame with a tidy plate, rebuilt surface texture and the food left glossy and unchanged. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PLATE CLEANED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, HD Enhance, food-photography, commercial
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 food-photo-crumb-spill-cleanup-prompt
@@ -2129,7 +2129,7 @@ Tool-specific tips:
 Split-screen image: left side shows a bride with creased tulle veil, dirt spots on the train, grass stain on the hem and lint caught in the lace; right side shows the same gown and veil cleaned with lace pattern, beading, drape and fabric movement preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DRESS CLEANED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Wedding Edit, Photo Retouch, bridal-portraits, fabric-cleanup
+Photo Editing, Photo Retouch, Photo Cleaning, Wedding Edit
 
 **12 · PERMALINK**
 wedding-veil-dress-cleaning-prompt
@@ -2208,7 +2208,7 @@ Tool-specific tips:
 Split-screen image: left side shows a scanned 35mm negative crossed by vertical scratches, dust, hairs and orange chemical stains; right side shows the cleaned scan with damage removed and grain, density and colour character left intact. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NEGATIVE CLEANED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, HD Enhance, Photo Retouch, analog-restoration, scan-cleaning
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 film-negative-scratch-dust-removal-prompt
@@ -2287,7 +2287,7 @@ Tool-specific tips:
 Split-screen image: left side shows a hazy mountain landscape with pale dissolving ridges, milky valley and washed out colour; right side shows the same scene clarified layer by layer with colour recovered and natural aerial perspective intact. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "HAZE REMOVED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, HD Enhance, Color Grading, landscape, nature-background
+Photo Editing, Photo Cleaning, Color Grading, HD Enhance
 
 **12 · PERMALINK**
 haze-fog-removal-landscape-clarity-prompt
@@ -2366,7 +2366,7 @@ Tool-specific tips:
 Split-screen image: left side shows an outdoor portrait with harsh dappled sunspots, blown highlights on skin and shirt and a deep shadow across the eyes; right side shows the recovered frame with even lit skin, readable eyes and sunlight direction still clear. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SUNSPOTS FIXED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, HD Enhance, outdoor-portrait, exposure-cleanup
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 sunspot-overexposure-recovery-prompt
@@ -2445,7 +2445,7 @@ Tool-specific tips:
 Split-screen image: left side shows a ceramic vase on a scratched wooden table with dust, clutter and a warm colour cast; right side shows the same product on a clean seamless background with its surface cleaned and lighting left consistent. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "LISTING READY" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Background Change, AI Background, ecommerce, product-photography
+Photo Editing, Photo Cleaning, Background Change
 
 **12 · PERMALINK**
 ecommerce-product-background-cleanup-prompt
@@ -2524,7 +2524,7 @@ Tool-specific tips:
 Split-screen image: left side shows a macro diamond ring with fingerprint oils, dust in the prongs and dull flat reflections; right side shows the same ring cleaned, with continuous metal roll-off and real fire returned to the stone without changing its cut. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SPARKLE RESTORED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, HD Enhance, jewelry-cleaning, macro-photography
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 jewellery-cleaning-sparkle-enhancement-prompt
@@ -2603,7 +2603,7 @@ Tool-specific tips:
 Split-screen image: left side shows a historic facade with a spray-paint tag across brickwork, marker scrawls and torn poster residue; right side shows the cleaned wall with brick, mortar and genuine weathering rebuilt and preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FACADE RESTORED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Background Change, HD Enhance, graffiti-removal, heritage
+Photo Editing, Photo Cleaning, HD Enhance, Background Change
 
 **12 · PERMALINK**
 graffiti-removal-architectural-photo-prompt
@@ -2682,7 +2682,7 @@ Tool-specific tips:
 Split-screen image: left side shows a portrait with a sharp road sign, an in-focus pedestrian and crisp branches competing with the subject's face; right side shows the same portrait with distractions removed and a graded soft background while hair and shoulder edges stay natural. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BOKEH CLEANUP" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Blur Background, Blur Effect, portrait, depth-of-field
+Photo Editing, Photo Cleaning
 
 **12 · PERMALINK**
 background-blur-bokeh-cleanup-portrait-prompt
@@ -2761,7 +2761,7 @@ Tool-specific tips:
 Split-screen image: left side shows a scanned book page with yellowed paper, foxing spots, ghost lettering from the reverse and a crease; right side shows the cleaned page with legible text and lifted stains while paper tone, warp and ageing are kept. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PAGE CLEANED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, HD Enhance, Photo Retouch, archival, document-restoration
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 old-book-manuscript-scan-cleaning-prompt
@@ -2840,7 +2840,7 @@ Tool-specific tips:
 Split-screen image: left side shows a reef photo under a heavy blue-green cast with backscatter flecks, lost red pigment and low contrast; right side shows the same dive with natural colour recovered, particles dimmed and believable open-water depth retained. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "REEF COLOUR RESTORED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Color Grading, HD Enhance, diving-photography, underwater-restoration
+Photo Editing, Photo Cleaning, Color Grading, HD Enhance
 
 **12 · PERMALINK**
 underwater-colour-clarity-restoration-prompt
@@ -2919,7 +2919,7 @@ Tool-specific tips:
 Split-screen image: left side shows a night street with heavy grain, blooming streetlight halos, headlight flare and crushed black doorways; right side shows the cleaned frame with controlled bloom, readable shadows and the night's mood kept dark and dramatic. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NIGHT CLEANUP" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, HD Enhance, Photo Retouch, night-photography, noise-reduction
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 night-street-noise-light-cleanup-prompt
@@ -2998,7 +2998,7 @@ Tool-specific tips:
 Split-screen image: left side shows a butterfly wing macro covered with dust specks, fibres, pollen and droplets; right side shows the cleaned wing with contamination lifted and every scale row, vein and colour band continued correctly. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "MACRO CLEANED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, HD Enhance, Photo Retouch, macro-photography, detail-preservation
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 macro-dust-particle-removal-prompt
@@ -3077,7 +3077,7 @@ Tool-specific tips:
 Split-screen image: left side shows a studio portrait with a hard split-light shadow, blacked-out eye sockets and a harsh nose shadow; right side shows the same face with shadow detail opened and texture matched while modelling and light direction remain clearly visible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SHADOW SOFTENED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, Studio Background, beauty-portrait, lighting-correction
+Photo Editing, Photo Retouch, Photo Cleaning
 
 **12 · PERMALINK**
 harsh-studio-shadow-softening-prompt
@@ -3156,7 +3156,7 @@ Tool-specific tips:
 Split-screen image: left side shows a small low-resolution photo with pixel blocks, mosquito noise, banding and soft undefined eyes; right side shows the enlarged clean result with artefacts reduced and recorded detail recovered while faces stay unchanged. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "LOW RES RECOVERED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, HD Enhance, Photo Retouch, upscaling, print-quality
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 low-resolution-photo-enhancement-prompt
@@ -3235,7 +3235,7 @@ Tool-specific tips:
 Split-screen image: left side shows a damaged 1920s archival photograph with scratches, creases, staining, tape repairs and flattened tone; right side shows the stabilised result with damage closed, contrast recovered and faces, dress and provenance marks left accurate. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "ARCHIVE RESTORED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, HD Enhance, historical-restoration, archival
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 historical-archive-photo-restoration-prompt
@@ -3314,7 +3314,7 @@ Tool-specific tips:
 Split-screen image: left side shows an editorial fashion portrait with visible spots, shine, flaking mascara, lint in wool and a pressed sleeve crease; right side shows the same frame cleaned to campaign standard with pores, fabric weave and the original lighting left visible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "EDITORIAL FINISHED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, HD Enhance, fashion-retouch, editorial
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 fashion-editorial-spot-cleanup-prompt
@@ -3393,7 +3393,7 @@ Tool-specific tips:
 Split-screen image: left side shows an ID photo with a shadowed wall, cast shadow on the face, lint on a dark shirt and blemishes on the chin; right side shows the same applicant with an even compliant background, soft light and facial features, expression and head size unchanged. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "ID PHOTO FIXED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Background Change, Photo Retouch, id-photo, compliance
+Photo Editing, Photo Retouch, Photo Cleaning, Background Change
 
 **12 · PERMALINK**
 passport-id-photo-cleanup-prompt
@@ -3472,7 +3472,7 @@ Tool-specific tips:
 Split-screen image: left side shows a winter landscape crossed by boot prints, tire tracks, slush marks and litter in dirty foreground snow; right side shows the same scene with unbroken snow rebuilt in matching crust, sparkle and shadow direction while mountains and treeline stay unchanged. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PRISTINE SNOW" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Background Change, HD Enhance, winter-cleanup, landscape
+Photo Editing, Photo Cleaning, HD Enhance, Background Change
 
 **12 · PERMALINK**
 snow-cleanup-winter-landscape-prompt
@@ -3551,7 +3551,7 @@ Tool-specific tips:
 Split-screen image: left side shows a faded, scratched print of a classic 1950s coupe with creases, silvering, rust spots and modern clutter behind it; right side shows the restored photograph with period colour recovered, chrome readable and the car's patina left honest. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PRINT RESTORED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, Color Grading, automotive-restoration, vintage-car
+Photo Editing, Photo Retouch, Photo Cleaning, Color Grading
 
 **12 · PERMALINK**
 vintage-car-photo-restoration-prompt
@@ -3630,7 +3630,7 @@ Tool-specific tips:
 Split-screen image: left side shows a beach couple with wet sand on their legs and dress hem, seaweed at the ankle and strangers mirrored in the water behind them; right side shows the same frame cleaned while skin texture, wet sand sheen and the shoreline itself stay untouched. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BEACH CLEANED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Background Change, Photo Retouch, beach-cleanup, vacation-photography
+Photo Editing, Photo Retouch, Photo Cleaning, Background Change
 
 **12 · PERMALINK**
 beach-sand-water-reflection-cleanup-prompt
@@ -3709,7 +3709,7 @@ Tool-specific tips:
 Split-screen image: left side shows a faded handwritten letter with smudges, ghost writing from the reverse, creases and scanner noise; right side shows the same page with strokes clarified and noise lifted while the writer's hand, wording and paper ageing stay unchanged. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "TEXT RECOVERED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, HD Enhance, Photo Retouch, document-enhancement, legibility
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 document-scan-text-enhancement-prompt
@@ -3788,7 +3788,7 @@ Tool-specific tips:
 Split-screen image: left side shows a soccer player with motion softness, grass stains on a white kit and a crowded distracting background; right side shows the same frame with the athlete defined and cleaned while motion, kit markings and the stadium character are preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "ACTION CLEANED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, HD Enhance, sports-photography, motion-cleanup
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 sports-action-photo-blur-dirt-cleanup-prompt
@@ -3867,7 +3867,7 @@ Tool-specific tips:
 Split-screen image: left side shows wine glasses with fingerprint arcs, water spots, dust inside the bowls and room reflections across every facet; right side shows the same glasses cleaned and bright with refraction, transparency and contact shadows left physically believable. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CRYSTAL CLEANED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, HD Enhance, product-photography, glassware-cleaning
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 glassware-cleaning-transparency-prompt
@@ -3946,7 +3946,7 @@ Tool-specific tips:
 Split-screen image: left side shows a faded, scratched 1980s family print with creases, staining, a torn corner and flattened colour; right side shows the fully restored version with damage closed and period colour recovered while grain, faces and honest ageing are preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FULL RESTORATION" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Photo Cleaning, Photo Retouch, HD Enhance, comprehensive-restoration, family-photo
+Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 
 **12 · PERMALINK**
 complete-photo-restoration-cleaning-prompt

@@ -69,7 +69,7 @@ Tool-specific tips:
 Split-screen image: left side shows a flat ungraded studio headshot with dull skin, a slight sensor cast and weak tonal separation; right side shows the same portrait with warm natural skin, clean whites and shaped contrast while pores and hair detail remain visible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SKIN TONE GRADED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Photo Retouch, portrait-color-grading, cinematic-portrait, skin-tone-grading
+Photo Editing, Photo Retouch, Color Grading
 
 **12 · PERMALINK**
 professional-portrait-color-grading-prompt
@@ -148,7 +148,7 @@ Tool-specific tips:
 Split-screen image: left side shows a flat log-style film still with grey shadows, pale skin and clipped window light; right side shows the same frame graded with teal shadows and warm skin while faces stay natural and highlight roll-off is visible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "TEAL & ORANGE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic LUT, Cinematic FX, teal-orange-grading, film-look
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 cinematic-teal-orange-color-grading-prompt
@@ -227,7 +227,7 @@ Tool-specific tips:
 Split-screen image: left side shows a clinically sharp digital lifestyle frame with clipped highlights, black shadows and no grain; right side shows the same frame with warm negative colour, soft highlight roll-off, faded blacks and fine visible grain. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FILM EMULATION" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic LUT, vintage-color-grading, film-emulation, photo-film-look
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 vintage-film-portra-color-grading-prompt
@@ -306,7 +306,7 @@ Tool-specific tips:
 Split-screen image: left side shows a flat night street frame with muddy shadows, grey-blue ambience and almost no contrast; right side shows the same frame with cool desaturated mood, deep readable shadows and one warm lamp carrying the scene. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "MOODY NIGHT GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic LUT, Cinematic FX, moody-color-grading, night-cinematic
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 moody-dark-cinematic-color-grading-prompt
@@ -385,7 +385,7 @@ Tool-specific tips:
 Split-screen image: left side shows a flat overcast market-street frame with dull foliage, muddy fabric colour and pale skin; right side shows the same frame with richer greens, a believable sky and warm natural skin while the day's soft light stays honest. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "VIBRANT YET NATURAL" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Photo Retouch, vibrant-color-grading, lifestyle-color-grading, travel-photo-grade
+Photo Editing, Photo Retouch, Color Grading
 
 **12 · PERMALINK**
 vibrant-lifestyle-color-grading-prompt
@@ -464,7 +464,7 @@ Tool-specific tips:
 Split-screen image: left side shows a flat log action still with blocked shadows, clipped fire highlights and pale skin; right side shows the same frame with deep readable blacks, warm skin against a cool environment and separated colour families. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BLOCKBUSTER GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic LUT, Cinematic FX, hollywood-color-grading, film-stills
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 blockbuster-hollywood-color-grading-prompt
@@ -543,7 +543,7 @@ Tool-specific tips:
 Split-screen image: left side shows a crisp window-lit child portrait with saturated primaries, hard contrast and abrupt highlight edges; right side shows the same portrait with muted pastel colour, gentle contrast and soft rounded highlights while eyes and hair detail stay sharp. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SOFT PASTEL" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Photo Retouch, pastel-color-grading, fine-art-print, soft-portrait-grade
+Photo Editing, Photo Retouch, Color Grading
 
 **12 · PERMALINK**
 soft-pastel-color-grading-prompt
@@ -622,7 +622,7 @@ Tool-specific tips:
 Split-screen image: left side shows a sunrise lake frame with a clipped sky, blocked foreground and thin colour; right side shows the same frame with recovered sky gradient, open shadow detail and clean edges along every ridge and silhouette. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "RANGE RECOVERED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, HD Enhance, Cinematic LUT, hdr-color-grading, landscape-grade
+Photo Editing, Color Grading, HD Enhance
 
 **12 · PERMALINK**
 hdr-cinematic-color-grading-prompt
@@ -701,7 +701,7 @@ Tool-specific tips:
 Split-screen image: left side shows a flat vertical creator frame with dull skin, muted wall colour and no subject separation; right side shows the same frame with clean mid-tone contrast, warm skin, richer colour and a subtle controlled glow that survives a feed crop. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FEED-READY GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Reels FX, Reels Motion, social-media-grade, reels-color-grading
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 instagram-reels-color-grading-prompt
@@ -780,7 +780,7 @@ Tool-specific tips:
 Split-screen image: left side shows a crisp fashion editorial frame with crushed shoulder shadow, loud coat colour and hard highlight edges; right side shows the same frame with lifted matte blacks, muted colour and soft tonal transitions while garment outline and skin detail stay intact. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "MATTE FILM LOOK" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic LUT, Photo Retouch, matte-film-grading, editorial-color
+Photo Editing, Photo Retouch, Color Grading
 
 **12 · PERMALINK**
 matte-film-color-grading-prompt
@@ -859,7 +859,7 @@ Tool-specific tips:
 Split-screen image: left side shows a studio beauty portrait with uneven skin tone, a green-shifted backdrop and weak mid-tone contrast; right side shows the same portrait with corrected skin, elegant contrast and soft highlight roll-off while pores and hair detail stay visible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "EDITORIAL SKIN GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Photo Retouch, HD Enhance, portrait-color-grading, beauty-editorial
+Photo Editing, Photo Retouch, Color Grading, HD Enhance
 
 **12 · PERMALINK**
 premium-studio-portrait-color-grading-prompt
@@ -938,7 +938,7 @@ Tool-specific tips:
 Split-screen image: left side shows a chaotic night street with mixed colour casts, blown shop windows and muddy green shadows; right side shows the same street unified into cinematic blue while lamps stay warm, skin stays natural and reflections match their sources. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NIGHT BLUE GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic LUT, Cinematic FX, night-color-grading, urban-cinematic
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 cinematic-night-blue-color-grading-prompt
@@ -1017,7 +1017,7 @@ Tool-specific tips:
 Split-screen image: left side shows a flat single-light portrait with weak shadow separation, crowded mid-tones and no grain; right side shows the same frame rebuilt as noir monochrome with a hard key, deep readable shadow, a faint cool tint in shade and fine print grain. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FILM NOIR GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic LUT, Cinematic FX, film-noir-grading, monochrome-portrait
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 film-noir-color-grading-prompt
@@ -1096,7 +1096,7 @@ Tool-specific tips:
 Split-screen image: left side shows a backlit couple portrait with flat dark faces, a washed sun flare and muddy gold grass; right side shows the same frame with glowing skin along the sun edge, open cool shadow, a structured flare and rich warm colour. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "GOLDEN HOUR GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Wedding Edit, Cinematic LUT, golden-hour-grading, backlit-portrait
+Photo Editing, Color Grading, Wedding Edit
 
 **12 · PERMALINK**
 golden-hour-cinematic-color-grading-prompt
@@ -1175,7 +1175,7 @@ Tool-specific tips:
 Split-screen image: left side shows a corporate headshot with a warm room cast, ruddy skin and a yellowed grey backdrop; right side shows the same portrait with a clean cool backdrop, neutral shirt white and calm natural skin while texture and identity are untouched. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CORPORATE COOL" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Photo Retouch, Studio Background, corporate-headshot, cool-tone-grading
+Photo Editing, Photo Retouch, Color Grading
 
 **12 · PERMALINK**
 cool-blue-tone-corporate-color-grading-prompt
@@ -1254,7 +1254,7 @@ Tool-specific tips:
 Split-screen image: left side shows a post-sunset couple frame with a pale flat sky, dull clothing colour and uneven warmth on faces; right side shows the same frame with a deep graded sky, warm even skin and gold returned to the foreground grass. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SUNSET WARMTH" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Photo Retouch, sunset-color-grading, travel-photo-grade, couple-portrait
+Photo Editing, Photo Retouch, Color Grading
 
 **12 · PERMALINK**
 warm-sunset-color-grading-prompt
@@ -1333,7 +1333,7 @@ Tool-specific tips:
 Split-screen image: left side shows a wet night street with washed neon, muddy merged reflections and lifted grey blacks; right side shows the same street with separated neon hues, deep clean blacks and reflections matched to their sources while signage stays legible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NEON CITY GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic LUT, Cinematic FX, neon-color-grading, cyberpunk-grade
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 cyberpunk-neon-color-grading-prompt
@@ -1412,7 +1412,7 @@ Tool-specific tips:
 Split-screen image: left side shows a clinically sharp modern frame with neutral colour, hard contrast and no grain; right side shows the same frame with warm faded midtones, muted period colour, soft roll-off and sized grain while faces and clothing detail stay intact. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "1970s PRINT LOOK" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic LUT, vintage-color-grading, seventies-film, retro-print
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 vintage-1970s-color-grading-prompt
@@ -1491,7 +1491,7 @@ Tool-specific tips:
 Split-screen image: left side shows a flat lookbook frame with dull garment colour, a spotted cyclorama gradient and blocked coat texture; right side shows the same frame with accurate product colour, editorial contrast and a smooth even backdrop while fabric weave stays crisp. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "EDITORIAL COLOUR" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Photo Retouch, HD Enhance, fashion-color-grading, lookbook-grade
+Photo Editing, Photo Retouch, Color Grading, HD Enhance
 
 **12 · PERMALINK**
 modern-fashion-editorial-color-grading-prompt
@@ -1570,7 +1570,7 @@ Tool-specific tips:
 Split-screen image: left side shows a half-lit colour portrait with flat contrast, a yellow-green wall cast and blocked shadow separation; right side shows the same frame converted to high-contrast monochrome with a faint cool tint confined to shadows and an intact eye catchlight. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "TINTED MONOCHROME" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic LUT, Photo Retouch, black-and-white-grade, tinted-monochrome
+Photo Editing, Photo Retouch, Color Grading
 
 **12 · PERMALINK**
 dramatic-bw-cool-tint-color-grading-prompt
@@ -1649,7 +1649,7 @@ Tool-specific tips:
 Split-screen image: left side shows a flat action still with accidental grey-teal shade, pale yellow skin and no tonal separation; right side shows the same frame with deliberate teal shadows, magenta carried by sunlight and rim light, and skin protected inside natural hue. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "TEAL & MAGENTA" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic LUT, Cinematic FX, teal-magenta-grading, action-stills
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 teal-magenta-color-grading-action-prompt
@@ -1728,7 +1728,7 @@ Tool-specific tips:
 Split-screen image: left side shows an outdoor family portrait with cool drained skin, redness across noses and flat faces; right side shows the same portrait with even lively skin on three subjects, a calm background and every pore and shade transition preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "RICH SKIN TONES" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Photo Retouch, skin-tone-grading, family-portrait, natural-skin
+Photo Editing, Photo Retouch, Color Grading
 
 **12 · PERMALINK**
 rich-skin-tone-color-grading-prompt
@@ -1807,7 +1807,7 @@ Tool-specific tips:
 Split-screen image: left side shows a wide dusk highway frame with round lights, clipped headlights and flat modern rendering; right side shows the same frame with restrained horizontal streaks, oval speculars, soft corner falloff and a cool theatrical palette while the car and road stay sharp. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "ANAMORPHIC LOOK" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic FX, Cinematic LUT, anamorphic-grade, wide-shot-look
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 anamorphic-color-grading-wide-shots-prompt
@@ -1886,7 +1886,7 @@ Tool-specific tips:
 Split-screen image: left side shows a foggy forest lake rendered as one flat grey sheet with no separation between its layers; right side shows the same scene with three tonal layers, muted cool colour and fine grain while the mist between trees stays exactly where the weather put it. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FOG AND DEPTH" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic LUT, Nature Background, fog-color-grading, moody-landscape
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 soft-fog-color-grading-landscape-prompt
@@ -1965,7 +1965,7 @@ Tool-specific tips:
 Split-screen image: left side shows a flat studio fashion frame with shapeless coat folds, pale matte skin and a muddy backdrop; right side shows the same frame with bold tonal structure, one controlled accent colour and fabric weave fully visible while skin texture stays real. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "COVER-GRADE LOOK" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Photo Retouch, Cinematic LUT, editorial-color-grading, fashion-cover
+Photo Editing, Photo Retouch, Color Grading
 
 **12 · PERMALINK**
 high-fashion-editorial-color-grading-prompt
@@ -2044,7 +2044,7 @@ Tool-specific tips:
 Split-screen image: left side shows a study portrait with blown window light, flat orange panelling, blocked shadow and cool pale skin; right side shows the same frame with deep brown and green tones, a readable window gradient and shadow that still describes furniture and fabric. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DARK ACADEMIA" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic LUT, Dark Background, academia-color-grading, interior-portrait
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 dark-academia-color-grading-prompt
@@ -2123,7 +2123,7 @@ Tool-specific tips:
 Split-screen image: left side shows a washed midday beach frame with stressed foliage, dull turquoise water and clipped white sand; right side shows the same frame with lush natural greens, layered sea colour and textured sand while faces stay believable and in-gamut. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "TROPICAL GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Photo Retouch, Nature Background, tropical-color-grading, travel-photo-grade
+Photo Editing, Photo Retouch, Color Grading
 
 **12 · PERMALINK**
 tropical-beach-color-grading-prompt
@@ -2202,7 +2202,7 @@ Tool-specific tips:
 Split-screen image: left side shows a flat grey crossing with shapeless reflections, muddy clothing colour and a green cast in shade; right side shows the same frame with cool density, reflections matched to their sources and one garment carrying colour while rain streaks stay consistent. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "RAINY DAY MOOD" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic LUT, Cinematic FX, rainy-day-grading, street-photography
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 rainy-day-street-color-grading-prompt
@@ -2281,7 +2281,7 @@ Tool-specific tips:
 Split-screen image: left side shows a product frame with a magenta cast, dull label ink, hard glass speculars and studio reflections across the packaging; right side shows the same frame neutralised and cleaned with exact product colour, soft specular roll-off and a smooth even backdrop. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "TRUE-TO-SKU COLOUR" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Photo Retouch, Studio Background, product-color-grading, commercial-photography
+Photo Editing, Photo Retouch, Color Grading
 
 **12 · PERMALINK**
 premium-product-color-grading-prompt
@@ -2360,7 +2360,7 @@ Tool-specific tips:
 Split-screen image: left side shows a corridor frame with flat neutral tone, accent colour bleeding across every surface and blocked shadow losing panel edges; right side shows the same frame with a cool dominant palette, one disciplined accent light, metal that reads true and shadow detail recovered. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SCI-FI GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic FX, Cinematic LUT, sci-fi-color-grading, futuristic-grade
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 cinematic-sci-fi-color-grading-prompt
@@ -2439,7 +2439,7 @@ Tool-specific tips:
 Split-screen image: left side shows a marquee dance frame with split colour temperatures, grey dress fabric, patchy skin and clipped floor light; right side shows the same frame warmed and faded with even skin, a clean dress white, glowing string lights and shadow that still reads. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "VINTAGE WEDDING" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Wedding Edit, vintage-color-grading, wedding-color-grade, couple-portrait
+Photo Editing, Color Grading, Wedding Edit
 
 **12 · PERMALINK**
 warm-vintage-wedding-color-grading-prompt
@@ -2518,7 +2518,7 @@ Tool-specific tips:
 Split-screen image: left side shows a plaza crossing with a muddy grey cast, warm beige concrete, shapeless glass reflections and figures merging into the ground; right side shows the same frame with clean cool neutrals, structured reflections, layered distance and one intact accent colour. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "COOL CITY GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic LUT, urban-color-grading, street-photography, architecture-tone
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 cool-urban-street-color-grading-prompt
@@ -2597,7 +2597,7 @@ Tool-specific tips:
 Split-screen image: left side shows a forest portrait with one flat yellow-green, thin grey earth, pale rock and green reflection on skin; right side shows the same frame with separated foliage hues, deep soil, wet rock with crack detail and clean natural skin while the distance stays soft. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "EARTH TONE GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Nature Background, Cinematic LUT, earth-tones-grading, outdoor-portrait
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 rich-earth-tones-color-grading-prompt
@@ -2676,7 +2676,7 @@ Tool-specific tips:
 Split-screen image: left side shows a stage portrait with muddy brown curtain red, orange-cast skin, clipped costume detail and blocked shadow; right side shows the same frame with rich controlled red, skin separated from the wash, fold detail in the drapes and a readable silhouette. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DRAMATIC RED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic FX, Photo Retouch, red-tone-grading, performance-portrait
+Photo Editing, Photo Retouch, Color Grading
 
 **12 · PERMALINK**
 dramatic-red-tone-color-grading-prompt
@@ -2755,7 +2755,7 @@ Tool-specific tips:
 Split-screen image: left side shows a window portrait with abrupt highlight edges, busy sharp curtains and a cool cast fighting warm skin; right side shows the same portrait with diffused highlights, quiet colour and relaxed background while eyes, lashes and skin texture stay sharp. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SOFT AND DREAMY" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Photo Retouch, Blur Effect, dreamy-color-grading, fine-art-portrait
+Photo Editing, Photo Retouch, Color Grading
 
 **12 · PERMALINK**
 soft-dreamy-portrait-color-grading-prompt
@@ -2834,7 +2834,7 @@ Tool-specific tips:
 Split-screen image: left side shows a raking-light colour portrait with a flat crowded tonal range and soft brick texture; right side shows the same frame converted to high-contrast monochrome with planned greys, detailed deep shadow and an intact highlight gradient. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FULL TONAL KEY" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Photo Retouch, HD Enhance, high-contrast-bw, monochrome-grading
+Photo Editing, Photo Retouch, Color Grading, HD Enhance
 
 **12 · PERMALINK**
 high-contrast-bw-color-grading-prompt
@@ -2913,7 +2913,7 @@ Tool-specific tips:
 Split-screen image: left side shows a crisp digital street frame with clipped highlights, empty shadows, no grain and clinical colour; right side shows the same frame with a soft shoulder, structured grain, halation around point lights and the quiet density of a scanned negative. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "35MM BEHAVIOUR" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic LUT, film-emulation, 35mm-grading, photochemical-look
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 35mm-film-look-color-grading-prompt
@@ -2992,7 +2992,7 @@ Tool-specific tips:
 Split-screen image: left side shows a church ceremony frame with three colour families across one face, split dress white and blocked pew shadow; right side shows the same frame reconciled into one elegant palette with consistent skin, clean structured fabric and candle glow preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CEREMONY GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Wedding Edit, Photo Retouch, wedding-color-grading, ceremony-frames
+Photo Editing, Photo Retouch, Color Grading, Wedding Edit
 
 **12 · PERMALINK**
 premium-wedding-color-grading-prompt
@@ -3071,7 +3071,7 @@ Tool-specific tips:
 Split-screen image: left side shows a skyline frame with a flat blue-grey sky, uniform window dots, black water and no separation of distance; right side shows the same frame with a layered rich blue sky, warm window glow, readable reflections and clear depth between near and far. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BLUE HOUR GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic LUT, Nature Background, blue-hour-grading, cityscape-tone
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 blue-hour-twilight-color-grading-prompt
@@ -3150,7 +3150,7 @@ Tool-specific tips:
 Split-screen image: left side shows a woodland path with all warm tones averaged into one muddy orange and dull yellowing ferns; right side shows the same scene with separated reds, golds and ochres, honest greens, cool shade and a crisp textured path beneath a layered canopy. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "AUTUMN SEPARATED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic LUT, Nature Background, autumn-color-grading, foliage-grade
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 vibrant-autumn-foliage-color-grading-prompt
@@ -3229,7 +3229,7 @@ Tool-specific tips:
 Split-screen image: left side shows a dim corridor frame with lifted grey shadow, warm beige walls, healthy skin and weak contrast; right side shows the same frame with cold desaturated air, a sickly bulb, deep readable darkness and pale skin that keeps its eye catchlight. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DREAD GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic FX, Cinematic LUT, horror-color-grading, thriller-tone
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 cinematic-horror-color-grading-prompt
@@ -3308,7 +3308,7 @@ Tool-specific tips:
 Split-screen image: left side shows a bridal beauty frame with abrupt highlight edges, chalky powder texture and a cool cast on the shaded side; right side shows the same portrait with highlight-only bloom, creamy skin that still shows pores, and restored lip and eye colour. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SOFT GLOW SKIN" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Photo Retouch, beauty-color-grading, bridal-portrait, glow-grade
+Photo Editing, Photo Retouch, Color Grading
 
 **12 · PERMALINK**
 soft-glow-beauty-color-grading-prompt
@@ -3387,7 +3387,7 @@ Tool-specific tips:
 Split-screen image: left side shows a flat courtyard frame with a green cast in shade, dull walls, clipped highlights and unspecific skin; right side shows the same frame with clean contemporary colour, warm walls, natural skin and a small controlled glow that survives a feed crop. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CURRENT AESTHETIC" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Reels FX, Reels Motion, social-media-grade, aesthetic-color-grading
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 trending-aesthetic-social-color-grading-prompt
@@ -3466,7 +3466,7 @@ Tool-specific tips:
 Split-screen image: left side shows a flat valley frame where foreground and distance share one brightness and the sky is a pale sheet; right side shows the same valley with four separated depth planes, a graded structured sky, coherent water reflection and haze kept as the cue for scale. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "EPIC SCALE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic LUT, Cinematic FX, Nature Background, epic-landscape-grade
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 cinematic-epic-landscape-color-grading-prompt
@@ -3545,7 +3545,7 @@ Tool-specific tips:
 Split-screen image: left side shows an evening fashion frame with silk green collapsed to black, dull gold, muddy ruby accents and pale grey skin; right side shows the same frame with dense separated jewel hues, true warm metal, luminous skin and a readable gown silhouette inside deep controlled shadow. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "JEWEL TONE GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Photo Retouch, HD Enhance, jewel-tone-grading, luxury-fashion
+Photo Editing, Photo Retouch, Color Grading, HD Enhance
 
 **12 · PERMALINK**
 rich-jewel-tones-color-grading-prompt
@@ -3624,7 +3624,7 @@ Tool-specific tips:
 Split-screen image: left side shows a hard modern interior frame with abrupt highlights, deep shade and fully saturated objects; right side shows the same frame faded into soft pastel colour with gentle vintage drift, intact object edges and a tonal range prepared for matte fine-art printing. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PASTEL FINE ART" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Photo Retouch, pastel-color-grading, fine-art-print, vintage-tone
+Photo Editing, Photo Retouch, Color Grading
 
 **12 · PERMALINK**
 pastel-vintage-fine-art-color-grading-prompt
@@ -3703,7 +3703,7 @@ Tool-specific tips:
 Split-screen image: left side shows a side-lit portrait with blocked shade, no transition gradient, a flat backdrop and a lost catchlight; right side shows the same portrait with a rich modelling gradient, cinematic contrast, readable jaw and collar detail and skin texture kept honest. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DRAMATIC PORTRAIT" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Photo Retouch, Cinematic LUT, cinematic-portrait, dramatic-grade
+Photo Editing, Photo Retouch, Color Grading
 
 **12 · PERMALINK**
 dramatic-cinematic-portrait-grading-prompt
@@ -3782,7 +3782,7 @@ Tool-specific tips:
 Split-screen image: left side shows a campaign frame with a warm cast, brand blue drifting violet, busy background colour and clipped packaging highlights; right side shows the same frame with clean professional tone, true brand colour in light and shade, a calmed background and structured speculars. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CAMPAIGN MASTER" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Photo Retouch, HD Enhance, commercial-color-grading, brand-photography
+Photo Editing, Photo Retouch, Color Grading, HD Enhance
 
 **12 · PERMALINK**
 high-end-commercial-brand-color-grading-prompt
@@ -3861,7 +3861,7 @@ Tool-specific tips:
 Split-screen image: left side shows a crisp digital rehearsal frame with clinical sharpness, clipped wall highlights, empty shadows and no grain; right side shows the same frame with coarse even grain, warm lamp colour, softened off-plane detail and shadow density while faces stay legible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SUPER-16 LOOK" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Cinematic LUT, 16mm-grading, film-emulation, grainy-warmth
+Photo Editing, Color Grading
 
 **12 · PERMALINK**
 16mm-film-look-color-grading-prompt
@@ -3940,7 +3940,7 @@ Tool-specific tips:
 Split-screen image: left side shows a morning kitchen frame with unreconciled warm and cool light, drifting skin tones and flat worktops; right side shows the same frame with unified natural light, consistent skin across three faces, structured surfaces and rich honest colour while texture stays real. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PREMIUM EVERYDAY" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
-Color Grading, Photo Retouch, HD Enhance, lifestyle-color-grading, brand-content
+Photo Editing, Photo Retouch, Color Grading, HD Enhance
 
 **12 · PERMALINK**
 premium-lifestyle-color-grading-prompt

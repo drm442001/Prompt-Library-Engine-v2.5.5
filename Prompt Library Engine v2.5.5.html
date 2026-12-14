@@ -1138,83 +1138,70 @@ var PLX = (function () {
      VALIDATION - ERROR / WARNING / INFO
      ========================================================================== */
   var VALIDATION_CATEGORY_WHITELIST = [
-    'Photo Editing', 'AI Prompt', 'Motion Graphics', 'Video FX', 'Background', 'Text Effect', 'Invitation'
+    "Photo Editing", "AI Prompt", "Motion Graphics", "Invitation", "Video FX", "Background", "Text Effect"
   ];
-  /* MGS-UP-02: single source of truth for approved labels. The Publisher tab derives PUBLISHER_APPROVED_LABELS from
-     this list (exposed as PLX.APPROVED_LABELS), so core validation and Publisher/Copy Labels can never disagree. */
-  var VALIDATION_LABEL_WHITELIST = [
-    'Photo Retouch', 'Photo Cleaning', 'Color Grading', 'Wedding Edit', 'HD Enhance',
-    'Background Removal', 'Portrait Editing', 'Skin Retouch', 'Object Removal',
-    'Background Replacement', 'Face Cleanup', 'AI Art',
-    'skin-retouch', 'portrait-editing', 'blemish-removal', 'headshot-editing', 'wedding-editing',
-    'color-correction', 'hd-enhance', 'background-clean', 'background-removal', 'object-removal',
-    'ai-prompt', '2026-tutorial', 'before-after', 'photoshop-alternative', 'flux-prompt',
-    'firefly-prompt', 'midjourney-prompt', 'leonardo-prompt', 'stable-diffusion-prompt'
-  ].concat([
-    /* Photo Retouch library taxonomy - primary-style labels */
-    'Studio Background', 'Dark Background', 'Background Change', 'AI Background', 'Blur Background',
-    'Light Rays BG', 'Blur Effect', 'Nature Background', 'Cinematic LUT'
-  ], [
-    /* Photo Retouch library taxonomy - secondary slugs */
-    'beauty-retouch', 'glow-portrait', 'wedding-photography', 'bridal-editing', 'fashion-editorial',
-    'lookbook-editing', 'luxury-portrait', 'personal-branding', 'corporate-headshot',
-    'linkedin-photo', 'studio-lighting', 'headshot-setup', 'instagram-edit', 'creator-aesthetic',
-    'cinematic-portrait', 'low-key-lighting', 'old-photo-restoration', 'family-heirloom',
-    'photo-colorization', 'vintage-archive', 'hdr-editing', 'real-estate-photo', 'face-detail',
-    'portrait-sharpening', 'luxury-lighting', 'glamour-portrait', 'bokeh-portrait',
-    'depth-of-field', 'phone-to-dslr', 'camera-simulation', 'golden-hour-portrait', 'couples-photo',
-    'night-photography', 'low-light-portrait', 'cinematic-grade', 'film-look',
-    'sharpness-enhancement', 'image-clarity', 'face-restoration', 'blurry-photo-fix',
-    'jewelry-editing', 'product-photography', 'ecommerce-photo', 'magazine-cover',
-    'editorial-portrait', 'travel-portrait', 'destination-content', 'linkedin-headshot',
-    'career-profile', 'cinematic-wedding', 'album-editing', 'event-photo', 'film-emulation',
-    'portrait-grading', 'beauty-dish', 'glamour-retouch', 'maternity-photography',
-    'soft-portrait-edit', 'newborn-photography', 'baby-portrait-edit', 'black-and-white-portrait',
-    'fine-art-print', 'teeth-whitening', 'smile-retouch', 'lifestyle-brand', 'outdoor-portrait',
-    'headshot-masking', 'retro-grade', 'vintage-editing', 'body-retouch', 'full-body-edit',
-    'eye-enhancement', 'hair-shine', 'real-estate', 'interior-listing', 'food-photography',
-    'pet-portrait', 'fur-detail', 'summer-grade', 'street-photography', 'urban-mood',
-    'romantic-portrait', 'high-key', 'commercial-portrait', 'upscale', 'print-ready',
-    'hero-portrait'
-  ], [
-    /* Color Grading library taxonomy - secondary slugs (MGS-FIX-01 v2.5.5) */
-    '16mm-grading', '35mm-grading', 'academia-color-grading', 'action-stills', 'aesthetic-color-grading',
-    'anamorphic-grade', 'architecture-tone', 'autumn-color-grading', 'backlit-portrait', 'beauty-color-grading',
-    'beauty-editorial', 'black-and-white-grade', 'blue-hour-grading', 'brand-content', 'brand-photography',
-    'bridal-portrait', 'ceremony-frames', 'Cinematic FX', 'cityscape-tone', 'commercial-color-grading',
-    'commercial-photography', 'cool-tone-grading', 'couple-portrait', 'cyberpunk-grade', 'dramatic-grade',
-    'dreamy-color-grading', 'earth-tones-grading', 'editorial-color', 'editorial-color-grading', 'epic-landscape-grade',
-    'family-portrait', 'fashion-color-grading', 'fashion-cover', 'film-noir-grading', 'film-stills',
-    'fine-art-portrait', 'fog-color-grading', 'foliage-grade', 'futuristic-grade', 'glow-grade',
-    'golden-hour-grading', 'grainy-warmth', 'hdr-color-grading', 'high-contrast-bw', 'hollywood-color-grading',
-    'horror-color-grading', 'interior-portrait', 'jewel-tone-grading', 'landscape-grade', 'lifestyle-color-grading',
-    'lookbook-grade', 'luxury-fashion', 'matte-film-grading', 'monochrome-grading', 'monochrome-portrait',
-    'moody-color-grading', 'moody-landscape', 'natural-skin', 'neon-color-grading', 'night-cinematic',
-    'night-color-grading', 'pastel-color-grading', 'performance-portrait', 'photo-film-look', 'photochemical-look',
-    'portrait-color-grading', 'product-color-grading', 'rainy-day-grading', 'red-tone-grading', 'Reels FX',
-    'Reels Motion', 'reels-color-grading', 'retro-print', 'sci-fi-color-grading', 'seventies-film',
-    'skin-tone-grading', 'social-media-grade', 'soft-portrait-grade', 'sunset-color-grading', 'teal-magenta-grading',
-    'teal-orange-grading', 'thriller-tone', 'tinted-monochrome', 'travel-photo-grade', 'tropical-color-grading',
-    'urban-cinematic', 'urban-color-grading', 'vibrant-color-grading', 'vintage-color-grading', 'vintage-tone',
-    'wedding-color-grade', 'wedding-color-grading', 'wide-shot-look'
-  ], [
-    /* Photo Cleaning library taxonomy - secondary slugs (MGS-FIX-01 v2.5.5) */
-    'analog-restoration', 'animal-portrait', 'archival', 'automotive', 'automotive-restoration',
-    'beach-cleanup', 'beauty-portrait', 'bridal-portraits', 'car-cleaning', 'color-restoration',
-    'commercial', 'compliance', 'comprehensive-restoration', 'declutter', 'detail-preservation',
-    'diving-photography', 'document-enhancement', 'document-restoration', 'dust-removal', 'ecommerce',
-    'editorial', 'event-photography', 'exposure-cleanup', 'fabric-cleanup', 'family-photo',
-    'family-photos', 'fashion-retouch', 'flare-removal', 'glasses-glare', 'glassware-cleaning',
-    'graffiti-removal', 'hair-cleanup', 'headshot-edit', 'heritage', 'historical-restoration',
-    'id-photo', 'interior-cleanup', 'jewelry-cleaning', 'landscape', 'landscape-edit',
-    'legibility', 'lighting-correction', 'low-light-photography', 'macro-photography', 'makeup-cleanup',
-    'mature-portrait', 'motion-cleanup', 'noise-reduction', 'outdoor-photography', 'people-removal',
-    'personal-use', 'pet-photography', 'portrait', 'portrait-restoration', 'print-quality',
-    'print-restoration', 'red-eye-removal', 'reflections', 'scan-cleaning', 'scan-repair',
-    'sharpening', 'skin-texture', 'smile-cleanup', 'sports-photography', 'underwater-restoration',
-    'upscaling', 'vacation-photography', 'vintage-car', 'vintage-restoration', 'water-damage-repair',
-    'watermark-removal', 'winter-cleanup', 'wrinkle-reduction'
-  ], VALIDATION_CATEGORY_WHITELIST);
+  /* Exact two-level Blogger navigation taxonomy: category > submenu label. */
+  var MGS_CATEGORY_LABELS = {
+    "Photo Editing": ["Photo Retouch", "Photo Cleaning", "Color Grading", "Wedding Edit", "HD Enhance", "Background Change"],
+    "AI Prompt": ["ChatGPT Prompt", "Midjourney Prompt", "Video Prompt", "Thumbnail Prompt"],
+    "Motion Graphics": ["Text Animation", "Shake Effect", "Logo Reveal", "Cinematic FX", "Beat Sync", "Velocity Edit", "Overlay Pack", "Reels Motion"],
+    "Invitation": ["Wedding Card", "Birthday Card", "Haldi Invite", "Reception Card", "Naming Ceremony", "Marathi Card", "Video Invite", "Digital Invite"],
+    "Video FX": ["Green Screen", "Transition", "Cinematic LUT", "Sound FX", "Blur Effect", "Flash Effect", "Reels FX", "Fire Overlay"],
+    "Background": ["Studio Background", "Wedding Background", "Festival Background", "Nature Background", "AI Background", "Blur Background", "Dark Background", "Light Rays BG"],
+    "Text Effect": ["Gold Text", "Fire Text", "Neon Text", "3D Text", "Marathi Text", "Birthday Text", "Cinematic Text", "Logo Text"]
+  };
+  var VALIDATION_LABEL_WHITELIST = VALIDATION_CATEGORY_WHITELIST.concat([
+    "Photo Retouch",
+    "Photo Cleaning",
+    "Color Grading",
+    "Wedding Edit",
+    "HD Enhance",
+    "Background Change",
+    "ChatGPT Prompt",
+    "Midjourney Prompt",
+    "Video Prompt",
+    "Thumbnail Prompt",
+    "Text Animation",
+    "Shake Effect",
+    "Logo Reveal",
+    "Cinematic FX",
+    "Beat Sync",
+    "Velocity Edit",
+    "Overlay Pack",
+    "Reels Motion",
+    "Wedding Card",
+    "Birthday Card",
+    "Haldi Invite",
+    "Reception Card",
+    "Naming Ceremony",
+    "Marathi Card",
+    "Video Invite",
+    "Digital Invite",
+    "Green Screen",
+    "Transition",
+    "Cinematic LUT",
+    "Sound FX",
+    "Blur Effect",
+    "Flash Effect",
+    "Reels FX",
+    "Fire Overlay",
+    "Studio Background",
+    "Wedding Background",
+    "Festival Background",
+    "Nature Background",
+    "AI Background",
+    "Blur Background",
+    "Dark Background",
+    "Light Rays BG",
+    "Gold Text",
+    "Fire Text",
+    "Neon Text",
+    "3D Text",
+    "Marathi Text",
+    "Birthday Text",
+    "Cinematic Text",
+    "Logo Text"
+  ]);
   var VALIDATION_AI_TOOL_ALIASES = (function () {
     var aliases = Object.create(null);
     [
@@ -1340,7 +1327,20 @@ var PLX = (function () {
       var badLabels = labelValues.map(function (value) { return String(value == null ? '' : value).trim(); }).filter(Boolean).filter(function (value) {
         return !validationWhitelistMatch(value, VALIDATION_LABEL_WHITELIST);
       });
-      if (badLabels.length) fail('LABEL_WHITELIST', 'labels', 'Unapproved label(s): ' + badLabels.join(', ') + '.');
+      if (badLabels.length) fail('LABEL_WHITELIST', 'labels', 'Use only the exact category and submenu labels shown on the blog. Unapproved: ' + badLabels.join(', ') + '.');
+      if (labelValues.length) {
+        var categoryName = category.found && validationValuePresent(category.value) ? String(category.value).trim() : String(labelValues[0] == null ? '' : labelValues[0]).trim();
+        var canonicalCategory = VALIDATION_CATEGORY_WHITELIST.filter(function (name) { return name.toLowerCase() === categoryName.toLowerCase(); })[0];
+        if (!canonicalCategory) fail('LABEL_CATEGORY_REQUIRED', 'labels', 'Section 11 must start with one exact top-level blog category.');
+        else {
+          if (String(labelValues[0] == null ? '' : labelValues[0]).trim().toLowerCase() !== canonicalCategory.toLowerCase()) fail('LABEL_CATEGORY_FIRST', 'labels', 'The top-level category must be the first Section 11 label.');
+          var childLabels = MGS_CATEGORY_LABELS[canonicalCategory] || [];
+          var wrongLevel = labelValues.slice(1).map(function (value) { return String(value == null ? '' : value).trim(); }).filter(Boolean).filter(function (value) {
+            return !childLabels.some(function (child) { return child.toLowerCase() === value.toLowerCase(); });
+          });
+          if (wrongLevel.length) fail('LABEL_CATEGORY_MISMATCH', 'labels', 'Labels must be submenu labels under ' + canonicalCategory + ': ' + wrongLevel.join(', ') + '.');
+        }
+      }
     }
     var aiToolFields = [validationField(p, ['aiTool', 'ai_tool', 'tool']), validationField(p, ['aiTools', 'ai_tools']), validationField(p, ['tools'])];
     var unknownTools = [];
@@ -1477,7 +1477,7 @@ var PLX = (function () {
     parseMarkdown: parseMarkdown, classifyHeading: classifyHeading, normHeading: normHeading,
     extractStep4: extractStep4, analyzeCustomization: analyzeCustomization, applyValues: applyValues,
     countIn: countIn, shortTitle: shortTitle, sanitizeFileName: sanitizeFileName, filenames: filenames,
-    APPROVED_LABELS: VALIDATION_LABEL_WHITELIST, APPROVED_CATEGORIES: VALIDATION_CATEGORY_WHITELIST,
+    APPROVED_LABELS: VALIDATION_LABEL_WHITELIST, APPROVED_CATEGORIES: VALIDATION_CATEGORY_WHITELIST, CATEGORY_LABELS: MGS_CATEGORY_LABELS,
     detectRole: detectRole, derive: derive, validate: validate, validatePromptFields: validatePromptFields, responsiveLayoutAudit: responsiveLayoutAudit, thumbnailAltFromTitle: thumbnailAltFromTitle,
     extractFeatures: extractFeatures, cleanTitle: cleanTitle, cleanInline: cleanInline,
     stripBullets: stripBullets, normSection: normSection, PRESET_NAMES: PRESET_NAMES, THUMB_TEMPLATES: THUMB_TEMPLATES,
@@ -3240,11 +3240,15 @@ var PLX = (function () {
       }
     });
     if (!tokens.length) labelErrors.push('At least one approved label is required.');
-    if (invalid.length) labelErrors.push('Unapproved label(s): ' + invalid.join(', ') + '.');
-    /* MGS-UP-02: the Publisher-added category label is not counted against the SEO label cap. */
-    if (tokens.length - (category && normalized[0] === category ? 1 : 0) > C.labelMax) labelErrors.push('Labels may contain no more than ' + C.labelMax + ' items.');
-    if (category && (!normalized.length || normalized[0] !== category)) labelErrors.push('The selected category must be the first label.');
-    if (otherCategories.length) labelErrors.push('Only the selected MGS category may appear as a category label.');
+    if (invalid.length) labelErrors.push('Unapproved label(s): ' + invalid.join(', ') + '. Use the exact blog category and submenu names.');
+    if (tokens.length > C.labelMax) labelErrors.push('Category plus submenu labels may contain no more than ' + C.labelMax + ' items total.');
+    if (category && (!normalized.length || normalized[0] !== category)) labelErrors.push('The selected top-level category must be the first label.');
+    if (otherCategories.length) labelErrors.push('Only the selected top-level category may appear as a category label.');
+    if (category) {
+      var allowedChildren = MGS_CATEGORY_LABELS[category] || [];
+      var misplacedLabels = normalized.filter(function (label) { return label !== category && !allowedChildren.some(function (child) { return child.toLowerCase() === label.toLowerCase(); }); });
+      if (misplacedLabels.length) labelErrors.push('Submenu labels must belong to ' + category + ': ' + misplacedLabels.join(', ') + '.');
+    }
     errors = errors.concat(labelErrors);
     if (!slugRaw) errors.push('Permalink is required.');
     else if (!publisherSlugIsCanonical(slugRaw)) errors.push('Permalink must be a unique lowercase a-z, 0-9, hyphen slug with no year (70 characters maximum).');
@@ -3348,7 +3352,9 @@ var PLX = (function () {
         MGS_CATEGORY_WHITELIST.forEach(function (categoryOption) {
           out.push('<option value="' + escA(categoryOption) + '"' + (selectedCategory === categoryOption ? ' selected' : '') + '>' + escT(categoryOption) + '</option>');
         });
-        out.push('</select></div>');
+        out.push('</select>');
+        var categorySubmenuLabels = selectedCategory ? (MGS_CATEGORY_LABELS[selectedCategory] || []) : [];
+        out.push('<div class="mgs-lib-hint">Approved submenu labels: ' + escT(categorySubmenuLabels.length ? categorySubmenuLabels.join(' · ') : 'Select a category to see its labels.') + '</div></div>');
       }
       out.push('<div class="mgs-lib-field' + (row.isBody ? ' mgs-lib-body' : '') + (isAlt ? ' alt-section' : '') + (isMeta ? ' meta-section' : '') + '">');
       out.push('<div class="mgs-lib-flab section-header"><div class="mgs-lib-field-heading">');
@@ -3748,7 +3754,7 @@ var PLX = (function () {
     '**10 · THUMBNAIL IMAGE GENERATOR PROMPT**',
     'Split-screen 1200x630 thumbnail, deep black background, bold uppercase title on the left, BEFORE (left, red label) and AFTER (right, green label) from the attached source images, yellow feature bar at the bottom.', '',
     '**11 · LABELS (SEO)**',
-    'Skin Retouching, Photo Retouch, Portrait Editing, Flux Prompt', '',
+    'Photo Editing, Photo Retouch', '',
     '**12 · PERMALINK**',
     'professional-high-end-skin-retouching-prompt', '',
     '**13 · SEARCH DESCRIPTION**',
@@ -3808,7 +3814,7 @@ var PLX = (function () {
     "Motion Graphics Studio branding: MGS Prompt Library Engine v2.5.5 Enterprise Production",
     "Mission: Provide 50 high-quality, SEO-ready, Blogger-compatible AI photo editing prompts per category with exact 13-section structure, real texture preservation, and live customization via Step 4 variables.",
     "Template version: v5.0 (compatible with legacy 9-section, locked 13-section)",
-    "Category information: Each file represents one category (e.g., Photo Retouch, Photo Cleaning, Color Grading, Wedding Edit). Primary category must be first label in Section 11, max 5 labels total.",
+    "Category information: Each file uses one exact top-level blog category (e.g., Photo Editing); Section 11 starts with that category followed only by its exact submenu labels (e.g., Color Grading). Maximum 5 labels total.",
     "Every prompt must follow these 13 sections. The engine also reads legacy 9-section libraries.",
     "",
     "---",
@@ -3816,52 +3822,31 @@ var PLX = (function () {
     "# TEMPLATE GUIDE — READ BEFORE WRITING",
     "",
     "## CATEGORY SELECTOR",
-    "Restore original category selector. Choose the primary category for this library. Primary category MUST be the first label in Section 11.",
-    "Selector rule: one primary category per prompt, max 5 labels total, primary first.",
+    "Choose exactly one top-level CATEGORY from the live blog navigation. Use the exact category name as the first Section 11 label.",
+    "Choose only submenu labels nested under that category. Section 11 format: Top-level Category, Submenu Label 1, Submenu Label 2, ...; maximum 5 labels total, no unrelated SEO slugs.",
     "",
-    "## CATEGORY BLOCK",
-    "Restore original category selector:",
-    "Choose the primary category for this library. Primary category MUST be the first label in Section 11.",
-    "Selector rule: one primary category per prompt, max 5 labels total, primary first.",
-    "Include original approved categories (use exactly as written):",
-    "- Photo Retouch",
-    "- Photo Cleaning",
-    "- Color Grading",
-    "- Wedding Edit",
-    "- HD Enhance",
-    "- AI Art",
-    "- Background Removal",
-    "- Portrait Editing",
-    "- Skin Retouch",
-    "- Object Removal",
-    "- Background Replacement",
-    "- Face Cleanup",
+    "## BLOG CATEGORY AND SUBMENU LABEL HIERARCHY",
+    "Use these exact names and levels from the blog. Do not rename, flatten, or move a submenu label to another category:",
+    "- Photo Editing: Photo Retouch, Photo Cleaning, Color Grading, Wedding Edit, HD Enhance, Background Change",
+    "- AI Prompt: ChatGPT Prompt, Midjourney Prompt, Video Prompt, Thumbnail Prompt",
+    "- Motion Graphics: Text Animation, Shake Effect, Logo Reveal, Cinematic FX, Beat Sync, Velocity Edit, Overlay Pack, Reels Motion",
+    "- Invitation: Wedding Card, Birthday Card, Haldi Invite, Reception Card, Naming Ceremony, Marathi Card, Video Invite, Digital Invite",
+    "- Video FX: Green Screen, Transition, Cinematic LUT, Sound FX, Blur Effect, Flash Effect, Reels FX, Fire Overlay",
+    "- Background: Studio Background, Wedding Background, Festival Background, Nature Background, AI Background, Blur Background, Dark Background, Light Rays BG",
+    "- Text Effect: Gold Text, Fire Text, Neon Text, 3D Text, Marathi Text, Birthday Text, Cinematic Text, Logo Text",
     "",
     "## CATEGORY NAME BLOCK",
-    "Category Name Block — Use exact category name as primary label. This block defines the category for batch generation.",
-    "Format: Category: {Exact Category Name}",
-    "Example: Category: Photo Retouch",
-    "Primary label rule: Category Name Block value MUST match first label in Section 11.",
-    "Batch rule: One category per file, 50 prompts per category file.",
-    "",
-    "## REFERENCE LINKS",
-    "Blog link: https://www.motiongraphicsstudio.com (replace with your Blogger blog URL)",
-    "Engine reference: Prompt Library Engine v2.5.5 Enterprise Production – https://github.com/drm442001/Test-prompt-library-engine-v2.5.html",
-    "GitHub raw placeholder: https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/YOUR_CATEGORY_PROMPTS.md",
-    "Output filename instructions:",
-    "- Before: {number} {Full Title} Before.jpg (e.g., 1 Professional High-End Skin Retouching Prompt (2026) Before.jpg)",
-    "- After: {number} {Full Title} After.jpg",
-    "- Thumb: {number} {Full Title}_cover.jpg (suffix options: _cover.jpg, cover.jpg, -cover.jpg, thumb.jpg, _thumb.jpg, -thumb.jpg)",
-    "- Use exact Before/After suffix for role detection, role detected from filename not upload order",
+    "Category Name Block defines the top-level blog category for each prompt batch.",
+    "Format: Category: {one exact top-level category above}",
+    "Format: Subcategory: {one or more exact submenu labels nested under that category}",
+    "Example: Category: Photo Editing; Subcategory: Color Grading",
+    "Section 11 starts with the top-level category, followed only by its selected submenu labels.",
+    "Batch rule: One top-level category per file; each file may focus on one of its submenu labels.",
     "",
     "## APPROVED LABELS",
-    "Restore the complete Approved Labels list. No category removed. No labels removed.",
-    "Primary labels (must be first in Section 11):",
-    "- Photo Retouch, Photo Cleaning, Color Grading, Wedding Edit, HD Enhance, Background Removal, Portrait Editing, Skin Retouch, Object Removal, Background Replacement, Face Cleanup, AI Art",
-    "Secondary labels (SEO, max 4 additional, lowercase slugs):",
-    "- skin-retouch, portrait-editing, blemish-removal, headshot-editing, wedding-editing, color-correction, hd-enhance, background-clean, background-removal, object-removal, ai-prompt, 2026-tutorial, before-after, photoshop-alternative, flux-prompt, firefly-prompt, midjourney-prompt, leonardo-prompt, stable-diffusion-prompt",
-    "Label rules: comma separated, no trailing comma, max 5 total, primary category first, lowercase slugs for secondary.",
-    "",
+    "Only the exact category and submenu names in the hierarchy above are approved. Do not add legacy category names, SEO keyword slugs, years, or free-form labels.",
+    "Use one top-level category first, followed by 1–4 submenu labels belonging to it. Maximum 5 labels total; comma separated; no trailing comma.",
+    "Every prompt in one file must use the same top-level category. Choose submenu labels that actually match the prompt.",
     "## RULES",
     "Restore all original rules. Do not remove formatting instructions.",
     "Rule 1: Every prompt must follow 13 sections in locked order 1-13. Section headings must be exactly **1 · POST TITLE** etc. with bold and middle dot.",
@@ -3876,7 +3861,7 @@ var PLX = (function () {
     "Rule 10: Section 8 COMPATIBLE AI TOOLS — Recommended / Suitable / Limited / Not recommended, engine never invents this list, list 4-7 tools with accurate compatibility.",
     "Rule 11: Section 9 HOW TO USE THIS PROMPT — Step 1-6, Step 4 is source of truth for variables, format -> [Variable Name] = allowed / values / here, include Expected Output, Tips & Variations, Tool-specific tips.",
     "Rule 12: Section 10 THUMBNAIL IMAGE GENERATOR PROMPT — Optional, if absent engine shows labelled GENERATED fallback using preset (Premium Dark, Cinematic Gold, Neon Purple, Minimal Clean), 1200x630 spec, must include FIRST attached image = BEFORE and SECOND attached image = AFTER placeholders.",
-    "Rule 13: Section 11 LABELS (SEO) — Primary category first, max 5 labels, comma separated, no trailing comma.",
+    "Rule 13: Section 11 LABELS (SEO) — Exact top-level blog category first, followed only by submenu labels nested under it; max 5 labels total, comma separated, no trailing comma.",
     "Rule 14: Section 12 PERMALINK — lowercase-hyphenated-slug, a-z0-9 and hyphen only, unique per library, no year in slug, 70 chars max.",
     "Rule 15: Section 13 SEARCH DESCRIPTION — 120-150 characters exactly, no bracket variables, SEO summary, avoid unnecessary 2026 stuffing, include main benefit.",
     "Rule 16: Before/After image filenames must contain Before/After suffix, role detected from filename not upload order, support jpg/jpeg/png/webp.",
@@ -3899,7 +3884,7 @@ var PLX = (function () {
     "- [ ] Compatible AI Tools 4-7 tools with Recommended/Suitable/Limited/Not recommended accurate compatibility no fake",
     "- [ ] How To Use Step 1-6 with Step 4 Customize block using -> [Name] = values, Expected Output, Tips & Variations",
     "- [ ] Thumbnail Generator Prompt 1200x630 spec with FIRST attached image = BEFORE and SECOND attached image = AFTER placeholders or leave empty for GENERATED",
-    "- [ ] Labels max 5 primary first comma separated no trailing comma complete list",
+    "- [ ] Section 11 has exact top-level blog category first and only submenu labels from that category; max 5 total, comma separated, no trailing comma",
     "- [ ] Permalink lowercase-hyphenated-slug unique no year 70 chars max",
     "- [ ] Search Description 120-150 chars exactly no [Variable] avoid unnecessary 2026",
     "- [ ] Variables declared in Step 4 and used in Section 3 and Section 6 exact []",
@@ -3911,11 +3896,11 @@ var PLX = (function () {
     "",
     "## BATCH INSTRUCTIONS",
     "Restore original Batch Instructions:",
-    "- Generate 50 prompts per category file, numbered Prompt #1 to Prompt #50.",
+    "- Generate 50 prompts per top-level category file or selected subcategory batch, numbered Prompt #1 to Prompt #50.",
     "- Each prompt block starts with ## Prompt #N and contains exact 13 sections.",
     "- Keep --- separator between prompts for readability.",
-    "- Do not mix categories in one file, one primary category per file.",
-    "- Primary category must be first label in Section 11 for every prompt in batch.",
+    "- Do not mix top-level categories in one file; every prompt uses the same parent category.",
+    "- Exact top-level category must be first in Section 11; following labels must be its approved submenu labels.",
     "- Validate batch import in Prompt Library Engine v2.5.5 – 0 errors before export.",
     "- Batch naming: {Category}-Prompts.md (e.g., Photo-Retouch-Prompts.md)",
     "",
@@ -3947,7 +3932,7 @@ var PLX = (function () {
     "- Negative Prompt: list plastic skin, waxy, blurred pores, distorted features, watermark.",
     "- Compatible AI Tools: test each tool, mark Recommended if it keeps texture, Suitable if low denoise, Limited if blunt, Not recommended if re-renders.",
     "- How To Use: Step 1 high-res export, Step 2 paste prompt low strength, Step 3 3:2 crop, Step 4 customize, Step 5 generate 3-4 variations compare at 100%, Step 6 refine with negative.",
-    "- Labels: primary category first, then 2-4 SEO secondary, max 5.",
+    "- Labels: exact top-level category first, then 1-4 exact submenu labels from that category, max 5 total.",
     "- Permalink: mirror title without year, lowercase hyphens.",
     "- Search Description: compelling 120-150 chars, include main benefit, avoid unnecessary 2026.",
     "Common mistakes:",
@@ -3955,7 +3940,7 @@ var PLX = (function () {
     "- Introduction >60 words or <40 words",
     "- Missing [Variable] in Section 6 but declared in Step 4",
     "- Step 4 using = without -> or missing brackets",
-    "- Labels >5 or primary not first",
+    "- Labels >5, top-level category not first, or a submenu label from another category",
     "- Permalink with uppercase or spaces",
     "- Search Description <120 or >150 chars",
     "",
@@ -4025,7 +4010,7 @@ var PLX = (function () {
     "**8 · COMPATIBLE AI TOOLS**\\n[Recommended / Suitable / Limited - the engine never invents this list. Example: ChatGPT Images — Recommended; Adobe Firefly — Recommended; Stable Diffusion — Suitable; Midjourney — Limited; Flux — Suitable; Leonardo — Suitable]",
     "**9 · HOW TO USE THIS PROMPT**\\nStep 1: Export source portrait at highest resolution and crop to head-and-shoulders.\\nStep 2: Upload into img2img or Generative Edit, paste this prompt, keep edit strength low.\\nStep 3: Frame everything at 3:2 landscape.\\nStep 4: Customize these variables:\\n  -> [SUBJECT TYPE] = young woman / male executive / bridal close-up\\n  -> [FACIAL AREA TO SCULPT] = cheekbones / jawline / forehead\\n  -> [LIGHTING FEEL] = beauty dish / large softbox / north-facing window\\nStep 5: Generate 3-4 variations and compare at 100% zoom.\\nStep 6: Refine using negative prompt if needed.\\n\\n**Expected Output:**\\n→ Even skin tone\\n→ Preserved pores\\n\\n**Tips & Variations:**\\n• Natural skin texture\\n• Sharp focus\\n\\nTool-specific tips:\\n• ChatGPT Images: Upload reference + photorealistic high detail\\n• Adobe Firefly: Photo content type subtle strength\\n• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5\\n• Midjourney: --ar 3:2 --v 6.0 --style raw\\n• Flux: Flux.1-dev guidance 3.5\\n• Leonardo: Canvas inpainting low strength",
     "**10 · THUMBNAIL IMAGE GENERATOR PROMPT**\\n[Optional - if absent the engine shows a labelled generated fallback. Example: Split-screen 1200x630 thumbnail, left raw portrait with blemishes, right clean after result, dark charcoal background with purple divider, Bold text overlay, premium AI editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.]",
-    "**11 · LABELS (SEO)**\\n[Primary category first, max 5 labels. Example: Photo Retouch, Photo Cleaning, HD Enhance, skin-retouch, portrait-editing]",
+    "**11 · LABELS (SEO)**\\n[Exact top-level category first, then only its exact submenu labels; max 5 total. Example: Photo Editing, Color Grading]",
     "**12 · PERMALINK**\\n[lowercase-hyphenated-slug. Example: professional-high-end-skin-retouching-prompt]",
     "**13 · SEARCH DESCRIPTION**\\n[120-150 characters exactly. Example: High-end AI skin retouching prompt that removes blemishes and shine while keeping real pores. Natural magazine-quality portraits. Avoid unnecessary 2026.]",
     ""
