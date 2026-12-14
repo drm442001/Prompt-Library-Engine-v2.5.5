@@ -2090,8 +2090,50 @@ var PLX = (function () {
     });
     return compatibilityPromptFormat(value, fields, count, '');
   }
+  var LEGACY_CATEGORY_PARENT = {
+    'photo retouch': 'Photo Editing', 'photo cleaning': 'Photo Editing', 'color grading': 'Photo Editing',
+    'wedding edit': 'Photo Editing', 'hd enhance': 'Photo Editing', 'background removal': 'Photo Editing',
+    'portrait editing': 'Photo Editing', 'skin retouch': 'Photo Editing', 'object removal': 'Photo Editing',
+    'background replacement': 'Photo Editing', 'face cleanup': 'Photo Editing', 'ai art': 'AI Prompt'
+  };
+  var LEGACY_LABEL_SUBCATEGORY = {
+    'background removal': 'Background Change', 'background replacement': 'Background Change',
+    'portrait editing': 'Photo Retouch', 'skin retouch': 'Photo Retouch',
+    'object removal': 'Photo Cleaning', 'face cleanup': 'Photo Cleaning'
+  };
+  function canonicalizeImportedBlogLabels(prompt) {
+    var fields = prompt && prompt.fields, raw = prompt && prompt.raw;
+    if (!fields || !raw) return;
+    var tokens = String(fields.labels || '').split(',').map(function (value) { return String(value || '').trim(); }).filter(Boolean);
+    if (!tokens.length) return;
+    var categories = PLX.APPROVED_CATEGORIES || [], taxonomy = PLX.CATEGORY_LABELS || {}, first = tokens[0];
+    var category = categories.filter(function (value) { return value.toLowerCase() === first.toLowerCase(); })[0] || LEGACY_CATEGORY_PARENT[first.toLowerCase()];
+    if (!category || !taxonomy[category]) return;
+    var allowed = taxonomy[category], normalized = [category], seen = Object.create(null);
+    function addChild(value) {
+      var key = String(value || '').trim().toLowerCase(), child = '';
+      if (!key) return;
+      child = allowed.filter(function (label) {
+        var labelKey = label.toLowerCase(), tokenSlug = key.replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''), labelSlug = labelKey.replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+        return labelKey === key || labelSlug === tokenSlug;
+      })[0] || LEGACY_LABEL_SUBCATEGORY[key];
+      if (child && allowed.indexOf(child) !== -1 && !seen[child]) {
+        seen[child] = true;
+        if (normalized.length < 5) normalized.push(child);
+      }
+    }
+    var legacyPrimary = LEGACY_LABEL_SUBCATEGORY[first.toLowerCase()];
+    if (legacyPrimary) addChild(legacyPrimary);
+    tokens.forEach(addChild);
+    var canonical = normalized.join(', ');
+    if (canonical !== fields.labels) {
+      fields.labels = canonical;
+      raw.labels = canonical;
+    }
+  }
   function normalizeCompatibilityLibrary(parsed, sourceName, rawInput, module) {
     var prompts = (parsed.prompts || []).map(function (prompt, index) { return normalizeCompatibilityPrompt(prompt, index, parsed.tier); });
+    prompts.forEach(canonicalizeImportedBlogLabels);
     var hasLegacy = prompts.some(function (prompt) { return prompt.tier === 'legacy'; });
     var hasEnterprise = prompts.some(function (prompt) { return prompt.tier === 'v5.0'; });
     var tier = hasLegacy && hasEnterprise ? 'mixed' : hasEnterprise ? 'v5.0' : hasLegacy ? 'legacy' : (parsed.tier || 'unknown');
@@ -2124,6 +2166,7 @@ var PLX = (function () {
     var module = compatibilityModule(name, '');
     var libraryFormat = detectPromptFormat(data);
     var prompts = list.map(function (prompt, index) { return normalizeCompatibilityPrompt(prompt, index, libraryFormat === 'mixed' ? '' : libraryFormat); });
+    prompts.forEach(canonicalizeImportedBlogLabels);
     var hasLegacy = prompts.some(function (prompt) { return prompt.tier === 'legacy'; });
     var hasEnterprise = prompts.some(function (prompt) { return prompt.tier === 'v5.0'; });
     var tier = hasLegacy && hasEnterprise ? 'mixed' : hasEnterprise ? 'v5.0' : hasLegacy ? 'legacy' : libraryFormat || 'unknown';
@@ -3245,7 +3288,7 @@ var PLX = (function () {
     if (category && (!normalized.length || normalized[0] !== category)) labelErrors.push('The selected top-level category must be the first label.');
     if (otherCategories.length) labelErrors.push('Only the selected top-level category may appear as a category label.');
     if (category) {
-      var allowedChildren = MGS_CATEGORY_LABELS[category] || [];
+      var allowedChildren = PLX.CATEGORY_LABELS[category] || [];
       var misplacedLabels = normalized.filter(function (label) { return label !== category && !allowedChildren.some(function (child) { return child.toLowerCase() === label.toLowerCase(); }); });
       if (misplacedLabels.length) labelErrors.push('Submenu labels must belong to ' + category + ': ' + misplacedLabels.join(', ') + '.');
     }
@@ -3353,7 +3396,7 @@ var PLX = (function () {
           out.push('<option value="' + escA(categoryOption) + '"' + (selectedCategory === categoryOption ? ' selected' : '') + '>' + escT(categoryOption) + '</option>');
         });
         out.push('</select>');
-        var categorySubmenuLabels = selectedCategory ? (MGS_CATEGORY_LABELS[selectedCategory] || []) : [];
+        var categorySubmenuLabels = selectedCategory ? (PLX.CATEGORY_LABELS[selectedCategory] || []) : [];
         out.push('<div class="mgs-lib-hint">Approved submenu labels: ' + escT(categorySubmenuLabels.length ? categorySubmenuLabels.join(' · ') : 'Select a category to see its labels.') + '</div></div>');
       }
       out.push('<div class="mgs-lib-field' + (row.isBody ? ' mgs-lib-body' : '') + (isAlt ? ' alt-section' : '') + (isMeta ? ' meta-section' : '') + '">');
