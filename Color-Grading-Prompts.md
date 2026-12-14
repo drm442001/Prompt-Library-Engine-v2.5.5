@@ -1,7 +1,7 @@
 ## Prompt #1
 
 **1 · POST TITLE**
-Professional Portrait Color Grading for Skin Tones (2026)
+Professional Portrait Color Grading for Skin Tones
 
 **2 · INTRODUCTION**
 A full portrait grade that turns a flat, unedited capture into magazine-ready colour: skin brought to a healthy natural warmth, contrast shaped across the tonal range and any camera cast neutralised. Built for portrait photographers, studio owners and headshot specialists who need a repeatable grade that keeps every face looking like the person in front of the lens.
@@ -10,7 +10,7 @@ A full portrait grade that turns a flat, unedited capture into magazine-ready co
 A studio headshot straight from the camera, flat picture-profile tone with almost no separation between light and shade, dull lifeless skin with a slight green-magenta sensor cast, uneven lighting leaving one cheek brighter than the other, washed-out colour across the whole frame, visible luminance noise in the shadows, a background grey that has picked up the wall colour, lips and eyes lacking colour depth, hair tones merging into the backdrop, slight clipping on the forehead highlight, fabric colour muted and muddy, no roll-off in the highlights, overall image looking soft and unfinished, ordinary unedited camera RAW rendered flat, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Professional portrait color grading prompt before and after split thumbnail for skin tones 2026
+Professional portrait color grading prompt before and after split thumbnail for skin tones
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a flat studio headshot with dull skin, a slight sensor cast and almost no tonal separation
@@ -66,7 +66,7 @@ Tool-specific tips:
 • Canva AI: limit it to a consistent social preset for non-client work, and never rely on it for a proof
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat ungraded studio headshot with dull skin, a slight sensor cast and weak tonal separation; right side shows the same portrait with warm natural skin, clean whites and shaped contrast while pores and hair detail remain visible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SKIN TONE GRADED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat ungraded studio headshot with dull skin, a slight sensor cast and weak tonal separation; right side shows the same portrait with warm natural skin, clean whites and shaped contrast while pores and hair detail remain visible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SKIN TONE GRADED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -80,7 +80,7 @@ Grade portrait skin tones with an AI prompt that neutralises cast, shapes contra
 ## Prompt #2
 
 **1 · POST TITLE**
-Cinematic Teal and Orange Color Grading Prompt (2026)
+Cinematic Teal and Orange Color Grading Prompt
 
 **2 · INTRODUCTION**
 A controlled teal-and-orange grade built the way a film colourist builds it: teal pushed into shadows, orange reserved for skin and highlights, with the two kept separate so faces never tint green. Built for filmmakers, photographers and content studios chasing a cinematic still without the flat, over-used filter look.
@@ -89,7 +89,7 @@ A controlled teal-and-orange grade built the way a film colourist builds it: tea
 A cinematic still of a man at an open window in the late afternoon, shot flat with a log-style picture profile, low contrast and a neutral grey wash across the whole frame, shadows carrying no colour at all, skin looking pale and slightly sallow, a brick wall outside rendered muddy brown, blue jeans looking grey-blue, the window light flat and white rather than warm, highlights clipped with no roll-off, black hair merging into a dark jacket with no separation, dust and colour noise visible in the shadow areas, an ungraded and lifeless image, ordinary unedited log capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Cinematic teal and orange color grading prompt before and after split thumbnail for film stills 2026
+Cinematic teal and orange color grading prompt before and after split thumbnail for film stills
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a flat log-style film still with grey shadows, pale skin and clipped window highlights
@@ -145,7 +145,7 @@ Tool-specific tips:
 • Canva AI: reserve it for social crops where a light filter is acceptable and the master grade stays in the edit
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat log-style film still with grey shadows, pale skin and clipped window light; right side shows the same frame graded with teal shadows and warm skin while faces stay natural and highlight roll-off is visible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "TEAL & ORANGE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat log-style film still with grey shadows, pale skin and clipped window light; right side shows the same frame graded with teal shadows and warm skin while faces stay natural and highlight roll-off is visible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "TEAL & ORANGE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -159,7 +159,7 @@ Apply cinematic teal and orange grading with an AI prompt that separates shadow 
 ## Prompt #3
 
 **1 · POST TITLE**
-Vintage Film Color Grading with a Portra Look (2026)
+Vintage Film Color Grading with a Portra Look
 
 **2 · INTRODUCTION**
 A photochemical emulation grade that gives digital frames the gentle warmth and forgiving highlights of a colour negative: soft skin, faded blacks, grain with structure and no harsh roll-off. Built for wedding, travel and lifestyle photographers who want a film look that survives close inspection instead of reading as a filter laid on top.
@@ -168,7 +168,7 @@ A photochemical emulation grade that gives digital frames the gentle warmth and 
 A candid outdoor lifestyle frame of a woman laughing at a café table, captured digitally with clinical sharpness, high-contrast micro detail on the skin, hard clipped highlights on the white cup, deep black shadows under the table, an uninteresting neutral grey in the background wall, oversaturated red awning bleeding into nearby tones, no grain anywhere in the image, a perfectly clean and slightly sterile digital rendering, cool fluorescent bounce inside the shade areas, harsh transition from lit to shadowed skin, an overall look that is technically correct and visually lifeless, ordinary unedited digital capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Vintage film color grading prompt with a Portra look before and after split thumbnail 2026
+Vintage film color grading prompt with a Portra look before and after split thumbnail
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a clinically sharp digital lifestyle frame with clipped highlights, black shadows and no grain
@@ -224,7 +224,7 @@ Tool-specific tips:
 • Flux: use it only where the frame needs texture, and finish the palette in an editor that can hold a curve precisely
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a clinically sharp digital lifestyle frame with clipped highlights, black shadows and no grain; right side shows the same frame with warm negative colour, soft highlight roll-off, faded blacks and fine visible grain. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FILM EMULATION" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a clinically sharp digital lifestyle frame with clipped highlights, black shadows and no grain; right side shows the same frame with warm negative colour, soft highlight roll-off, faded blacks and fine visible grain. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FILM EMULATION" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -238,7 +238,7 @@ Emulate colour-negative film with an AI prompt that softens highlight roll-off, 
 ## Prompt #4
 
 **1 · POST TITLE**
-Moody Dark Cinematic Color Grading for Night Scenes (2026)
+Moody Dark Cinematic Color Grading for Night Scenes
 
 **2 · INTRODUCTION**
 A low-key grade that builds mood without deleting information: cool desaturated tones, deep but readable shadows and a single light source carrying the frame. Built for night photographers, music-video stills crews and storytellers who want darkness that still shows faces, textures and the geometry of a scene.
@@ -247,7 +247,7 @@ A low-key grade that builds mood without deleting information: cool desaturated 
 A night street photograph of a figure under a single sodium streetlight, shot flat with a neutral grey wash, muddy shadows blocking the doorway and shopfront detail, cool blue ambient fill turning the whole frame grey-blue, wet asphalt reflecting a flat white glare, skin looking drained with no warmth from the lamp, contrast weak across the frame with the brightest highlight barely brighter than the midtone, colour noise scattered in the darkest areas of the upper frame, an uninteresting black sky with no separation, a lit window that reads as white rather than warm, damp walls rendered featureless, ordinary unedited night capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Moody dark cinematic color grading prompt before and after split thumbnail for night scenes 2026
+Moody dark cinematic color grading prompt before and after split thumbnail for night scenes
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a flat night street frame with muddy shadows, grey-blue ambience and no contrast between light and shade
@@ -303,7 +303,7 @@ Tool-specific tips:
 • Flux: restrict its work to wet surfaces and wall texture, and leave the highlight falloff to a tonal tool
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat night street frame with muddy shadows, grey-blue ambience and almost no contrast; right side shows the same frame with cool desaturated mood, deep readable shadows and one warm lamp carrying the scene. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "MOODY NIGHT GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat night street frame with muddy shadows, grey-blue ambience and almost no contrast; right side shows the same frame with cool desaturated mood, deep readable shadows and one warm lamp carrying the scene. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "MOODY NIGHT GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -317,7 +317,7 @@ Grade night scenes with an AI prompt that sets deep readable shadows, cool mood 
 ## Prompt #5
 
 **1 · POST TITLE**
-Vibrant Lifestyle Color Grading for Outdoor Photos (2026)
+Vibrant Lifestyle Color Grading for Outdoor Photos
 
 **2 · INTRODUCTION**
 An outdoor grade that enriches colour without crossing into neon: greens given depth, skies kept believable, skin protected while everything around it gains life. Built for travel creators, lifestyle photographers and brands whose feeds need consistent warmth and punch that still looks like the day that was actually shot.
@@ -326,7 +326,7 @@ An outdoor grade that enriches colour without crossing into neon: greens given d
 A travel lifestyle photograph of a woman walking through a market street, captured on an overcast afternoon with flat even light, dull grey-green foliage along the lane, a muted blue sky barely separated from the buildings, fabric colours washed and slightly muddy, skin looking pale and neutral with no warmth, low micro-contrast across the whole frame, shadows weak with no depth, highlights dull rather than bright, painted walls leaning toward beige, food stalls losing colour in the midtones, the image technically sharp but visually sleepy, ordinary unedited digital capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Vibrant lifestyle color grading prompt before and after split thumbnail for outdoor travel photos 2026
+Vibrant lifestyle color grading prompt before and after split thumbnail for outdoor travel photos
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a flat overcast market-street frame with dull foliage, muddy fabric colour and pale skin
@@ -382,7 +382,7 @@ Tool-specific tips:
 • Canva AI: limit it to final crop-time adjustments for a grid preview, never for the delivered master file
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat overcast market-street frame with dull foliage, muddy fabric colour and pale skin; right side shows the same frame with richer greens, a believable sky and warm natural skin while the day's soft light stays honest. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "VIBRANT YET NATURAL" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat overcast market-street frame with dull foliage, muddy fabric colour and pale skin; right side shows the same frame with richer greens, a believable sky and warm natural skin while the day's soft light stays honest. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "VIBRANT YET NATURAL" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -396,7 +396,7 @@ Boost outdoor lifestyle frames with an AI prompt that deepens foliage, sky and f
 ## Prompt #6
 
 **1 · POST TITLE**
-Blockbuster Hollywood Color Grading for Film Stills (2026)
+Blockbuster Hollywood Color Grading for Film Stills
 
 **2 · INTRODUCTION**
 A theatrical grade that gives a still the scale of a feature release: deep controlled blacks, warm skin against cool environments and clean colour separation across the frame. Built for film stills departments, music-video crews and photographers who want blockbuster weight without the crushed, muddy look a heavy-handed preset usually leaves behind.
@@ -405,7 +405,7 @@ A theatrical grade that gives a still the scale of a feature release: deep contr
 A wide action still of a man turning toward an exploding doorway, shot flat on a log profile with a grey veil over the whole frame, shadows blocked into a single muddy mass, highlights on the fireball clipped with no internal gradient, skin rendered pale and slightly sallow under mixed fire and moonlight, debris and smoke losing separation against a flat background, fabric folds on the jacket merging with shade, no colour distinction between the warm firelight and the cool night air beyond, the frame bright in a broad and unfocused way rather than dramatically, ordinary unedited log capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Blockbuster Hollywood color grading prompt before and after split thumbnail for cinematic film stills 2026
+Blockbuster Hollywood color grading prompt before and after split thumbnail for cinematic film stills
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a flat log action still with blocked shadows, clipped fire highlights and pale unspecific skin
@@ -461,7 +461,7 @@ Tool-specific tips:
 • Canva AI: reserve it for cropping and export sizing after the grade is approved, never for the grade itself
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat log action still with blocked shadows, clipped fire highlights and pale skin; right side shows the same frame with deep readable blacks, warm skin against a cool environment and separated colour families. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BLOCKBUSTER GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat log action still with blocked shadows, clipped fire highlights and pale skin; right side shows the same frame with deep readable blacks, warm skin against a cool environment and separated colour families. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BLOCKBUSTER GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -475,7 +475,7 @@ Grade cinematic stills with an AI prompt that sets deep readable blacks, warm sk
 ## Prompt #7
 
 **1 · POST TITLE**
-Soft Pastel Color Grading for Portrait and Fine Art (2026)
+Soft Pastel Color Grading for Portrait and Fine Art
 
 **2 · INTRODUCTION**
 A pastel grade that lowers the volume without losing the picture: restrained saturation, gentle contrast, delicate highlights and skin that stays creamy rather than flat. Built for children's photographers, fine-art printers, stationery brands and portrait studios whose work needs softness with structure instead of a washed-out filter.
@@ -484,7 +484,7 @@ A pastel grade that lowers the volume without losing the picture: restrained sat
 An indoor portrait of a child beside a bright window, captured with crisp digital rendering, saturated primary colours in the toy blocks behind her, hard contrast between a sunlit cheek and a deep shade side, bright specular highlights on the nose with abrupt edges, saturated red in a jumper dominating the frame, deep blacks in the hair against a white wall, harsh colour transitions along the window light, skin showing every micro-contrast detail with clinical sharpness, a slightly cool shade cast on the shadow side, an overall look that is technically clean but visually loud, ordinary unedited digital capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Soft pastel color grading prompt before and after split thumbnail for portrait and fine art work 2026
+Soft pastel color grading prompt before and after split thumbnail for portrait and fine art work
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a crisp window-lit portrait with saturated primaries, hard contrast and abrupt highlight edges
@@ -540,7 +540,7 @@ Tool-specific tips:
 • Flux: use it where tonal transitions matter most, and finish hue restraint in a precision colour editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a crisp window-lit child portrait with saturated primaries, hard contrast and abrupt highlight edges; right side shows the same portrait with muted pastel colour, gentle contrast and soft rounded highlights while eyes and hair detail stay sharp. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SOFT PASTEL" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a crisp window-lit child portrait with saturated primaries, hard contrast and abrupt highlight edges; right side shows the same portrait with muted pastel colour, gentle contrast and soft rounded highlights while eyes and hair detail stay sharp. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SOFT PASTEL" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -554,7 +554,7 @@ Soften portraits with an AI prompt that mutes colour, compresses contrast and ro
 ## Prompt #8
 
 **1 · POST TITLE**
-HDR Cinematic Color Grading for Landscape Photos (2026)
+HDR Cinematic Color Grading for Landscape Photos
 
 **2 · INTRODUCTION**
 A tonal-range grade that recovers detail at both ends of an exposure and then makes it look cinematic rather than artificially crisp. Built for landscape, architecture and travel shooters whose RAW files hold more than the default render shows, and who need shadow and highlight recovery without the halos that ruin an otherwise good frame.
@@ -563,7 +563,7 @@ A tonal-range grade that recovers detail at both ends of an exposure and then ma
 A mountain lake landscape at sunrise with a bright sky and a dark foreground, captured with the sky clipped to a flat pale wash above the ridge, foreground pine detail blocked into a dark mass with no visible branches, a hard tonal cliff where the shaded slope meets the sunlit water, mid-tone contrast weak across the whole frame, colour thin and desaturated where exposure failed, slight magenta noise in the shadow areas, snow patches on the far ridge blending into sky with no separation, the water surface carrying no reflection detail, an image whose real scene range was wider than the render shows, ordinary unedited RAW default render, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-HDR cinematic color grading prompt before and after split thumbnail for landscape photography 2026
+HDR cinematic color grading prompt before and after split thumbnail for landscape photography
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a sunrise lake frame with a clipped sky, blocked foreground detail and thin desaturated colour
@@ -619,7 +619,7 @@ Tool-specific tips:
 • Flux: confine its work to texture inside recovered shadows, leaving distant haze and the horizon edge untouched
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a sunrise lake frame with a clipped sky, blocked foreground and thin colour; right side shows the same frame with recovered sky gradient, open shadow detail and clean edges along every ridge and silhouette. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "RANGE RECOVERED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a sunrise lake frame with a clipped sky, blocked foreground and thin colour; right side shows the same frame with recovered sky gradient, open shadow detail and clean edges along every ridge and silhouette. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "RANGE RECOVERED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading, HD Enhance
@@ -633,7 +633,7 @@ Recover landscape exposure with an AI prompt that opens shadows, rebuilds sky gr
 ## Prompt #9
 
 **1 · POST TITLE**
-Instagram Reels Color Grading for Social Frames (2026)
+Instagram Reels Color Grading for Social Frames
 
 **2 · INTRODUCTION**
 A social-first grade tuned for small screens: clean contrast, warm skin, boosted colour and a subtle glow that survives heavy compression. Built for creators, studios and brands cutting vertical video stills into feeds, where the frame competes with a hundred others and a muddy, flat image simply disappears mid-scroll.
@@ -642,7 +642,7 @@ A social-first grade tuned for small screens: clean contrast, warm skin, boosted
 A vertical creator frame of a woman holding a coffee cup on a studio step, shot with flat neutral colour, low contrast between face and background, slightly dull skin with a cool cast from a large softbox, muted brick wall tones behind her, a dark jacket losing detail against the shadow edge, no separation between hair and background, colour that shifts unpredictably between lit and shaded areas, soft overall micro-contrast across the image, a look that reads washed out at thumbnail size, minor compression artefacts already visible in the flat mid-tones, ordinary unedited social-video frame, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Instagram Reels color grading prompt before and after split thumbnail for social media frames 2026
+Instagram Reels color grading prompt before and after split thumbnail for social media frames
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a flat vertical social frame with dull skin, muted wall colour and no subject separation
@@ -698,7 +698,7 @@ Tool-specific tips:
 • Canva AI: limit it to the layout stage, exporting at the platform's exact pixel size rather than resizing afterwards
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat vertical creator frame with dull skin, muted wall colour and no subject separation; right side shows the same frame with clean mid-tone contrast, warm skin, richer colour and a subtle controlled glow that survives a feed crop. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FEED-READY GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat vertical creator frame with dull skin, muted wall colour and no subject separation; right side shows the same frame with clean mid-tone contrast, warm skin, richer colour and a subtle controlled glow that survives a feed crop. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FEED-READY GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -712,7 +712,7 @@ Grade social frames with an AI prompt that builds thumbnail-safe contrast, warm 
 ## Prompt #10
 
 **1 · POST TITLE**
-Matte Film Color Grading for Fashion Editorials (2026)
+Matte Film Color Grading for Fashion Editorials
 
 **2 · INTRODUCTION**
 A matte grade with lifted blacks, muted saturation and elegant softness that reads as editorial rather than underexposed. Built for fashion photographers, lookbook designers and editorial teams who want the restrained film feel of a printed magazine page, with fabric texture and skin still intact beneath the fade.
@@ -721,7 +721,7 @@ A matte grade with lifted blacks, muted saturation and elegant softness that rea
 A fashion editorial frame of a model against a concrete wall in soft north light, captured with crisp modern digital contrast, deep black shadows behind the shoulder that lose the garment edge, saturated colour in a burgundy coat competing with the skin, hard highlight transitions on the cheekbone and collarbone, high micro-contrast exaggerating every fabric fibre, an overall look that is sharp but commercial rather than editorial, colour that leans slightly green in the shade, no tonal unity between skin and background, deep shadow areas blocking the hand and cuff detail, ordinary unedited digital capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Matte film color grading prompt before and after split thumbnail for fashion editorial images 2026
+Matte film color grading prompt before and after split thumbnail for fashion editorial images
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a crisp editorial frame with crushed shoulder shadow, loud coat colour and hard highlight edges
@@ -777,7 +777,7 @@ Tool-specific tips:
 • Flux: limit it to tonal transition work, keeping garment hue decisions inside a colour-managed editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a crisp fashion editorial frame with crushed shoulder shadow, loud coat colour and hard highlight edges; right side shows the same frame with lifted matte blacks, muted colour and soft tonal transitions while garment outline and skin detail stay intact. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "MATTE FILM LOOK" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a crisp fashion editorial frame with crushed shoulder shadow, loud coat colour and hard highlight edges; right side shows the same frame with lifted matte blacks, muted colour and soft tonal transitions while garment outline and skin detail stay intact. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "MATTE FILM LOOK" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -791,7 +791,7 @@ Create a matte film editorial look with an AI prompt that lifts blacks selective
 ## Prompt #11
 
 **1 · POST TITLE**
-Premium Studio Portrait Color Grading for Magazines (2026)
+Premium Studio Portrait Color Grading for Magazines
 
 **2 · INTRODUCTION**
 A high-end studio grade that corrects skin tone precisely, then dresses the whole frame with elegant contrast and a whisper of warmth in the highlights. Built for studio owners, beauty photographers and magazine retouchers who deliver faces that must survive a double-page spread and a print proof without turning orange or flat.
@@ -800,7 +800,7 @@ A high-end studio grade that corrects skin tone precisely, then dresses the whol
 A studio beauty portrait on a seamless grey backdrop, shot with technically correct exposure but an uneven tone across the face, one side slightly warmer where the key light falls and the other cooler in shade, skin looking flat with visible redness around the nose and cheeks, a backdrop that has drifted neutral-green from the wall colour, deep shadows under the jaw carrying no colour at all, hair merging into the background at its darkest edge, fabric whites reading grey, contrast weak across the mid-tones, micro-contrast exaggerating dry patches on the lips, no roll-off in the forehead highlight, a clean but commercially dull image, ordinary unedited studio capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Premium studio portrait color grading prompt before and after split thumbnail for magazine work 2026
+Premium studio portrait color grading prompt before and after split thumbnail for magazine work
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a studio beauty portrait with uneven skin tone, a green-shifted backdrop and weak mid-tone contrast
@@ -856,7 +856,7 @@ Tool-specific tips:
 • Flux: use it on backdrop gradient only, keeping every decision about the face inside a colour-managed editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a studio beauty portrait with uneven skin tone, a green-shifted backdrop and weak mid-tone contrast; right side shows the same portrait with corrected skin, elegant contrast and soft highlight roll-off while pores and hair detail stay visible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "EDITORIAL SKIN GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a studio beauty portrait with uneven skin tone, a green-shifted backdrop and weak mid-tone contrast; right side shows the same portrait with corrected skin, elegant contrast and soft highlight roll-off while pores and hair detail stay visible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "EDITORIAL SKIN GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading, HD Enhance
@@ -870,7 +870,7 @@ Grade studio portraits with an AI prompt that evens skin across light and shade,
 ## Prompt #12
 
 **1 · POST TITLE**
-Cinematic Night Blue Color Grading for Urban Frames (2026)
+Cinematic Night Blue Color Grading for Urban Frames
 
 **2 · INTRODUCTION**
 A night-blue cinematic grade that unifies an urban frame into cool tone while letting the city's own lights stay warm and believable. Built for street photographers, unit stills crews and music-video shooters who want that high-end nocturnal look without the flat blue wash that turns skin into a colour swatch and lamps into white holes.
@@ -879,7 +879,7 @@ A night-blue cinematic grade that unifies an urban frame into cool tone while le
 A night street frame of a figure crossing a wet road between shopfronts, shot with a mixed and undecided colour balance, sodium orange and cool white LED fighting each other across the same pavement, shadows carrying a muddy green cast from a faulty auto white balance, shop window light blown into shapeless white rectangles, wet asphalt reflecting colour that does not match its sources, skin rendered sallow and uneven between the two light families, deep black areas with no visible tone, colour noise scattered across the dark upper third, an overall look that is chaotic rather than atmospheric, ordinary unedited night capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Cinematic night blue color grading prompt before and after split thumbnail for urban night frames 2026
+Cinematic night blue color grading prompt before and after split thumbnail for urban night frames
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a chaotic night street frame with mixed colour casts, blown shop windows and muddy green shade
@@ -935,7 +935,7 @@ Tool-specific tips:
 • Flux: restrict it to road surface and reflection work, and leave palette unity to a tonal tool
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a chaotic night street with mixed colour casts, blown shop windows and muddy green shadows; right side shows the same street unified into cinematic blue while lamps stay warm, skin stays natural and reflections match their sources. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NIGHT BLUE GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a chaotic night street with mixed colour casts, blown shop windows and muddy green shadows; right side shows the same street unified into cinematic blue while lamps stay warm, skin stays natural and reflections match their sources. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NIGHT BLUE GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -949,7 +949,7 @@ Grade urban night frames with an AI prompt that unifies cool ambient blue, prote
 ## Prompt #13
 
 **1 · POST TITLE**
-Film Noir Color Grading for Dramatic Portraits (2026)
+Film Noir Color Grading for Dramatic Portraits
 
 **2 · INTRODUCTION**
 A noir grade that reconstructs the look of a 1940s print: hard key light, deep but readable shadow, tight monochrome contrast and the faintest cool tint where a lab drifted. Built for portrait photographers, costume and theatre teams and editorial storytellers who want drama that comes from lighting logic rather than from simply turning an image black and white.
@@ -958,7 +958,7 @@ A noir grade that reconstructs the look of a 1940s print: hard key light, deep b
 A portrait of a man in a coat and hat under a single hard light, shot flat with the modern camera's default tone curve, weak separation between lit and shadowed sides of the face, shadow areas lifted into generic grey instead of falling deep, mid-tones crowded together with no structure, colour neutral and slightly warm from a tungsten bulb, no grain anywhere in the frame, an even and unfashioned contrast that reads as a documentary capture, background detail competing with the subject, hard edge of the hat shadow crossing the eyes without much tonal difference above and below it, and skin rendered with clinical micro-contrast, ordinary unedited digital capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Film noir color grading prompt before and after split thumbnail for dramatic portrait photography 2026
+Film noir color grading prompt before and after split thumbnail for dramatic portrait photography
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a flat single-light portrait with weak shadow separation, crowded mid-tones and no grain
@@ -1014,7 +1014,7 @@ Tool-specific tips:
 • Flux: rely on it for light falloff and texture, and leave the final print curve to a dedicated editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat single-light portrait with weak shadow separation, crowded mid-tones and no grain; right side shows the same frame rebuilt as noir monochrome with a hard key, deep readable shadow, a faint cool tint in shade and fine print grain. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FILM NOIR GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat single-light portrait with weak shadow separation, crowded mid-tones and no grain; right side shows the same frame rebuilt as noir monochrome with a hard key, deep readable shadow, a faint cool tint in shade and fine print grain. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FILM NOIR GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -1028,7 +1028,7 @@ Build a film noir portrait grade with an AI prompt that shapes hard monochrome c
 ## Prompt #14
 
 **1 · POST TITLE**
-Golden Hour Cinematic Color Grading for Portraits (2026)
+Golden Hour Cinematic Color Grading for Portraits
 
 **2 · INTRODUCTION**
 A warm grade that turns a flat sunset frame into cinematic golden light: skin glowing along the sun edge, shadows open and cool, colour pushed to richness without crossing into orange. Built for wedding, engagement and travel photographers whose best frames are shot into the sun.
@@ -1037,7 +1037,7 @@ A warm grade that turns a flat sunset frame into cinematic golden light: skin gl
 A backlit portrait of a couple standing in a field in the last minutes before sunset, captured with the camera protecting the highlights so the couple's faces fell into a flat dark mass, sun flare washing the upper corner into a pale shapeless patch, warm light recorded without any real colour depth, shadows under the jaw and hair blocking detail, skin neutral-grey where it should be warm, dry grass losing its gold to a muddy yellow, sky above the horizon rendering as a dull washed gradient with no colour, hair edge lit but with no separation from the sky behind it, contrast weak overall with the frame looking underexposed rather than atmospheric, ordinary unedited backlit capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Golden hour cinematic color grading prompt before and after split thumbnail for backlit portraits 2026
+Golden hour cinematic color grading prompt before and after split thumbnail for backlit portraits
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a backlit couple portrait with flat dark faces, a washed sun flare and muddy gold grass
@@ -1093,7 +1093,7 @@ Tool-specific tips:
 • Flux: apply it to grass, fabric and rim texture, then finish skin hue in a precision colour editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a backlit couple portrait with flat dark faces, a washed sun flare and muddy gold grass; right side shows the same frame with glowing skin along the sun edge, open cool shadow, a structured flare and rich warm colour. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "GOLDEN HOUR GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a backlit couple portrait with flat dark faces, a washed sun flare and muddy gold grass; right side shows the same frame with glowing skin along the sun edge, open cool shadow, a structured flare and rich warm colour. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "GOLDEN HOUR GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading, Wedding Edit
@@ -1107,7 +1107,7 @@ Grade backlit portraits with an AI prompt that opens faces, warms key light and 
 ## Prompt #15
 
 **1 · POST TITLE**
-Cool Blue Tone Color Grading for Corporate Headshots (2026)
+Cool Blue Tone Color Grading for Corporate Headshots
 
 **2 · INTRODUCTION**
 A restrained cool grade for professional imagery: clean neutral colour, subtle blue in the background and shade, crisp whites and skin that stays convincingly warm. Built for corporate photographers, studio chains and personal-brand studios delivering LinkedIn and website portraits where the image must read modern without turning the subject into a medical scan.
@@ -1116,7 +1116,7 @@ A restrained cool grade for professional imagery: clean neutral colour, subtle b
 A corporate headshot of a man in a navy suit against a light grey studio wall, captured with an uneven and slightly warm cast from mixed room lighting, skin ruddy across the nose and cheeks, the grey backdrop carrying a yellow tint from a nearby wooden desk, white shirt fabric sitting grey rather than clean, contrast soft with the suit merging into the background at the shoulder, one ear brighter than the other from an unbalanced key, fabric texture flattened by in-camera noise reduction, and an overall look that reads like an unsnapshotted snapshot rather than a professional portrait, ordinary unedited studio capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Cool blue tone color grading prompt before and after split thumbnail for corporate headshots 2026
+Cool blue tone color grading prompt before and after split thumbnail for corporate headshots
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a corporate headshot with a warm room cast, ruddy skin and a yellowed grey backdrop
@@ -1172,7 +1172,7 @@ Tool-specific tips:
 • Canva AI: fine for layout-level colour matching, but deliver the master grade from a colour-managed editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a corporate headshot with a warm room cast, ruddy skin and a yellowed grey backdrop; right side shows the same portrait with a clean cool backdrop, neutral shirt white and calm natural skin while texture and identity are untouched. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CORPORATE COOL" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a corporate headshot with a warm room cast, ruddy skin and a yellowed grey backdrop; right side shows the same portrait with a clean cool backdrop, neutral shirt white and calm natural skin while texture and identity are untouched. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CORPORATE COOL" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -1186,7 +1186,7 @@ Grade corporate headshots with an AI prompt that cools backdrop and shade, clean
 ## Prompt #16
 
 **1 · POST TITLE**
-Warm Sunset Color Grading for Travel and Couples (2026)
+Warm Sunset Color Grading for Travel and Couples
 
 **2 · INTRODUCTION**
 A sunset grade that deepens orange and pink where the sky already earned them, keeps skin human, and stops the frame sliding into a uniform orange wash. Built for travel photographers, elopement shooters and content studios whose sunset frames carry the memory of a place, and who need warmth with structure rather than a filter laid over everything.
@@ -1195,7 +1195,7 @@ A sunset grade that deepens orange and pink where the sky already earned them, k
 A couple photographed on a ridge minutes after the sun dropped below the horizon, captured with the sky rendered as a pale flat gradient from washed yellow to grey-blue, cloud edges losing their pink entirely, the couple's skin neutral and slightly sallow against the fading light, their clothing colours dulled by the low exposure, warm sky colour bleeding onto faces as an uneven orange patch near one cheek while the rest stays grey, foreground grass turning muddy brown with no gold left in it, the horizon area carrying banding, shadow under the chin blocking into a flat dark shape, highlights on the shoulder clipped with no warm tone in them, ordinary unedited post-sunset capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Warm sunset color grading prompt before and after split thumbnail for travel and couple photography 2026
+Warm sunset color grading prompt before and after split thumbnail for travel and couple photography
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a post-sunset couple frame with a pale flat sky, dull clothing colour and uneven skin warmth
@@ -1251,7 +1251,7 @@ Tool-specific tips:
 • Flux: restrict its work to foreground texture and fabric, leaving sky and face grading to tonal tools
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a post-sunset couple frame with a pale flat sky, dull clothing colour and uneven warmth on faces; right side shows the same frame with a deep graded sky, warm even skin and gold returned to the foreground grass. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SUNSET WARMTH" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a post-sunset couple frame with a pale flat sky, dull clothing colour and uneven warmth on faces; right side shows the same frame with a deep graded sky, warm even skin and gold returned to the foreground grass. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SUNSET WARMTH" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -1265,7 +1265,7 @@ Grade sunset frames with an AI prompt that deepens sky colour, keeps skin natura
 ## Prompt #17
 
 **1 · POST TITLE**
-Cyberpunk Neon Color Grading for Night Cities (2026)
+Cyberpunk Neon Color Grading for Night Cities
 
 **2 · INTRODUCTION**
 A neon-driven night grade built around real signage: electric blues, pinks and purples kept separated, blacks held clean, and skin that survives a saturated street. Built for urban photographers, music-video crews and game or film stills teams who want a cyberpunk atmosphere grounded in a photographed location rather than a glowing wallpaper.
@@ -1274,7 +1274,7 @@ A neon-driven night grade built around real signage: electric blues, pinks and p
 A rain-soaked street at night with a figure under a canopy of shop signs, captured with the camera's auto balance flattening the neon into pale washed versions of their colours, magenta and cyan bleeding into one muddy purple across the wet road, black areas lifted and grey from long-exposure noise, sign lettering slightly clipped with no internal colour depth, skin rendered sallow and lit from the wrong direction relative to the signs, colour noise scattered across the dark upper frame, reflections on wet asphalt that do not match their sources, an overall look that is chaotic and muddy rather than electric, ordinary unedited night capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Cyberpunk neon color grading prompt before and after split thumbnail for night city photography 2026
+Cyberpunk neon color grading prompt before and after split thumbnail for night city photography
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a wet night street with washed neon, muddy mixed reflections and lifted grey blacks
@@ -1330,7 +1330,7 @@ Tool-specific tips:
 • Flux: keep it to road and fabric texture, and never let its pass include a storefront or a face
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a wet night street with washed neon, muddy merged reflections and lifted grey blacks; right side shows the same street with separated neon hues, deep clean blacks and reflections matched to their sources while signage stays legible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NEON CITY GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a wet night street with washed neon, muddy merged reflections and lifted grey blacks; right side shows the same street with separated neon hues, deep clean blacks and reflections matched to their sources while signage stays legible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NEON CITY GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -1344,7 +1344,7 @@ Grade neon night streets with an AI prompt that separates hues, keeps blacks cle
 ## Prompt #18
 
 **1 · POST TITLE**
-Vintage 1970s Color Grading for Retro Film Looks (2026)
+Vintage 1970s Color Grading for Retro Film Looks
 
 **2 · INTRODUCTION**
 A period grade that reproduces what a 1970s colour print actually looked like after fifty years: warmed yellow in the midtones, softened contrast, quiet blues and grain with size. Built for family-storytelling photographers, costume and set teams, album artwork designers and anyone whose retro look needs to survive the scrutiny of someone who owns prints from that decade.
@@ -1353,7 +1353,7 @@ A period grade that reproduces what a 1970s colour print actually looked like af
 A family photograph taken in a kitchen with warm wood panelling, shot digitally with modern clinical clarity, colours rendering clean and neutral with no age, deep blacks under the table with no fade, harsh white highlights on a ceramic worktop, skin showing sharp modern micro-contrast and every pore, saturated greens from a refrigerator door standing out against everything else, an image with no tonal unity, no grain and no colour drift, contrast too strong for the period being evoked, edges far too crisp, an overall look that reads as a modern file wearing a costume, ordinary unedited digital capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Vintage 1970s color grading prompt before and after split thumbnail for retro film looks 2026
+Vintage 1970s color grading prompt before and after split thumbnail for retro film looks
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a clinically sharp modern frame with neutral colour, hard contrast, saturated greens and no grain
@@ -1409,7 +1409,7 @@ Tool-specific tips:
 • Flux: use it for fabric and surface texture only, and finish the era curve in a colour-managed editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a clinically sharp modern frame with neutral colour, hard contrast and no grain; right side shows the same frame with warm faded midtones, muted period colour, soft roll-off and sized grain while faces and clothing detail stay intact. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "1970s PRINT LOOK" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a clinically sharp modern frame with neutral colour, hard contrast and no grain; right side shows the same frame with warm faded midtones, muted period colour, soft roll-off and sized grain while faces and clothing detail stay intact. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "1970s PRINT LOOK" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -1423,7 +1423,7 @@ Reproduce a 1970s print with an AI prompt that fades blacks, warms midtones and 
 ## Prompt #19
 
 **1 · POST TITLE**
-Modern Fashion Editorial Color Grading for Lookbooks (2026)
+Modern Fashion Editorial Color Grading for Lookbooks
 
 **2 · INTRODUCTION**
 An editorial grade with clean contrast, true garment colour and rich but disciplined skin, tuned for lookbooks where twenty outfits must look like one shoot. Built for fashion photographers, e-commerce studios and brand content teams whose images carry product decisions, so colour accuracy is a commercial requirement rather than a stylistic preference.
@@ -1432,7 +1432,7 @@ An editorial grade with clean contrast, true garment colour and rich but discipl
 A fashion lookbook frame of a model against a pale studio cyclorama, captured with weak flat contrast, garment colours rendering slightly dull and inconsistent, an off-white knit appearing grey, a deep green coat sitting muddy in shade with its texture blocked, skin neutral with no depth or luminance separation, the cyclorama carrying an uneven gradient with a visible hot spot behind the subject, shadow edges under the arm and hem showing banding, fabric weave softened by in-camera noise reduction, colour slightly cooler in the model's back half than the front, and an overall look that reads as an ungraded test frame rather than a catalogue image, ordinary unedited studio capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Modern fashion editorial color grading prompt before and after split thumbnail for lookbook images 2026
+Modern fashion editorial color grading prompt before and after split thumbnail for lookbook images
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a flat lookbook frame with dull garment colour, a spotted cyclorama gradient and blocked coat texture
@@ -1488,7 +1488,7 @@ Tool-specific tips:
 • Flux: use it only on the cyclorama and shadow falloff, leaving every garment decision to a colour-managed editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat lookbook frame with dull garment colour, a spotted cyclorama gradient and blocked coat texture; right side shows the same frame with accurate product colour, editorial contrast and a smooth even backdrop while fabric weave stays crisp. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "EDITORIAL COLOUR" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat lookbook frame with dull garment colour, a spotted cyclorama gradient and blocked coat texture; right side shows the same frame with accurate product colour, editorial contrast and a smooth even backdrop while fabric weave stays crisp. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "EDITORIAL COLOUR" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading, HD Enhance
@@ -1502,7 +1502,7 @@ Grade lookbook frames with an AI prompt that keeps garment colour accurate, adds
 ## Prompt #20
 
 **1 · POST TITLE**
-Dramatic Black and White Color Grading with Cool Tint (2026)
+Dramatic Black and White Color Grading with Cool Tint
 
 **2 · INTRODUCTION**
 A monochrome grade with a whisper of colour: high-contrast greyscale with a faint cool cast confined to the shadows, so drama comes from tone rather than from a filter. Built for portrait photographers, gallery and fine-art printers and editorial teams whose black-and-white work must hold detail in prints rather than collapse into a poster.
@@ -1511,7 +1511,7 @@ A monochrome grade with a whisper of colour: high-contrast greyscale with a fain
 A dramatic portrait of a woman half-turned into a single hard light against a dark wall, captured in colour with a mixed and slightly warm cast from a tungsten key, redness visible on the lit cheek, a background grey carrying a yellow-green tint from the painted wall, contrast flat across the mid-tones with lit and shaded sides of the face sitting at similar brightness, deep shadow areas blocked with no separation between jacket and background, no grain anywhere in the image, highlights on the cheekbone with a hard abrupt edge, and an overall rendering that is technically clean but emotionally neutral, ordinary unedited digital capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Dramatic black and white color grading with cool tint before and after split thumbnail portrait 2026
+Dramatic black and white color grading with cool tint before and after split thumbnail portrait
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a half-lit portrait in flat colour with a yellow-green wall cast and blocked shadow separation
@@ -1567,7 +1567,7 @@ Tool-specific tips:
 • Flux: rely on it for texture and edge falloff, and keep the value map and tint inside a precision editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a half-lit colour portrait with flat contrast, a yellow-green wall cast and blocked shadow separation; right side shows the same frame converted to high-contrast monochrome with a faint cool tint confined to shadows and an intact eye catchlight. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "TINTED MONOCHROME" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a half-lit colour portrait with flat contrast, a yellow-green wall cast and blocked shadow separation; right side shows the same frame converted to high-contrast monochrome with a faint cool tint confined to shadows and an intact eye catchlight. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "TINTED MONOCHROME" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -1581,7 +1581,7 @@ Build dramatic monochrome with an AI prompt that maps tonal separation, blocks n
 ## Prompt #21
 
 **1 · POST TITLE**
-Teal and Magenta Color Grading for Action Stills (2026)
+Teal and Magenta Color Grading for Action Stills
 
 **2 · INTRODUCTION**
 A two-tone cinematic grade that swaps the usual orange for magenta: teal pushed into shadow, magenta carried by highlights and rim light, and skin fenced off from both. Built for action, motorsport, fitness and sci-fi stills teams who want a modern blockbuster palette with enough discipline that faces do not turn pink.
@@ -1590,7 +1590,7 @@ A two-tone cinematic grade that swaps the usual orange for magenta: teal pushed 
 A wide action still of a climber pulling onto a ledge at altitude, shot flat with an undecided colour balance, grey-teal shade that reads as a camera error rather than a choice, sunlit skin pale and slightly yellow, the magenta of a harness strap clashing with everything around it, low contrast across rock and figure with the two merging into one busy mid-tone mass, distant snow losing separation from an overexposed sky, no colour relationship between the warm sunlit rock and the cold shade beyond, faint colour noise in the deep shadow under the ledge, an ordinary unedited capture with no palette logic, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Teal and magenta color grading prompt before and after split thumbnail for cinematic action stills 2026
+Teal and magenta color grading prompt before and after split thumbnail for cinematic action stills
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a flat action still with accidental grey-teal shade, pale yellow skin and no tonal separation
@@ -1646,7 +1646,7 @@ Tool-specific tips:
 • Flux: confine its work to rock and fabric texture, leaving the two-family palette to a colour-managed editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat action still with accidental grey-teal shade, pale yellow skin and no tonal separation; right side shows the same frame with deliberate teal shadows, magenta carried by sunlight and rim light, and skin protected inside natural hue. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "TEAL & MAGENTA" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat action still with accidental grey-teal shade, pale yellow skin and no tonal separation; right side shows the same frame with deliberate teal shadows, magenta carried by sunlight and rim light, and skin protected inside natural hue. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "TEAL & MAGENTA" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -1660,7 +1660,7 @@ Apply a teal and magenta cinematic grade with an AI prompt that fences skin off 
 ## Prompt #22
 
 **1 · POST TITLE**
-Rich Skin Tone Color Grading for Natural Portraits (2026)
+Rich Skin Tone Color Grading for Natural Portraits
 
 **2 · INTRODUCTION**
 A skin-first grade that adds depth and evenness to complexions of every tone without plastic smoothing or an orange shift. Built for portrait and family photographers, beauty studios and headshot specialists whose clients notice a bad grade on a face long before they notice anything else in the frame.
@@ -1669,7 +1669,7 @@ A skin-first grade that adds depth and evenness to complexions of every tone wit
 A family portrait of three people outdoors in open shade, captured with a cool grey cast that drains life from every face, skin looking flat with no visible transition from lit forehead to shaded jaw, uneven redness across noses and cheeks, dull lips and irises with no colour depth, mixed colour between the three subjects because the camera exposed for the brightest face, slight muddiness where shadow meets skin, a background green sitting louder than any face in the frame, faint colour noise in darker hair, no micro-contrast around the eyes, and skin rendered with the same dull softness as clothing fabric, ordinary unedited digital capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Rich skin tone color grading prompt before and after split thumbnail for natural portraits 2026
+Rich skin tone color grading prompt before and after split thumbnail for natural portraits
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — an outdoor family portrait with cool drained skin, redness across noses and no facial depth
@@ -1725,7 +1725,7 @@ Tool-specific tips:
 • Flux: limit it to background tone work, and keep every skin decision inside a precision colour editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows an outdoor family portrait with cool drained skin, redness across noses and flat faces; right side shows the same portrait with even lively skin on three subjects, a calm background and every pore and shade transition preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "RICH SKIN TONES" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows an outdoor family portrait with cool drained skin, redness across noses and flat faces; right side shows the same portrait with even lively skin on three subjects, a calm background and every pore and shade transition preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "RICH SKIN TONES" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -1739,7 +1739,7 @@ Enrich portrait skin with an AI prompt that restores tonal transition, calms red
 ## Prompt #23
 
 **1 · POST TITLE**
-Cinematic Anamorphic Color Grading for Wide Shots (2026)
+Cinematic Anamorphic Color Grading for Wide Shots
 
 **2 · INTRODUCTION**
 A widescreen grade that borrows anamorphic behaviour honestly: horizontal streaks on the brightest lights, oval highlights, gentle edge falloff and a cool theatrical palette. Built for filmmakers, drone and vehicle shooters and stills photographers whose wide frames need the feel of a scope lens without glued-on lens artefacts.
@@ -1748,7 +1748,7 @@ A widescreen grade that borrows anamorphic behaviour honestly: horizontal streak
 A very wide cinematic shot of a car on an empty highway at dusk, captured with round point lights and no horizontal flare, small street lamps rendering as plain circles, the frame showing flat digital contrast with hard highlight clipping on the headlight cores, sharp corner-to-corner modern lens rendering with no falloff, colour neutral and slightly grey in the distance, the sky gradient banding across its width, chrome on the car reflecting a shapeless white, no oval character to any specular, mid-tones crowded together without theatrical separation, an image that reads as a wide digital capture with nothing about it suggesting anamorphic glass, ordinary unedited capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Cinematic anamorphic color grading prompt before and after split thumbnail for wide film shots 2026
+Cinematic anamorphic color grading prompt before and after split thumbnail for wide film shots
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a wide dusk highway frame with round lights, clipped headlights and flat modern lens rendering
@@ -1804,7 +1804,7 @@ Tool-specific tips:
 • Flux: restrict it to road and surface texture, keeping optical artefacts to tools that can mask individual lights
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a wide dusk highway frame with round lights, clipped headlights and flat modern rendering; right side shows the same frame with restrained horizontal streaks, oval speculars, soft corner falloff and a cool theatrical palette while the car and road stay sharp. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "ANAMORPHIC LOOK" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a wide dusk highway frame with round lights, clipped headlights and flat modern rendering; right side shows the same frame with restrained horizontal streaks, oval speculars, soft corner falloff and a cool theatrical palette while the car and road stay sharp. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "ANAMORPHIC LOOK" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -1818,7 +1818,7 @@ Add anamorphic character to wide frames with an AI prompt that confines flare to
 ## Prompt #24
 
 **1 · POST TITLE**
-Soft Fog Color Grading for Moody Landscape Frames (2026)
+Soft Fog Color Grading for Moody Landscape Frames
 
 **2 · INTRODUCTION**
 An atmospheric grade that keeps fog behaving like fog: muted colour, low contrast where haze sits, and depth built from what stays soft rather than from what gets sharpened. Built for landscape and travel photographers, printmakers and editors whose moody frames depend on atmosphere and fall apart the moment a global contrast slider touches them.
@@ -1827,7 +1827,7 @@ An atmospheric grade that keeps fog behaving like fog: muted colour, low contras
 A forest lake at dawn under thick fog, captured with the camera's default tone curve flattening everything into one grey sheet, water, trees and distant ridge all sitting at nearly the same brightness, muted colour so pale it looks like a white-balance error, the near reeds lacking any density against the far tree line, a bright washed sky merging with the mist so no horizon is readable, cool shade areas carrying a slight green-grey murk, no tonal separation between successive layers of trees, wet rock rendered flat and muddy, an image where atmosphere has become a veil over the photograph rather than its subject, ordinary unedited digital capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Soft fog color grading prompt before and after split thumbnail for moody landscape photography 2026
+Soft fog color grading prompt before and after split thumbnail for moody landscape photography
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a foggy forest lake rendered as one flat grey sheet with no separation between its layers
@@ -1883,7 +1883,7 @@ Tool-specific tips:
 • Flux: use it only for near-field water and rock detail, leaving recession and haze untouched
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a foggy forest lake rendered as one flat grey sheet with no separation between its layers; right side shows the same scene with three tonal layers, muted cool colour and fine grain while the mist between trees stays exactly where the weather put it. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FOG AND DEPTH" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a foggy forest lake rendered as one flat grey sheet with no separation between its layers; right side shows the same scene with three tonal layers, muted cool colour and fine grain while the mist between trees stays exactly where the weather put it. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FOG AND DEPTH" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -1897,7 +1897,7 @@ Grade foggy landscapes with an AI prompt that separates tonal layers by distance
 ## Prompt #25
 
 **1 · POST TITLE**
-High Fashion Editorial Color Grading for Covers (2026)
+High Fashion Editorial Color Grading for Covers
 
 **2 · INTRODUCTION**
 A cover-grade treatment with bold contrast and elegant restraint: strong tonal structure, a controlled colour story and skin that stays believable under magnification. Built for fashion photographers, magazine art desks and brand campaign teams whose hero frame has to hold up as a newsstand cover, a spread and a phone crop at the same time.
@@ -1906,7 +1906,7 @@ A cover-grade treatment with bold contrast and elegant restraint: strong tonal s
 A full-length fashion frame of a model in a structured wool coat on a studio set, captured with soft flat lighting that leaves the garment shapeless, contrast weak between the coat's shadowed folds and the background, skin rendered pale and matte with no luminance structure, an olive backdrop sitting muddy and slightly yellow against a grey suit trim, deep shadow under the coat's lapel blocking with no visible fabric, the hem losing separation from the floor, colour inconsistent between lit and shaded halves of the frame, highlight edges abrupt on the cheekbone, fabric weave softened by the camera's default processing, and an image that is correctly exposed but visually ordinary, ordinary unedited studio capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-High fashion editorial color grading prompt before and after split thumbnail for magazine covers 2026
+High fashion editorial color grading prompt before and after split thumbnail for magazine covers
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a flat studio fashion frame with shapeless coat folds, pale matte skin and a muddy backdrop
@@ -1962,7 +1962,7 @@ Tool-specific tips:
 • Flux: apply it to backdrop falloff and floor separation, leaving product colour to a measured workflow
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat studio fashion frame with shapeless coat folds, pale matte skin and a muddy backdrop; right side shows the same frame with bold tonal structure, one controlled accent colour and fabric weave fully visible while skin texture stays real. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "COVER-GRADE LOOK" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat studio fashion frame with shapeless coat folds, pale matte skin and a muddy backdrop; right side shows the same frame with bold tonal structure, one controlled accent colour and fabric weave fully visible while skin texture stays real. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "COVER-GRADE LOOK" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -1976,7 +1976,7 @@ Grade fashion covers with an AI prompt that builds bold tonal structure, holds o
 ## Prompt #26
 
 **1 · POST TITLE**
-Dark Academia Color Grading for Moody Interiors (2026)
+Dark Academia Color Grading for Moody Interiors
 
 **2 · INTRODUCTION**
 A warm, shadowed grade built from old libraries and winter courtyards: deep browns, muted greens, paper-white highlights held back and shadow that keeps its detail. Built for portrait photographers, interiors shooters and content teams styling a scholarly mood, where the look must feel inherited rather than filtered over a bright room.
@@ -1985,7 +1985,7 @@ A warm, shadowed grade built from old libraries and winter courtyards: deep brow
 A portrait of a student reading in a wood-panelled study beside a tall window, captured with the camera's default bright rendering, the window light blown into a white rectangle with no gradient, the wood panelling showing as flat orange-brown with no depth, spines of books competing with the face for attention, shadows under the chair and along the skirting blocked into a black mass, skin pale and cool against the warm room, an overall colour clash between daylight shade and tungsten lamp colour, dust motes and fabric texture lost to in-camera smoothing, and a mood that reads as a modern room rather than a period one, ordinary unedited capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Dark academia color grading prompt before and after split thumbnail for moody interior portraits 2026
+Dark academia color grading prompt before and after split thumbnail for moody interior portraits
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a study portrait with blown window light, flat orange panelling, blocked shadow and cool pale skin
@@ -2041,7 +2041,7 @@ Tool-specific tips:
 • Flux: keep its pass on upholstery and wood surfaces, leaving paper and skin values to a precision editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a study portrait with blown window light, flat orange panelling, blocked shadow and cool pale skin; right side shows the same frame with deep brown and green tones, a readable window gradient and shadow that still describes furniture and fabric. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DARK ACADEMIA" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a study portrait with blown window light, flat orange panelling, blocked shadow and cool pale skin; right side shows the same frame with deep brown and green tones, a readable window gradient and shadow that still describes furniture and fabric. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DARK ACADEMIA" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -2055,7 +2055,7 @@ Grade moody interiors with an AI prompt that deepens shadow detail, tints wood a
 ## Prompt #27
 
 **1 · POST TITLE**
-Tropical Color Grading for Beach and Travel Photos (2026)
+Tropical Color Grading for Beach and Travel Photos
 
 **2 · INTRODUCTION**
 A holiday grade with discipline: saturated sea and foliage that stay inside gamut, sand kept clean rather than blown, and skin warmed without turning copper. Built for travel creators, resort and tour operators and documentary shooters whose tropical frames must look vivid on a screen and still believable in a printed album.
@@ -2064,7 +2064,7 @@ A holiday grade with discipline: saturated sea and foliage that stay inside gamu
 A beach frame of two people wading in shallow water under a high midday sun, captured with a harsh flat rendering, palm foliage reading yellow-green and stressed rather than lush, sea colour dull turquoise bleeding into a pale washed horizon, white sand clipped with no visible grain, skin over-lit and slightly orange where the sun hits directly, shadows under the waterline carrying a muddy blue cast, snorkelling gear colours looking faded, an overall look of bright dullness with weak contrast between subject and background, heat haze flattening the far shoreline, slight cyan cast across the whole image from auto white balance on the water, ordinary unedited tropical capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Tropical color grading prompt before and after split thumbnail for beach and travel photography 2026
+Tropical color grading prompt before and after split thumbnail for beach and travel photography
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a washed midday beach frame with stressed foliage, dull turquoise water and clipped white sand
@@ -2120,7 +2120,7 @@ Tool-specific tips:
 • Flux: restrict it to wave and wet-sand texture, keeping all hue decisions inside a colour-managed editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a washed midday beach frame with stressed foliage, dull turquoise water and clipped white sand; right side shows the same frame with lush natural greens, layered sea colour and textured sand while faces stay believable and in-gamut. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "TROPICAL GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a washed midday beach frame with stressed foliage, dull turquoise water and clipped white sand; right side shows the same frame with lush natural greens, layered sea colour and textured sand while faces stay believable and in-gamut. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "TROPICAL GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -2134,7 +2134,7 @@ Grade tropical frames with an AI prompt that deepens foliage and sea colour whil
 ## Prompt #28
 
 **1 · POST TITLE**
-Moody Rainy Day Color Grading for Street Photography (2026)
+Moody Rainy Day Color Grading for Street Photography
 
 **2 · INTRODUCTION**
 A wet-street grade that turns grey weather into atmosphere: cool desaturated tones, rich reflections that match their sources and shadows with colour instead of mud. Built for street and documentary photographers, editorial picture desks and travel storytellers whose best frames happen when everyone else puts the camera away.
@@ -2143,7 +2143,7 @@ A wet-street grade that turns grey weather into atmosphere: cool desaturated ton
 A pedestrian crossing a wet city street under an umbrella in steady rain, captured with the flat grey light an overcast day produces, the whole frame sitting at nearly one brightness with weak separation, wet asphalt reflecting shopfronts as shapeless pale smudges, umbrellas and jackets rendering dull and muddy in colour, a slight green cast across the shadows from a nearby glass facade, skin neutral and drained, rain streaks barely visible against the grey background, no density anywhere in the frame, distant figures merging with mist, colour noise faint in the darkest areas, an image that documents the weather but never evokes it, ordinary unedited capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Moody rainy day color grading prompt before and after split thumbnail for street photography 2026
+Moody rainy day color grading prompt before and after split thumbnail for street photography
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a flat grey crossing frame with shapeless reflections, muddy clothing colour and a green cast in shade
@@ -2199,7 +2199,7 @@ Tool-specific tips:
 • Flux: limit it to road and puddle areas, leaving accent colour and signage to a measured workflow
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat grey crossing with shapeless reflections, muddy clothing colour and a green cast in shade; right side shows the same frame with cool density, reflections matched to their sources and one garment carrying colour while rain streaks stay consistent. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "RAINY DAY MOOD" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat grey crossing with shapeless reflections, muddy clothing colour and a green cast in shade; right side shows the same frame with cool density, reflections matched to their sources and one garment carrying colour while rain streaks stay consistent. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "RAINY DAY MOOD" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -2213,7 +2213,7 @@ Grade rainy streets with an AI prompt that mutes the scene around one accent col
 ## Prompt #29
 
 **1 · POST TITLE**
-Premium Product Color Grading for Commercial Photos (2026)
+Premium Product Color Grading for Commercial Photos
 
 **2 · INTRODUCTION**
 A commercial grade where accuracy outranks style: neutral greys, clean speculars and product colour reproduced exactly as the manufacturer defined it. Built for studio photographers, e-commerce teams, packaging designers and advertising retouchers whose images are checked against a physical sample before they are ever approved.
@@ -2222,7 +2222,7 @@ A commercial grade where accuracy outranks style: neutral greys, clean speculars
 A bottle and its packaging on a seamless light backdrop, captured with a slight magenta cast from mixed studio strobes, a matte charcoal box rendering with a blue-purple bias, specular highlights on glass rendered hard with abrupt edges, reflections of the softbox and the photographer visible across the label, the backdrop sitting grey rather than clean white with a visible falloff inconsistency, product colour printed labels looking dull and slightly green in shadow, contact shadow under the bottle weak and inconsistent, dust and fingerprints on the glass catching light, and an overall look that is technically adequate but commercially unacceptable, ordinary unedited studio capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Premium product color grading prompt before and after split thumbnail for commercial product photos 2026
+Premium product color grading prompt before and after split thumbnail for commercial product photos
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a product frame with a magenta cast, dull label ink, hard speculars and reflections on the glass
@@ -2278,7 +2278,7 @@ Tool-specific tips:
 • Flux: use it for glass and shadow refinement only, and never allow a generated region to include a logo
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a product frame with a magenta cast, dull label ink, hard glass speculars and studio reflections across the packaging; right side shows the same frame neutralised and cleaned with exact product colour, soft specular roll-off and a smooth even backdrop. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "TRUE-TO-SKU COLOUR" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a product frame with a magenta cast, dull label ink, hard glass speculars and studio reflections across the packaging; right side shows the same frame neutralised and cleaned with exact product colour, soft specular roll-off and a smooth even backdrop. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "TRUE-TO-SKU COLOUR" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -2292,7 +2292,7 @@ Grade product shots with an AI prompt that neutralises cast, matches brand colou
 ## Prompt #30
 
 **1 · POST TITLE**
-Cinematic Sci-Fi Color Grading for Futuristic Frames (2026)
+Cinematic Sci-Fi Color Grading for Futuristic Frames
 
 **2 · INTRODUCTION**
 A speculative-grade treatment for interiors, vehicles and technical sets: cool dominant tones, one controlled accent light, deep readable shadow and reflections that behave like real surfaces. Built for film and video teams, prop and set photographers and concept shooters who need a future that looks engineered rather than decorated.
@@ -2301,7 +2301,7 @@ A speculative-grade treatment for interiors, vehicles and technical sets: cool d
 A figure standing in a corridor of pale panels and dark glass lit by a single strip of coloured light, captured with a flat and neutral rendering, the accent strip washing its colour onto every surface with equal strength, panel whites slightly green from mixed reflection, deep shadow areas blocked so door edges and floor detail vanish, glass surfaces reflecting a shapeless white with no internal gradient, technical props reading as grey plastic rather than metal, an overall look lacking any temperature logic between lit and unlit areas, weak mid-tone separation between the figure and the corridor, minor colour noise in the dark ceiling, ordinary unedited capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Cinematic sci-fi color grading prompt before and after split thumbnail for futuristic interiors 2026
+Cinematic sci-fi color grading prompt before and after split thumbnail for futuristic interiors
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a corridor frame with flat tone, accent colour bleeding everywhere and shadow blocking panel edges
@@ -2357,7 +2357,7 @@ Tool-specific tips:
 • Flux: keep it to surface and texture work, leaving the palette's temperature logic to a colour-managed editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a corridor frame with flat neutral tone, accent colour bleeding across every surface and blocked shadow losing panel edges; right side shows the same frame with a cool dominant palette, one disciplined accent light, metal that reads true and shadow detail recovered. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SCI-FI GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a corridor frame with flat neutral tone, accent colour bleeding across every surface and blocked shadow losing panel edges; right side shows the same frame with a cool dominant palette, one disciplined accent light, metal that reads true and shadow detail recovered. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SCI-FI GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -2371,7 +2371,7 @@ Grade futuristic frames with an AI prompt that confines accent light to lit surf
 ## Prompt #31
 
 **1 · POST TITLE**
-Warm Vintage Wedding Color Grading for Couples (2026)
+Warm Vintage Wedding Color Grading for Couples
 
 **2 · INTRODUCTION**
 A nostalgic wedding grade with warmth in the right places: faded highlights, gentle contrast and skin that stays flattering on every face in the room. Built for wedding photographers and archive restorers who want the soft look of a family album, including the mixed tungsten and daylight that made those albums memorable in the first place.
@@ -2380,7 +2380,7 @@ A nostalgic wedding grade with warmth in the right places: faded highlights, gen
 A couple dancing under a marquee at an evening reception, shot digitally with clinical clarity, the bride's dress rendering slightly grey with a cool cast from a nearby doorway, tungsten string lights leaving one half of the scene orange and the other half green-blue, skin patchy and uneven between the two light families, harsh modern contrast on faces with abrupt highlight edges, deep shadow behind the band blocking into a black mass, colour noise visible in the dark ceiling, dance floor highlights clipped into flat white patches, an overall look that is sharp, cold and completely unsentimental, ordinary unedited capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Warm vintage wedding color grading prompt before and after split thumbnail for couple portraits 2026
+Warm vintage wedding color grading prompt before and after split thumbnail for couple portraits
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a marquee dance frame with split colour temperatures, grey dress fabric, patchy skin and clipped floor light
@@ -2436,7 +2436,7 @@ Tool-specific tips:
 • Flux: restrict its pass to fabric and décor texture, leaving skin and dress values to a measured workflow
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a marquee dance frame with split colour temperatures, grey dress fabric, patchy skin and clipped floor light; right side shows the same frame warmed and faded with even skin, a clean dress white, glowing string lights and shadow that still reads. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "VINTAGE WEDDING" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a marquee dance frame with split colour temperatures, grey dress fabric, patchy skin and clipped floor light; right side shows the same frame warmed and faded with even skin, a clean dress white, glowing string lights and shadow that still reads. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "VINTAGE WEDDING" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading, Wedding Edit
@@ -2450,7 +2450,7 @@ Warm wedding frames with an AI prompt that balances mixed light, protects dress 
 ## Prompt #32
 
 **1 · POST TITLE**
-Cool Urban Color Grading for City Street Photography (2026)
+Cool Urban Color Grading for City Street Photography
 
 **2 · INTRODUCTION**
 A city grade built on concrete neutrals and a controlled cool cast: glass and steel reading clean, colour restrained, and one element keeping its own hue so the frame has a subject. Built for street photographers, architecture shooters and urban content teams whose frames are judged on whether the mood was made in camera or in an editor.
@@ -2459,7 +2459,7 @@ A city grade built on concrete neutrals and a controlled cool cast: glass and st
 A commuter crossing a plaza between glass towers on an overcast morning, captured with a muddy grey cast across the whole scene, the concrete rendered warm-beige from reflected light, glass facades reflecting a flat shapeless white, painted signage colours dulled and inconsistent, skin dull and slightly green in the shade, weak contrast with figures merging into the plaza floor, distant buildings dissolving into a uniform grey without layering, wet stone patches carrying no reflection structure, colour noise faint in the darker building bases, and an overall look that reads as a fogged lens rather than as an atmosphere, ordinary unedited capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Cool urban color grading prompt before and after split thumbnail for city street photography 2026
+Cool urban color grading prompt before and after split thumbnail for city street photography
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a plaza crossing with muddy grey cast, warm beige concrete, shapeless glass reflections and merged figures
@@ -2515,7 +2515,7 @@ Tool-specific tips:
 • Flux: use it for stone and water texture, keeping the palette's neutrality decisions in a colour-managed editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a plaza crossing with a muddy grey cast, warm beige concrete, shapeless glass reflections and figures merging into the ground; right side shows the same frame with clean cool neutrals, structured reflections, layered distance and one intact accent colour. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "COOL CITY GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a plaza crossing with a muddy grey cast, warm beige concrete, shapeless glass reflections and figures merging into the ground; right side shows the same frame with clean cool neutrals, structured reflections, layered distance and one intact accent colour. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "COOL CITY GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -2529,7 +2529,7 @@ Grade city frames with an AI prompt that cleans concrete neutrals, confines a co
 ## Prompt #33
 
 **1 · POST TITLE**
-Rich Earth Tones Color Grading for Nature Photography (2026)
+Rich Earth Tones Color Grading for Nature Photography
 
 **2 · INTRODUCTION**
 A ground-up grade for outdoor frames where soil, bark, moss and stone carry the picture: browns given depth, greens kept varied rather than uniform, and skin that stays warm in shade. Built for landscape and outdoor portrait photographers, national parks content teams and travel magazines whose images should look like the place, not like a preset.
@@ -2538,7 +2538,7 @@ A ground-up grade for outdoor frames where soil, bark, moss and stone carry the 
 A portrait of a walker on a forest path beside a rocky stream, captured with a flat green-heavy cast from light bouncing off foliage, all greens rendering as one uniform yellow-green with no distinction between moss, bracken and leaf, brown earth looking thin and slightly grey, wet rock rendered pale with no depth in its cracks, skin carrying a green reflection on the shaded side of the face, highlights in the path's bright patches clipped and dull, mid-tone contrast weak between figure and background, distant trees dissolving into a single flat mass, and an overall palette that reads as one colour fighting for the whole frame, ordinary unedited capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Rich earth tones color grading prompt before and after split thumbnail for nature photography 2026
+Rich earth tones color grading prompt before and after split thumbnail for nature photography
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a forest portrait with one flat yellow-green, thin grey earth, pale rock and green reflection on skin
@@ -2594,7 +2594,7 @@ Tool-specific tips:
 • Flux: apply it to rock and bark texture only, leaving the distance layer and skin correction elsewhere
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a forest portrait with one flat yellow-green, thin grey earth, pale rock and green reflection on skin; right side shows the same frame with separated foliage hues, deep soil, wet rock with crack detail and clean natural skin while the distance stays soft. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "EARTH TONE GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a forest portrait with one flat yellow-green, thin grey earth, pale rock and green reflection on skin; right side shows the same frame with separated foliage hues, deep soil, wet rock with crack detail and clean natural skin while the distance stays soft. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "EARTH TONE GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -2608,7 +2608,7 @@ Grade outdoor frames with an AI prompt that separates foliage hues, rebuilds soi
 ## Prompt #34
 
 **1 · POST TITLE**
-Dramatic Red Tone Color Grading for Moody Portraits (2026)
+Dramatic Red Tone Color Grading for Moody Portraits
 
 **2 · INTRODUCTION**
 A red-led grade that stays inside a believable range: intensity carried by light and material, lips and fabric holding detail, and skin never allowed to merge with the surrounding heat. Built for theatre and dance photography, performance stills teams and editorial portraits where red is the concept and the frame still has to look photographed.
@@ -2617,7 +2617,7 @@ A red-led grade that stays inside a believable range: intensity carried by light
 A dancer posed under a warm stage wash with red curtains behind, captured with a flat modern rendering, the red of the drapes muddy and slightly brown, the performer's skin taking on an orange cast from the reflected curtain colour, lips and costume red clipping with no internal detail, deep shadow behind the shoulder blocking into a black mass that merges with the curtain folds, highlights on the collarbone hard and pale, contrast weak across the mid-tones so figure and background compete, colour noise visible in the dark upper frame, and an image that has the right colours in the wrong relationships, ordinary unedited capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Dramatic red tone color grading prompt before and after split thumbnail for moody portraits 2026
+Dramatic red tone color grading prompt before and after split thumbnail for moody portraits
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a stage portrait with muddy curtain red, orange-cast skin, clipped costume and blocked shoulder shadow
@@ -2673,7 +2673,7 @@ Tool-specific tips:
 • Flux: confine it to fabric and skin texture, keeping the red palette's limits in a colour-managed editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a stage portrait with muddy brown curtain red, orange-cast skin, clipped costume detail and blocked shadow; right side shows the same frame with rich controlled red, skin separated from the wash, fold detail in the drapes and a readable silhouette. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DRAMATIC RED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a stage portrait with muddy brown curtain red, orange-cast skin, clipped costume detail and blocked shadow; right side shows the same frame with rich controlled red, skin separated from the wash, fold detail in the drapes and a readable silhouette. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DRAMATIC RED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -2687,7 +2687,7 @@ Grade red-led portraits with an AI prompt that keeps skin clear of reflected cas
 ## Prompt #35
 
 **1 · POST TITLE**
-Soft Dreamy Color Grading for Ethereal Portraits (2026)
+Soft Dreamy Color Grading for Ethereal Portraits
 
 **2 · INTRODUCTION**
 A gentle grade for portraits that should feel weightless: diffused highlights, quiet colour, skin that stays present and eyes that keep their sharpness. Built for fine-art portraitists, bridal and boudoir studios and album designers whose soft look must survive close inspection rather than dissolving into blur.
@@ -2696,7 +2696,7 @@ A gentle grade for portraits that should feel weightless: diffused highlights, q
 A portrait of a woman by a curtained window in morning light, captured with hard modern rendering, abrupt highlight transitions on the shoulder and cheek, saturated colour in a floral dress competing with the face, deep shadow under the chin blocking without gradation, contrast punching the subject out of the background instead of settling into it, crisp digital micro-contrast exaggerating every skin imperfection, a cool cast in shade clashing with warm light on the skin, no bloom anywhere in the bright areas, background curtains rendering sharp and busy, and an image that is technically excellent but has none of the quiet the scene actually had, ordinary unedited capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Soft dreamy color grading prompt before and after split thumbnail for ethereal portrait work 2026
+Soft dreamy color grading prompt before and after split thumbnail for ethereal portrait work
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a window portrait with abrupt highlight edges, busy sharp curtains and a cool cast fighting warm skin
@@ -2752,7 +2752,7 @@ Tool-specific tips:
 • Flux: use it for curtain and wardrobe areas, leaving eyes, lips and skin texture decisions to a precision editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a window portrait with abrupt highlight edges, busy sharp curtains and a cool cast fighting warm skin; right side shows the same portrait with diffused highlights, quiet colour and relaxed background while eyes, lashes and skin texture stay sharp. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SOFT AND DREAMY" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a window portrait with abrupt highlight edges, busy sharp curtains and a cool cast fighting warm skin; right side shows the same portrait with diffused highlights, quiet colour and relaxed background while eyes, lashes and skin texture stay sharp. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SOFT AND DREAMY" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -2766,7 +2766,7 @@ Soften portraits with an AI prompt that diffuses highlights and quiets colour wh
 ## Prompt #36
 
 **1 · POST TITLE**
-High Contrast Black and White Color Grading Prompt (2026)
+High Contrast Black and White Color Grading Prompt
 
 **2 · INTRODUCTION**
 A pure monochrome grade with no tint to hide behind: a full tonal key, hard separation between planes and shadow that stays detailed at depth. Built for documentary, portrait and architecture photographers who convert to black and white for structure rather than escape, and who need prints that hold from the deepest tone to the brightest.
@@ -2775,7 +2775,7 @@ A pure monochrome grade with no tint to hide behind: a full tonal key, hard sepa
 A portrait of a builder standing against a brick wall in raking afternoon light, captured in colour with a flat and crowded tonal range, the lit and shaded sides of the face sitting at almost the same brightness, brick texture soft and indistinct, an overall grey rendering with neither deep tone nor bright accent, a slightly warm cast from reflected sunlight, denim jeans merging into the wall behind them, dust and grit on the jacket losing texture in a smoothing artefact, no grain anywhere, and a frame whose strong natural lighting has been wasted by an even, undecided conversion, ordinary unedited digital capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-High contrast black and white color grading prompt before and after split thumbnail for monochrome 2026
+High contrast black and white color grading prompt before and after split thumbnail for monochrome
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a raking-light portrait with a flat crowded tonal range, soft brick texture and no separation between planes
@@ -2831,7 +2831,7 @@ Tool-specific tips:
 • Flux: use it for texture verification only, and finish the conversion in a tool that reports exact tones
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a raking-light colour portrait with a flat crowded tonal range and soft brick texture; right side shows the same frame converted to high-contrast monochrome with planned greys, detailed deep shadow and an intact highlight gradient. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FULL TONAL KEY" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a raking-light colour portrait with a flat crowded tonal range and soft brick texture; right side shows the same frame converted to high-contrast monochrome with planned greys, detailed deep shadow and an intact highlight gradient. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FULL TONAL KEY" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading, HD Enhance
@@ -2845,7 +2845,7 @@ Convert frames to high-contrast monochrome with an AI prompt that plans a value 
 ## Prompt #37
 
 **1 · POST TITLE**
-35mm Film Look Color Grading for Digital Photos (2026)
+35mm Film Look Color Grading for Digital Photos
 
 **2 · INTRODUCTION**
 A photochemical emulation of 35mm stills film: grain with a shape, halation around hard light, a soft shoulder and the slight density of a scan. Built for photographers and studios shooting digital who want the behaviour of film as a capture medium, and who can tell the difference between a real emulation and a texture overlay.
@@ -2854,7 +2854,7 @@ A photochemical emulation of 35mm stills film: grain with a shape, halation arou
 A street scene photographed on a bright afternoon, rendered with clean digital characteristics edge to edge, sharp micro-contrast on every surface with no softness anywhere, abrupt highlight clipping on a sunlit car panel and a white awning, deep shadows under a doorway with zero information, no grain in any area of the frame, colour rendering neutral and slightly clinical with saturated reds standing apart from everything else, perfectly even illumination across the frame with no density variation, and a look that is technically flawless but reads as a scan of nothing in particular, ordinary unedited digital capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-35mm film look color grading prompt before and after split thumbnail for digital photographs 2026
+35mm film look color grading prompt before and after split thumbnail for digital photographs
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a crisp digital street frame with clipped highlights, empty shadows, no grain and clinical colour
@@ -2910,7 +2910,7 @@ Tool-specific tips:
 • Flux: rely on it for texture in walls and asphalt, and keep all highlight behaviour in a tonal tool
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a crisp digital street frame with clipped highlights, empty shadows, no grain and clinical colour; right side shows the same frame with a soft shoulder, structured grain, halation around point lights and the quiet density of a scanned negative. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "35MM BEHAVIOUR" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a crisp digital street frame with clipped highlights, empty shadows, no grain and clinical colour; right side shows the same frame with a soft shoulder, structured grain, halation around point lights and the quiet density of a scanned negative. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "35MM BEHAVIOUR" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -2924,7 +2924,7 @@ Emulate 35mm film with an AI prompt that rebuilds the highlight shoulder, adds s
 ## Prompt #38
 
 **1 · POST TITLE**
-Premium Wedding Color Grading for Ceremony Frames (2026)
+Premium Wedding Color Grading for Ceremony Frames
 
 **2 · INTRODUCTION**
 A modern wedding grade for the whole day: consistent colour from cold church light to warm evening room light, flattering skin on every subject and clean dresses that keep their texture. Built for second shooters, studio owners and wedding editors who deliver a thousand frames that must look like one deliberate treatment rather than one lucky edit.
@@ -2933,7 +2933,7 @@ A modern wedding grade for the whole day: consistent colour from cold church lig
 A ceremony frame inside a stone church, captured under mixed light with cold daylight through stained glass, deep amber from candles and a warm flash burst on the couple, three colour families visible across one face, skin rendering ruddy under the flash and grey-green in the aisle shadow, the dress partly cool and partly warm with no consistent white, candle highlights clipped to flat orange dots, deep pew shadows blocked with no detail, colour noise in the darker vaulting, stone walls leaning magenta where flash has bounced, and an image whose drama comes from the location rather than from any decision in the edit, ordinary unedited capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Premium wedding color grading prompt before and after split thumbnail for ceremony and reception frames 2026
+Premium wedding color grading prompt before and after split thumbnail for ceremony and reception frames
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a church ceremony frame with three colour families across one face, split dress white and blocked pew shadow
@@ -2989,7 +2989,7 @@ Tool-specific tips:
 • Flux: restrict its pass to stone and floor areas, leaving skin and fabric tone to a measured workflow
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a church ceremony frame with three colour families across one face, split dress white and blocked pew shadow; right side shows the same frame reconciled into one elegant palette with consistent skin, clean structured fabric and candle glow preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CEREMONY GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a church ceremony frame with three colour families across one face, split dress white and blocked pew shadow; right side shows the same frame reconciled into one elegant palette with consistent skin, clean structured fabric and candle glow preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CEREMONY GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading, Wedding Edit
@@ -3003,7 +3003,7 @@ Grade wedding frames with an AI prompt that reconciles mixed light, keeps dress 
 ## Prompt #39
 
 **1 · POST TITLE**
-Moody Blue Hour Color Grading for Twilight Cityscapes (2026)
+Moody Blue Hour Color Grading for Twilight Cityscapes
 
 **2 · INTRODUCTION**
 A twilight grade that keeps blue rich instead of muddy and lets window lights stay gold: sky gradient intact, building detail readable, reflections in their right places. Built for architectural and travel photographers, skyline shooters and print sellers whose best exposure lasts twenty minutes and cannot be repeated.
@@ -3012,7 +3012,7 @@ A twilight grade that keeps blue rich instead of muddy and lets window lights st
 A city skyline across a river in the minutes after sunset, captured with the sky collapsed into a flat dull blue-grey, the last warmth at the horizon lost entirely, building windows rendering as uniform bright dots with no glow, foreground water absorbing detail into a black sheet, an overall muddy cast where the camera's auto balance has averaged the two light sources together, weak separation between the near embankment and the far towers, colour noise across the darkest areas of water, banding in the sky gradient, and city lights that look pasted on rather than emitted, ordinary unedited capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Moody blue hour color grading prompt before and after split thumbnail for twilight cityscapes 2026
+Moody blue hour color grading prompt before and after split thumbnail for twilight cityscapes
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a skyline frame with flat blue-grey sky, uniform window dots, black water and no distance separation
@@ -3068,7 +3068,7 @@ Tool-specific tips:
 • Flux: limit it to water surface and stone texture, keeping sky gradient and light logic in a tonal tool
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a skyline frame with a flat blue-grey sky, uniform window dots, black water and no separation of distance; right side shows the same frame with a layered rich blue sky, warm window glow, readable reflections and clear depth between near and far. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BLUE HOUR GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a skyline frame with a flat blue-grey sky, uniform window dots, black water and no separation of distance; right side shows the same frame with a layered rich blue sky, warm window glow, readable reflections and clear depth between near and far. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BLUE HOUR GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -3082,7 +3082,7 @@ Grade twilight cityscapes with an AI prompt that builds a layered blue sky, keep
 ## Prompt #40
 
 **1 · POST TITLE**
-Vibrant Autumn Color Grading for Fall Foliage Photos (2026)
+Vibrant Autumn Color Grading for Fall Foliage Photos
 
 **2 · INTRODUCTION**
 A foliage grade that separates autumn into its own colours instead of painting everything orange: reds, ochres and golds held apart, lingering greens respected and light kept crisp. Built for travel and landscape photographers, park services and magazines whose autumn frames are competing with every other orange photograph on the internet.
@@ -3091,7 +3091,7 @@ A foliage grade that separates autumn into its own colours instead of painting e
 A woodland path under turning maple and oak, captured with all warm tones collapsed into one muddy orange family, red leaves and brown bark rendering at almost the same hue, remaining green ferns dull and slightly yellowed, the path's pale gravel washing out under an overcast sky, weak mid-tone contrast flattening the canopy against the ground, distant trees merging into one brown mass, highlights on wet leaves clipped with no structure, and a general look in which the season's actual colour variety has been averaged into a single dull warm cast, ordinary unedited digital capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Vibrant autumn color grading prompt before and after split thumbnail for fall foliage photography 2026
+Vibrant autumn color grading prompt before and after split thumbnail for fall foliage photography
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a woodland path with all warm tones averaged into one muddy orange and dull yellowing ferns
@@ -3147,7 +3147,7 @@ Tool-specific tips:
 • Flux: use it for bark and ground texture, leaving the canopy's colour logic to a colour-managed editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a woodland path with all warm tones averaged into one muddy orange and dull yellowing ferns; right side shows the same scene with separated reds, golds and ochres, honest greens, cool shade and a crisp textured path beneath a layered canopy. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "AUTUMN SEPARATED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a woodland path with all warm tones averaged into one muddy orange and dull yellowing ferns; right side shows the same scene with separated reds, golds and ochres, honest greens, cool shade and a crisp textured path beneath a layered canopy. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "AUTUMN SEPARATED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -3161,7 +3161,7 @@ Grade autumn scenes with an AI prompt that separates reds, ochres and golds, kee
 ## Prompt #41
 
 **1 · POST TITLE**
-Cinematic Horror Color Grading for Thriller Frames (2026)
+Cinematic Horror Color Grading for Thriller Frames
 
 **2 · INTRODUCTION**
 A dread-first grade for stills and film frames: desaturated cold families, sickly green in the shade, deep but legible darkness and one small source of light doing all the work. Built for horror and thriller photographers, low-budget film units and music-video crews who need unease built from colour rather than from blood and gore.
@@ -3170,7 +3170,7 @@ A dread-first grade for stills and film frames: desaturated cold families, sickl
 A figure standing at the end of a dim corridor lit by one bare bulb and an open door behind, captured flat with a modern neutral rendering, shadows lifted into a soft grey that reveals everything and threatens nothing, walls carrying a warm beige cast from old paint, skin healthy and slightly pink under the bulb, no colour difference between the lit floor and the unlit corners, contrast weak across the middle of the frame, deep shadow under the far doorway blocked into an undifferentiated black shape, minor colour noise across the ceiling, a bright window at the corridor's end clipped to flat white, and an overall image that is dim but emotionally neutral, ordinary unedited capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Cinematic horror color grading prompt before and after split thumbnail for thriller stills 2026
+Cinematic horror color grading prompt before and after split thumbnail for thriller stills
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a dim corridor frame with lifted grey shadow, warm beige walls, healthy skin and weak contrast
@@ -3226,7 +3226,7 @@ Tool-specific tips:
 • Flux: confine it to wall grime and fabric, leaving palette temperature and skin decisions elsewhere
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a dim corridor frame with lifted grey shadow, warm beige walls, healthy skin and weak contrast; right side shows the same frame with cold desaturated air, a sickly bulb, deep readable darkness and pale skin that keeps its eye catchlight. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DREAD GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a dim corridor frame with lifted grey shadow, warm beige walls, healthy skin and weak contrast; right side shows the same frame with cold desaturated air, a sickly bulb, deep readable darkness and pale skin that keeps its eye catchlight. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DREAD GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -3240,7 +3240,7 @@ Grade thriller frames with an AI prompt that cools ambient air, deepens readable
 ## Prompt #42
 
 **1 · POST TITLE**
-Soft Glow Portrait Color Grading for Beauty Work (2026)
+Soft Glow Portrait Color Grading for Beauty Work
 
 **2 · INTRODUCTION**
 A luminous beauty grade built from real light behaviour: bloom confined to highlights, creamy skin that keeps its texture, and a gentle palette that flatters without erasing the face. Built for beauty and bridal photographers, cosmetics brands and skincare content teams whose images must look radiant and still document skin honestly.
@@ -3249,7 +3249,7 @@ A luminous beauty grade built from real light behaviour: bloom confined to highl
 A close beauty portrait of a bride in a bright window-lit room, captured with hard modern rendering, abrupt highlight edges on the forehead, nose and shoulder where light falls directly, visible dry patches and texture emphasised by the camera's default sharpening, a slightly cool cast in the shaded side of the face clashing with warm daylight on the lit side, colour in the lips and eyes subdued by the exposure, makeup powder reading flat and chalky under hard micro-contrast, skin highlights with no bloom or gradient, and a rendering that is crisp, honest and unflattering at the same time, ordinary unedited capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Soft glow portrait color grading prompt before and after split thumbnail for beauty and bridal work 2026
+Soft glow portrait color grading prompt before and after split thumbnail for beauty and bridal work
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a bridal beauty frame with abrupt highlight edges, chalky powder texture and a cool cast on the shade side
@@ -3305,7 +3305,7 @@ Tool-specific tips:
 • Flux: use it for fabric and hair detail, leaving all skin and glow decisions to a precision editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a bridal beauty frame with abrupt highlight edges, chalky powder texture and a cool cast on the shaded side; right side shows the same portrait with highlight-only bloom, creamy skin that still shows pores, and restored lip and eye colour. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SOFT GLOW SKIN" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a bridal beauty frame with abrupt highlight edges, chalky powder texture and a cool cast on the shaded side; right side shows the same portrait with highlight-only bloom, creamy skin that still shows pores, and restored lip and eye colour. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SOFT GLOW SKIN" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -3319,7 +3319,7 @@ Add luminous glow to beauty portraits with an AI prompt that confines bloom to h
 ## Prompt #43
 
 **1 · POST TITLE**
-Trending Aesthetic Color Grading for Social Reels (2026)
+Trending Aesthetic Color Grading for Social Reels
 
 **2 · INTRODUCTION**
 A current-aesthetic grade that stays natural: vibrant but honest colour, clean contrast, restrained glow and skin that reads like a person rather than a preset. Built for creators, short-form video editors and social teams who need a look that fits the feed today without dating the archive the moment it changes.
@@ -3328,7 +3328,7 @@ A current-aesthetic grade that stays natural: vibrant but honest colour, clean c
 A vertical creator frame of a young woman walking through a sunlit courtyard with a coffee cup, captured with flat neutral colour, weak separation between subject and background, a slightly green cast in the shade from surrounding foliage, muted terracotta walls rendering dull and grey, skin cool and unspecific, highlights clipped in an uninteresting way on the white top, no tonal structure in the mid-tones, and a rendering that will disappear completely once it is placed inside a busy feed of more colourful neighbours, ordinary unedited digital capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Trending aesthetic color grading prompt before and after split thumbnail for social reels and feeds 2026
+Trending aesthetic color grading prompt before and after split thumbnail for social reels and feeds
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a flat courtyard frame with a green cast in shade, dull walls, clipped highlights and unspecific skin
@@ -3384,7 +3384,7 @@ Tool-specific tips:
 • Canva AI: use it for the layout stage and exact export size, keeping the colour work upstream
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat courtyard frame with a green cast in shade, dull walls, clipped highlights and unspecific skin; right side shows the same frame with clean contemporary colour, warm walls, natural skin and a small controlled glow that survives a feed crop. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CURRENT AESTHETIC" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat courtyard frame with a green cast in shade, dull walls, clipped highlights and unspecific skin; right side shows the same frame with clean contemporary colour, warm walls, natural skin and a small controlled glow that survives a feed crop. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CURRENT AESTHETIC" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -3398,7 +3398,7 @@ Grade social frames with an AI prompt that builds a current but restrained palet
 ## Prompt #44
 
 **1 · POST TITLE**
-Cinematic Epic Color Grading for Wide Landscapes (2026)
+Cinematic Epic Color Grading for Wide Landscapes
 
 **2 · INTRODUCTION**
 A grade for scale: broad tonal structure, layered atmosphere, colour that carries distance and sky without tinting everything, and detail preserved from foreground rock to far ridge. Built for landscape cinematographers, drone and travel shooters and print sellers whose wide frames must feel enormous without collapsing into a wallpaper.
@@ -3407,7 +3407,7 @@ A grade for scale: broad tonal structure, layered atmosphere, colour that carrie
 A very wide landscape of a valley with a river, distant peaks and a bank of low cloud, captured with a flat modern rendering, foreground rock and far ridge sitting at nearly the same brightness, sky washed to a pale sheet with no gradient, colour uniform across all distance planes so nothing recedes, weak contrast between the lit slope and its shadow side, water surface without reflection structure, cloud edges soft and shapeless, slight haze treated as a defect rather than as depth, no sense of scale anywhere in the frame, ordinary unedited digital capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Cinematic epic color grading prompt before and after split thumbnail for wide landscape shots 2026
+Cinematic epic color grading prompt before and after split thumbnail for wide landscape shots
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a flat valley frame where foreground and distance share one brightness and the sky is a pale sheet
@@ -3463,7 +3463,7 @@ Tool-specific tips:
 • Flux: restrict it to foreground rock and water detail, leaving atmospheric recession to a tonal workflow
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat valley frame where foreground and distance share one brightness and the sky is a pale sheet; right side shows the same valley with four separated depth planes, a graded structured sky, coherent water reflection and haze kept as the cue for scale. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "EPIC SCALE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat valley frame where foreground and distance share one brightness and the sky is a pale sheet; right side shows the same valley with four separated depth planes, a graded structured sky, coherent water reflection and haze kept as the cue for scale. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "EPIC SCALE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -3477,7 +3477,7 @@ Grade wide landscapes with an AI prompt that builds depth plane by plane, keeps 
 ## Prompt #45
 
 **1 · POST TITLE**
-Rich Jewel Tones Color Grading for Luxury Fashion (2026)
+Rich Jewel Tones Color Grading for Luxury Fashion
 
 **2 · INTRODUCTION**
 A deep, saturated grade for evening and luxury work: emerald, ruby and sapphire families kept separate and dense, metals staying true and skin kept luminous. Built for fashion and jewellery photographers, luxury brand studios and editorial teams whose colour has to feel expensive on a screen and match the physical product.
@@ -3486,7 +3486,7 @@ A deep, saturated grade for evening and luxury work: emerald, ruby and sapphire 
 An evening fashion frame of a model in a silk emerald gown beside a sapphire-lit display case, captured with a flat modern rendering, the deep green of the silk collapsing into a dark mass with no internal colour, gold jewellery reflecting a dull yellow rather than a warm metallic tone, skin pale and slightly grey against the dark fabric, the display's blue light bleeding uniformly across the frame, ruby accents rendering muddy, highlight transitions on the silk abrupt with no roll-off, and an image whose luxurious materials all read as one undifferentiated dark palette, ordinary unedited digital capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Rich jewel tones color grading prompt before and after split thumbnail for luxury fashion shoots 2026
+Rich jewel tones color grading prompt before and after split thumbnail for luxury fashion shoots
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — an evening fashion frame with silk green collapsed to black, dull gold and pale grey skin
@@ -3542,7 +3542,7 @@ Tool-specific tips:
 • Flux: confine its pass to silk texture and folds, leaving gem and metal colour to a measured workflow
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows an evening fashion frame with silk green collapsed to black, dull gold, muddy ruby accents and pale grey skin; right side shows the same frame with dense separated jewel hues, true warm metal, luminous skin and a readable gown silhouette inside deep controlled shadow. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "JEWEL TONE GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows an evening fashion frame with silk green collapsed to black, dull gold, muddy ruby accents and pale grey skin; right side shows the same frame with dense separated jewel hues, true warm metal, luminous skin and a readable gown silhouette inside deep controlled shadow. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "JEWEL TONE GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading, HD Enhance
@@ -3556,7 +3556,7 @@ Grade luxury fashion with an AI prompt that separates jewel hues, keeps metals t
 ## Prompt #46
 
 **1 · POST TITLE**
-Soft Pastel Vintage Color Grading for Fine Art Prints (2026)
+Soft Pastel Vintage Color Grading for Fine Art Prints
 
 **2 · INTRODUCTION**
 A quiet grade for gallery and print work: faded pastel colour, gentle vintage drift, skin kept creamy and a tonal range built for paper rather than for a screen. Built for fine-art photographers, print studios and galleries whose editions must reproduce softly and consistently across batches of paper.
@@ -3565,7 +3565,7 @@ A quiet grade for gallery and print work: faded pastel colour, gentle vintage dr
 A soft-light interior still life of a woman seated at a table with linen and dried flowers, captured with a modern neutral rendering that is technically correct and visually hard, highlights ending abruptly on the linen folds, shadows falling deep with no gradation, colour fully saturated in the vase glaze and the flowers, crisp digital micro-contrast across every surface, no tonal unity between the lit and shaded halves of the frame, and a clean brightness that will print harsh on matte paper, ordinary unedited digital capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Soft pastel vintage color grading prompt before and after split thumbnail for fine art prints 2026
+Soft pastel vintage color grading prompt before and after split thumbnail for fine art prints
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a hard modern interior frame with abrupt highlights, deep shade and fully saturated objects
@@ -3621,7 +3621,7 @@ Tool-specific tips:
 • Flux: use it for material and surface work, keeping fade and print targets inside a colour-managed editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a hard modern interior frame with abrupt highlights, deep shade and fully saturated objects; right side shows the same frame faded into soft pastel colour with gentle vintage drift, intact object edges and a tonal range prepared for matte fine-art printing. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PASTEL FINE ART" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a hard modern interior frame with abrupt highlights, deep shade and fully saturated objects; right side shows the same frame faded into soft pastel colour with gentle vintage drift, intact object edges and a tonal range prepared for matte fine-art printing. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PASTEL FINE ART" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -3635,7 +3635,7 @@ Prepare fine-art frames with an AI prompt that fades tonal extremes softly, mute
 ## Prompt #47
 
 **1 · POST TITLE**
-Dramatic Cinematic Color Grading for Portrait Work (2026)
+Dramatic Cinematic Color Grading for Portrait Work
 
 **2 · INTRODUCTION**
 A portrait grade built on a hard side light: rich contrast, deep modelling shadow and skin that stays natural while the frame turns theatrical. Built for portrait and headshot studios, performer publicity shooters and editorial photographers whose dramatic frames must convince at magazine size without turning the sitter into a silhouette.
@@ -3644,7 +3644,7 @@ A portrait grade built on a hard side light: rich contrast, deep modelling shado
 A side-lit portrait of a man against a dark backdrop, captured with the camera's flat default tone curve, the lit half bright and the shaded half blocked with nothing between them, no gradient across the transition from light to shade on the cheekbone, contrast applied globally so the backdrop's texture has vanished into a grey sheet, skin rendered with hard micro-contrast that exaggerates stubble and dry patches, the eye on the shaded side losing its catchlight entirely, jacket fabric merging with the background, colour neutral and slightly cool in the shade and dull warm on the key side, and an image that has dramatic lighting recorded but no dramatic grade, ordinary unedited capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Dramatic cinematic portrait color grading prompt before and after split thumbnail for publicity work 2026
+Dramatic cinematic portrait color grading prompt before and after split thumbnail for publicity work
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a side-lit portrait with blocked shade, no transition gradient, a flat backdrop and a lost catchlight
@@ -3700,7 +3700,7 @@ Tool-specific tips:
 • Flux: keep it to jacket and backdrop work, leaving all facial gradient decisions to a precision editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a side-lit portrait with blocked shade, no transition gradient, a flat backdrop and a lost catchlight; right side shows the same portrait with a rich modelling gradient, cinematic contrast, readable jaw and collar detail and skin texture kept honest. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DRAMATIC PORTRAIT" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a side-lit portrait with blocked shade, no transition gradient, a flat backdrop and a lost catchlight; right side shows the same portrait with a rich modelling gradient, cinematic contrast, readable jaw and collar detail and skin texture kept honest. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DRAMATIC PORTRAIT" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -3714,7 +3714,7 @@ Grade side-lit portraits with an AI prompt that rebuilds the light-to-shadow gra
 ## Prompt #48
 
 **1 · POST TITLE**
-High-End Commercial Color Grading for Brand Photos (2026)
+High-End Commercial Color Grading for Brand Photos
 
 **2 · INTRODUCTION**
 A campaign-grade treatment built for reproducibility: clean professional tone, accurate brand colour and a look that survives web, print, out-of-home and social without four separate versions. Built for brand studios, advertising retouchers and production teams delivering one master across many media with no room for colour drift.
@@ -3723,7 +3723,7 @@ A campaign-grade treatment built for reproducibility: clean professional tone, a
 A brand campaign frame of a product held in hand against a bright retail background, captured with a slightly warm overall cast from mixed shop lighting, the packaging's brand blue rendering toward violet in shadow, skin on the hand taking on the same warm bias, background shelving busy with competing saturated colour, highlights on glossy packaging clipped with abrupt edges, mid-tone contrast weak so the product merges with the hand behind it, an uneven backdrop with visible falloff steps, colour noise in the darker lower corner, and an image that looks like a good snapshot rather than a controlled campaign asset, ordinary unedited capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-High-end commercial color grading prompt before and after split thumbnail for brand campaign photos 2026
+High-end commercial color grading prompt before and after split thumbnail for brand campaign photos
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a campaign frame with a warm cast, brand blue drifting violet and clipped packaging highlights
@@ -3779,7 +3779,7 @@ Tool-specific tips:
 • Flux: confine it to skin and backdrop refinement, leaving product colour to a colour-managed pipeline
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a campaign frame with a warm cast, brand blue drifting violet, busy background colour and clipped packaging highlights; right side shows the same frame with clean professional tone, true brand colour in light and shade, a calmed background and structured speculars. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CAMPAIGN MASTER" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a campaign frame with a warm cast, brand blue drifting violet, busy background colour and clipped packaging highlights; right side shows the same frame with clean professional tone, true brand colour in light and shade, a calmed background and structured speculars. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CAMPAIGN MASTER" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading, HD Enhance
@@ -3793,7 +3793,7 @@ Grade brand imagery with an AI prompt that holds specified colour in light and s
 ## Prompt #49
 
 **1 · POST TITLE**
-16mm Film Look Color Grading for Grainy Warmth (2026)
+16mm Film Look Color Grading for Grainy Warmth
 
 **2 · INTRODUCTION**
 A Super-16 emulation built around what that format actually does: coarse but well-formed grain, warm stock colour, softer resolution and honest gate behaviour. Built for documentary and music-video shooters, indie film stills teams and photographers who want the texture of a smaller negative without a haze of fake dust pasted over the frame.
@@ -3802,7 +3802,7 @@ A Super-16 emulation built around what that format actually does: coarse but wel
 A handheld documentary frame of two musicians rehearsing in a small room, captured with clean modern digital characteristics, edge-to-edge clinical sharpness with no softness anywhere, harsh clipped highlights on a lit wall and an amp's metal casing, deep black shadows with no density or gradation, no grain at all in the smooth wall areas, colour neutral and slightly cool with the room's warm lamps rendered white, every surface resolved to the same level of detail regardless of importance, and an image with none of the texture or warmth that made the format worth evoking, ordinary unedited digital capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-16mm film look color grading prompt before and after split thumbnail for grainy warm emulation 2026
+16mm film look color grading prompt before and after split thumbnail for grainy warm emulation
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a crisp digital rehearsal frame with clinical sharpness, clipped wall highlights, empty shadows and no grain
@@ -3858,7 +3858,7 @@ Tool-specific tips:
 • Flux: use it for surface and material texture, leaving format behaviour and grain decisions to a dedicated pass
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a crisp digital rehearsal frame with clinical sharpness, clipped wall highlights, empty shadows and no grain; right side shows the same frame with coarse even grain, warm lamp colour, softened off-plane detail and shadow density while faces stay legible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SUPER-16 LOOK" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a crisp digital rehearsal frame with clinical sharpness, clipped wall highlights, empty shadows and no grain; right side shows the same frame with coarse even grain, warm lamp colour, softened off-plane detail and shadow density while faces stay legible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SUPER-16 LOOK" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Color Grading
@@ -3872,7 +3872,7 @@ Emulate 16mm with an AI prompt that builds evenly sized grain, restores lamp war
 ## Prompt #50
 
 **1 · POST TITLE**
-Premium Lifestyle Color Grading for Everyday Photos (2026)
+Premium Lifestyle Color Grading for Everyday Photos
 
 **2 · INTRODUCTION**
 A quietly premium grade for ordinary moments: rich natural colour, honest light, skin that looks like the day and a palette consistent enough to carry an entire set. Built for lifestyle photographers, brand content teams and bloggers whose everyday frames must feel considered rather than heavily edited.
@@ -3881,7 +3881,7 @@ A quietly premium grade for ordinary moments: rich natural colour, honest light,
 A kitchen scene of a family making breakfast in morning light, captured with inconsistent and ordinary rendering, warm sunlight on one side of the frame and cool shade on the other with no reconciliation between them, skin tones drifting between three faces, wooden worktops reading flat and slightly grey, colourful fruit losing their distinction into one muddy warm mass, whites of a towel and an apron sitting dull and uneven, highlights near the window clipped while the far corner falls into a blocked brown, weak mid-tone structure flattening the counter against the wall, colour noise visible in the shaded area under the table, and an image that records a good morning without conveying it, ordinary unedited digital capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Premium lifestyle color grading prompt before and after split thumbnail for everyday photography 2026
+Premium lifestyle color grading prompt before and after split thumbnail for everyday photography
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before grading — a morning kitchen frame with unreconciled warm and cool light, drifting skin tones and flat worktops
@@ -3937,7 +3937,7 @@ Tool-specific tips:
 • Flux: restrict it to surfaces such as wood and stone, leaving light reconciliation to a measured workflow
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a morning kitchen frame with unreconciled warm and cool light, drifting skin tones and flat worktops; right side shows the same frame with unified natural light, consistent skin across three faces, structured surfaces and rich honest colour while texture stays real. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PREMIUM EVERYDAY" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a morning kitchen frame with unreconciled warm and cool light, drifting skin tones and flat worktops; right side shows the same frame with unified natural light, consistent skin across three faces, structured surfaces and rich honest colour while texture stays real. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PREMIUM EVERYDAY" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading, HD Enhance

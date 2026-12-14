@@ -307,7 +307,6 @@ var PLX = (function () {
 
   /* ---------- config (single place for values v2.4 scattered across the file) ---------- */
   var CFG = {
-    year: '2026',                     /* preserved default = v2.4 behaviour, but configurable */
     thumbSize: '1200x630',
     thumbFormat: 'webp',
     ext: 'jpg',                       /* Before/After extension convention (locked) */
@@ -358,7 +357,6 @@ var PLX = (function () {
     return cleanInline(text);
   }
   function words(s) { return String(s == null ? '' : s).split(/\s+/).filter(Boolean); }
-  function hasYear(s) { return /\(20\d{2}\)\s*$/.test(String(s || '')); }
 
   /* ==========================================================================
      PARSER
@@ -849,7 +847,6 @@ var PLX = (function () {
       'LEFT SIDE (40%):',
       '- Bold uppercase title "{{PROMPT_TITLE}}" broken into 2-3 lines',
       '- White color text with YELLOW highlight box behind 1-2 key words',
-      '- Add red brush-stroke badge with white text "({{YEAR}})" below title',
       '- Background: deep black premium dark with subtle dot-pattern texture',
       '',
       'RIGHT SIDE (60%):',
@@ -887,7 +884,6 @@ var PLX = (function () {
       '- FIRST attached image = BEFORE (desaturated, red glow border, red rounded label "BEFORE" at bottom)',
       '- SECOND attached image = AFTER (vibrant, green glow border, green rounded label "AFTER" at bottom)',
       '- Lens flare effect between images with warm gold bokeh',
-      '- "{{YEAR}}" in metallic gold badge with embossed effect top-right',
       '',
       'BOTTOM:',
       '- Dark charcoal bar with gold separator lines and 3 feature icons + text:',
@@ -913,7 +909,6 @@ var PLX = (function () {
       'TOP SECTION:',
       '- Bold uppercase title "{{PROMPT_TITLE}}" at top center with neon purple glow #7c3aed',
       '- White text with NEON PURPLE highlight boxes behind key words with electric glow',
-      '- Purple rounded badge "{{YEAR}}" at top-right corner with neon border and glow',
       '',
       'MAIN AREA:',
       '- Full-width before/after side-by-side using 2 attached images on dark charcoal #1a1a2e',
@@ -950,7 +945,6 @@ var PLX = (function () {
       '- FIRST attached image = BEFORE (small "BEFORE" label below in gray #6b7280, uppercase tiny)',
       '- SECOND attached image = AFTER (small "AFTER" label below in green #1e7d54, uppercase tiny)',
       '- Thin light gray arrow between images minimal',
-      '- Small "{{YEAR}}" tag top-right in muted gray #9ca3af with light border',
       '',
       'BOTTOM (optional subtle bar):',
       '- Thin light gray line separator #e5e7eb with 3 minimal features in charcoal:',
@@ -992,13 +986,10 @@ var PLX = (function () {
     var primary = String(labels || '').split(',').map(trim).filter(Boolean)[0] || '';
     return title + ' - Before After AI Transformation Thumbnail | ' + (primary || 'AI Prompt') + ' Preview';
   }
-  /* deterministic short title: "Professional High-End Skin Retouching Prompt (2026)" -> "P H-E S R P (2026)" */
+  /* deterministic short title: "Professional High-End Skin Retouching Prompt" -> "P H-E S R P" */
   function shortTitle(title) {
     var t = trim(String(title == null ? '' : title));
     if (!t) return '';
-    var yearTail = '';
-    var ym = /\s*\((\d{4})\)\s*$/.exec(t);
-    if (ym) { yearTail = ' (' + ym[1] + ')'; t = t.slice(0, ym.index); }
     var out = t.split(/\s+/).filter(Boolean).map(function (tok) {
       if (/^[-\/:;.,!?'"()\[\]{}–—·•|]+$/.test(tok)) return '';        /* separators & quotes: dropped */
       var parts = tok.split(/[-\/–—_]+/).filter(function (x) { return /[A-Za-z0-9\u0900-\u097F]/.test(x) || x.length === 1; });
@@ -1007,7 +998,7 @@ var PLX = (function () {
       return tok.charAt(0).toUpperCase();
     }).filter(Boolean).join(' ');
     if (!out) out = trim(t).charAt(0).toUpperCase();
-    return out + yearTail;
+    return out;
   }
   var FILENAME_BAD = /[\/\\:*?"<>|\u0000-\u001f]/g;
   function sanitizeFileName(s) {
@@ -1076,7 +1067,6 @@ var PLX = (function () {
         .split('{{PROMPT_TITLE}}').join(legacy ? cleanTitle(f.title) : f.title)
         .replace(/\{\{SIZE\}\}/g, CFG.thumbSize)
         .replace(/\{\{FORMAT\}\}/g, fmtLabel())
-        .split('{{YEAR}}').join(CFG.year)
         .split('{{FEATURE_1}}').join(feats[0]).split('{{FEATURE_2}}').join(feats[1]).split('{{FEATURE_3}}').join(feats[2]);
       // When library has custom S10, keep flag false to indicate GENERATED from preset, but original remains in raw
       thumbFromLibrary = false;
@@ -1373,10 +1363,7 @@ var PLX = (function () {
     var t = f.title || '';
     if (t.length > CFG.titleMax) push('warn', 'TITLE_LONG', 'title', 'Title is ' + t.length + ' chars (thumbnail/title max ' + CFG.titleMax + ')', 'shorten');
     if (t.length && t.length < 40) push('info', 'TITLE_SHORT', 'title', 'Title is short for SEO (' + t.length + ' chars; target 50-60)');
-    if (t && !hasYear(t)) push('warn', 'TITLE_NO_YEAR', 'title', 'Title does not end with (' + CFG.year + ')');
     if (ctx.dupTitle) push('error', 'TITLE_DUPLICATE', 'title', 'Duplicate title in this library: "' + t + '"');
-    var yc = (String(t + ' ' + f.search + ' ' + f.intro).match(/\(20\d{2}\)/g) || []).length;
-    if (yc >= 3) push('warn', 'YEAR_STUFFING', 'title', 'Year repeated ' + yc + 'x across title/intro/search description');
     var iw = words(f.intro).length;
     if (f.intro && (iw < CFG.introMinW || iw > CFG.introMaxW)) push('info', 'INTRO_LEN', 'intro', 'Introduction is ' + iw + ' words (target ' + CFG.introMinW + '-' + CFG.introMaxW + ')');
     [['altThumb', 'Thumbnail alt'], ['altBefore', 'Before alt'], ['altAfter', 'After alt']].forEach(function (c) {
@@ -3767,7 +3754,7 @@ var PLX = (function () {
   var SAMPLE = [
     '# MGS v5.0 Sample Library — 13 sections with Step 4 variables', '',
     '## Prompt #1', '', '**1 · POST TITLE**',
-    'Professional High-End Skin Retouching Prompt (2026)', '',
+    'Professional High-End Skin Retouching Prompt', '',
     '**2 · INTRODUCTION**',
     'This prompt delivers a magazine-grade skin retouch while keeping real pore detail intact. It is built for portrait photographers who need a repeatable, natural result in seconds rather than an hour. Clients approve the first pass because the texture stays honest and the file remains print-ready.', '',
     '**3 · BEFORE IMAGE PROMPT**',
@@ -3801,7 +3788,7 @@ var PLX = (function () {
     '**12 · PERMALINK**',
     'professional-high-end-skin-retouching-prompt', '',
     '**13 · SEARCH DESCRIPTION**',
-    'Professional high-end skin retouching prompt for natural, magazine-ready portraits that keep real skin texture in 2026.', '',
+    'Professional high-end skin retouching prompt for natural, magazine-ready portraits that keep real skin texture.', '',
     '---', '', '## PRODUCTION CHECKLIST (must not leak into Section 13)', '', '- [x] 13 sections present.', '',
     '*Sample library — safe to remove.*'
   ].join('\n');
@@ -3894,7 +3881,7 @@ var PLX = (function () {
     "Restore all original rules. Do not remove formatting instructions.",
     "Rule 1: Every prompt must follow 13 sections in locked order 1-13. Section headings must be exactly **1 · POST TITLE** etc. with bold and middle dot.",
     "Rule 2: Engine also reads legacy 9-section libraries (backward compatible). Legacy keys: title, before, altBefore, altAfter, prompt, negative, howto, labels, permalink, search.",
-    "Rule 3: Section 1 POST TITLE — SEO title, 50-60 characters, must end with (2026), unique per library, no duplicate titles.",
+    "Rule 3: Section 1 POST TITLE — Descriptive SEO title, 40-60 characters, no publication year, unique per library, no duplicate titles.",
     "Rule 4: Section 2 INTRODUCTION — 2-3 sentences, 40-60 words TOTAL, no bracket variables, compelling blog opening.",
     "Rule 5: Section 3 BEFORE IMAGE PROMPT — Show the PROBLEM/RAW state, Aspect Ratio: 3:2, photorealistic, use [Variable] placeholders where the reader customises, describe lighting, flaws, background, camera.",
     "Rule 6: Section 4 ALT TEXT - THUMBNAIL IMAGE — SEO alt text for 1200x630 thumbnail, max 125 characters, include before after keywords.",
@@ -3906,18 +3893,18 @@ var PLX = (function () {
     "Rule 12: Section 10 THUMBNAIL IMAGE GENERATOR PROMPT — Optional, if absent engine shows labelled GENERATED fallback using preset (Premium Dark, Cinematic Gold, Neon Purple, Minimal Clean), 1200x630 spec, must include FIRST attached image = BEFORE and SECOND attached image = AFTER placeholders.",
     "Rule 13: Section 11 LABELS (SEO) — Exact top-level blog category first, followed only by submenu labels nested under it; max 5 labels total, comma separated, no trailing comma.",
     "Rule 14: Section 12 PERMALINK — lowercase-hyphenated-slug, a-z0-9 and hyphen only, unique per library, no year in slug, 70 chars max.",
-    "Rule 15: Section 13 SEARCH DESCRIPTION — 120-150 characters exactly, no bracket variables, SEO summary, avoid unnecessary 2026 stuffing, include main benefit.",
+    "Rule 15: Section 13 SEARCH DESCRIPTION — 120-150 characters, no bracket variables or publication year, SEO summary with the main benefit.",
     "Rule 16: Before/After image filenames must contain Before/After suffix, role detected from filename not upload order, support jpg/jpeg/png/webp.",
     "Rule 17: Thumbnail suffix default _cover.jpg, options: _cover.jpg, cover.jpg, -cover.jpg, thumb.jpg, _thumb.jpg, -thumb.jpg.",
     "Rule 18: Full Body = Sections 6+7+9 only, Section 3 never included in blog body, ready to paste into Blogger Compose View.",
     "Rule 19: No HTML markup in prompt text, escape before Blogger, no <script>.",
-    "Rule 20: Year (2026) must appear in title, avoid year stuffing >2 times across title/intro/search.",
+    "Rule 20: Do not add publication years to titles, thumbnail text, or search descriptions.",
     "Formatting instructions: Keep ** bold for headings, keep line breaks, keep Aspect Ratio: 3:2 note, keep Before Image Alt: / After Image Alt: prefixes.",
     "",
     "## CHECKLIST",
     "Restore full checklist:",
     "- [ ] 13 sections present in locked order 1-13 with exact **N · LABEL** headings",
-    "- [ ] Title 50-60 chars ends with (2026) unique per library",
+    "- [ ] Descriptive title 40-60 chars, no publication year, unique per library",
     "- [ ] Introduction 2-3 sentences 40-60 words no [Variable]",
     "- [ ] Before Image Prompt shows PROBLEM/RAW 3:2 aspect ratio with [Variable] placeholders",
     "- [ ] Thumbnail alt max 125 chars includes before after keywords",
@@ -3929,7 +3916,7 @@ var PLX = (function () {
     "- [ ] Thumbnail Generator Prompt 1200x630 spec with FIRST attached image = BEFORE and SECOND attached image = AFTER placeholders or leave empty for GENERATED",
     "- [ ] Section 11 has exact top-level blog category first and only submenu labels from that category; max 5 total, comma separated, no trailing comma",
     "- [ ] Permalink lowercase-hyphenated-slug unique no year 70 chars max",
-    "- [ ] Search Description 120-150 chars exactly no [Variable] avoid unnecessary 2026",
+    "- [ ] Search Description 120-150 chars, no [Variable] or publication year",
     "- [ ] Variables declared in Step 4 and used in Section 3 and Section 6 exact []",
     "- [ ] No duplicate titles or permalinks in same library",
     "- [ ] No HTML markup <script> etc.",
@@ -3977,9 +3964,9 @@ var PLX = (function () {
     "- How To Use: Step 1 high-res export, Step 2 paste prompt low strength, Step 3 3:2 crop, Step 4 customize, Step 5 generate 3-4 variations compare at 100%, Step 6 refine with negative.",
     "- Labels: exact top-level category first, then 1-4 exact submenu labels from that category, max 5 total.",
     "- Permalink: mirror title without year, lowercase hyphens.",
-    "- Search Description: compelling 120-150 chars, include main benefit, avoid unnecessary 2026.",
+    "- Search Description: compelling 120-150 chars, include the main benefit, omit publication years.",
     "Common mistakes:",
-    "- Title without (2026) or duplicate titles",
+    "- Title with a publication year or duplicate title",
     "- Introduction >60 words or <40 words",
     "- Missing [Variable] in Section 6 but declared in Step 4",
     "- Step 4 using = without -> or missing brackets",
@@ -4028,9 +4015,9 @@ var PLX = (function () {
     "",
     "### Search Description Rule",
     "Search Description Rule — 120–150 characters exactly, measured, no bracket variables.",
-    "Avoid unnecessary 2026: Do not stuff year in search description unless needed, title already has (2026), avoid year stuffing >2 times across title/intro/search. Reduce unnecessary 2026.",
+    "Do not add publication years to titles, thumbnail text, or search descriptions; use durable wording instead.",
     "Include main benefit and keywords: e.g., High-end AI skin retouching prompt that removes blemishes and shine while keeping real pores.",
-    "Search Description Rule 120-150 characters, reduce unnecessary 2026.",
+    "Search Description Rule 120-150 characters, with no publication year.",
     "",
     "### Resolution Rule",
     "Resolution Rule — Use \"highest practical resolution supported by selected AI tool.\"",
@@ -4043,7 +4030,7 @@ var PLX = (function () {
     "",
     "## Prompt #1",
     "",
-    "**1 · POST TITLE**\\n[SEO title, 50-60 characters, must end with (2026)]",
+    "**1 · POST TITLE**\\n[Descriptive SEO title, 40-60 characters, no publication year]",
     "**2 · INTRODUCTION**\\n[2-3 sentences, 40-60 words TOTAL]",
     "**3 · BEFORE IMAGE PROMPT**\\n[Show the PROBLEM/RAW state. Aspect Ratio: 3:2. Use [Variable] placeholders where the reader customises. Example: Close-up portrait of [SUBJECT TYPE] under flat light with blemishes, photorealistic, Aspect Ratio: 3:2]",
     "**4 · ALT TEXT - THUMBNAIL IMAGE**\\n[SEO alt text for 1200x630 thumbnail, max 125 characters]",
@@ -4055,7 +4042,7 @@ var PLX = (function () {
     "**10 · THUMBNAIL IMAGE GENERATOR PROMPT**\\n[Optional - if absent the engine shows a labelled generated fallback. Example: Split-screen 1200x630 thumbnail, left raw portrait with blemishes, right clean after result, dark charcoal background with purple divider, Bold text overlay, premium AI editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.]",
     "**11 · LABELS (SEO)**\\n[Exact top-level category first, then only its exact submenu labels; max 5 total. Example: Photo Editing, Color Grading]",
     "**12 · PERMALINK**\\n[lowercase-hyphenated-slug. Example: professional-high-end-skin-retouching-prompt]",
-    "**13 · SEARCH DESCRIPTION**\\n[120-150 characters exactly. Example: High-end AI skin retouching prompt that removes blemishes and shine while keeping real pores. Natural magazine-quality portraits. Avoid unnecessary 2026.]",
+    "**13 · SEARCH DESCRIPTION**\\n[120-150 characters, no publication year. Example: High-end AI skin retouching prompt that removes blemishes and shine while keeping real pores for a natural, magazine-quality portrait.]",
     ""
   ].join('\n');
 

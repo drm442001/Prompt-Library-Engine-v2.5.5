@@ -1,7 +1,7 @@
 ## Prompt #1
 
 **1 · POST TITLE**
-Dust and Scratch Removal Prompt for Vintage Photos (2026)
+Dust and Scratch Removal Prompt for Vintage Photos
 
 **2 · INTRODUCTION**
 A scan-cleaning pass that lifts dust specks, hairline scratches and surface marks from vintage portraits while keeping real film grain and the sitter's likeness intact. Built for archivists, family historians and restoration sellers. You get a clean print-ready repair that still looks like a photograph made in its own decade.
@@ -10,7 +10,7 @@ A scan-cleaning pass that lifts dust specks, hairline scratches and surface mark
 A scanned 1950s black and white studio portrait of a woman in a lace collar, the emulsion covered in white dust specks and tiny bright flecks, three thin vertical scratches running through her hair and one deep scratch crossing her cheek, a diagonal crease with visible image loss near the top-right corner, brownish yellowing across the borders, faded contrast with a milky lift in the blacks, coarse silver grain, torn and rounded corners with exposed paper fibre, a vertical scanner dust streak down the left side, tape residue marks along the lower border, uneven density left over from the original negative, soft low-resolution capture with slight banding in the flat grey backdrop, ordinary unedited archival scan, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after dust and scratch removal prompt for vintage photo scans, clean archival restoration 2026
+Before and after dust and scratch removal prompt for vintage photo scans, clean archival restoration
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — scanned vintage portrait covered in dust specks, vertical scratches, a corner crease and yellowing
@@ -66,7 +66,7 @@ Tool-specific tips:
 • Flux: use img2img here only if the host caps denoise inside the mask, otherwise the portrait drifts away from the original
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a scanned 1950s portrait covered in dust specks, vertical scratches, a corner crease and yellowed borders; right side shows the cleaned professional result with defects closed, authentic grain retained and natural archival contrast. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SCRATCH REMOVAL" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a scanned 1950s portrait covered in dust specks, vertical scratches, a corner crease and yellowed borders; right side shows the cleaned professional result with defects closed, authentic grain retained and natural archival contrast. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SCRATCH REMOVAL" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -80,7 +80,7 @@ Vintage photo cleaning prompt removes dust, scratches and creases from scans whi
 ## Prompt #2
 
 **1 · POST TITLE**
-Acne and Blemish Removal Prompt for Studio Portraits (2026)
+Acne and Blemish Removal Prompt for Studio Portraits
 
 **2 · INTRODUCTION**
 A spot-clearing retouch that removes acne, redness and shine while leaving pores, moles and skin direction untouched. Made for portrait studios, headshot photographers, dating-profile clients and bridal artists. You get clean even skin that still passes a full-zoom check instead of a blurred plastic mask.
@@ -89,7 +89,7 @@ A spot-clearing retouch that removes acne, redness and shine while leaving pores
 A close-up studio portrait of a young woman with active acne across the chin and jawline, several inflamed red spots with raised edges on both cheeks, a cluster of small closed comedones on the forehead, visible post-blemish dark marks near the nose, uneven reddish skin tone around the mouth, patches of oily shine on the nose bridge and centre of the forehead, dry flaking skin at the corner of one nostril, a stray hair stuck to the shiny cheek, natural everyday makeup with slightly creased foundation on the smile lines, soft but flat front studio lighting that reveals every texture, plain grey seamless backdrop, high-resolution capture with sharp skin detail, ordinary unedited proof frame, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after acne and blemish removal prompt for studio portraits, clear skin with real pores kept 2026
+Before and after acne and blemish removal prompt for studio portraits, clear skin with real pores kept
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — studio portrait with active acne, redness, oily shine and uneven skin tone on the face
@@ -146,7 +146,7 @@ Tool-specific tips:
 • Canva AI: use the spot eraser only on large obvious marks, then hand back the fine redness work to a dedicated editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a close-up studio portrait with active acne, redness, oily shine and uneven tone; right side shows the clean professional result with clear even skin, visible pores and a controlled matte finish. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BLEMISH CLEANUP" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a close-up studio portrait with active acne, redness, oily shine and uneven tone; right side shows the clean professional result with clear even skin, visible pores and a controlled matte finish. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BLEMISH CLEANUP" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -160,7 +160,7 @@ Studio portrait skin cleaning prompt clears acne, redness and shine while keepin
 ## Prompt #3
 
 **1 · POST TITLE**
-Teeth Stain Removal and Natural Whitening Prompt (2026)
+Teeth Stain Removal and Natural Whitening Prompt
 
 **2 · INTRODUCTION**
 A mouth-only retouch that lifts coffee, tea and tobacco staining to a believable white while keeping enamel texture, translucency and the gum line exactly where they were photographed. Made for headshot studios, dentists, jewellers of smiles in bridal work and profile sellers. You get bright honest teeth nobody can call fake.
@@ -169,7 +169,7 @@ A mouth-only retouch that lifts coffee, tea and tobacco staining to a believable
 An extreme close-up of a smiling mouth with visibly stained teeth, yellow-brown discolouration concentrated along the gum line and in the gaps between the front incisors, dull matte enamel with no natural translucency at the biting edges, two dark interdental shadows, a chipped corner on one lower tooth, plaque-like white buildup near the gums, slightly dry cracked lips with a peeling edge at one corner, faint redness along the gum margin, a stray food particle between two teeth, uneven enamel surface with visible ridges, flat frontal lighting that makes the teeth look sallow, ordinary unedited smartphone close-up with soft detail loss at the tooth edges, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after teeth stain removal and natural whitening prompt, believable bright enamel with texture 2026
+Before and after teeth stain removal and natural whitening prompt, believable bright enamel with texture
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — close-up smile with yellow-brown staining, dull enamel and dry cracked lips
@@ -225,7 +225,7 @@ Tool-specific tips:
 • Leonardo AI: finish with a short clarity pass on the incisor edges instead of another brightness pass
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a close-up smile with yellow-brown staining, dull matte enamel, dry cracked lips and a dark gap shadow; right side shows the clean professional result with a natural bright shade, visible enamel ridges and healthy lip texture. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NATURAL WHITENING" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a close-up smile with yellow-brown staining, dull matte enamel, dry cracked lips and a dark gap shadow; right side shows the clean professional result with a natural bright shade, visible enamel ridges and healthy lip texture. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NATURAL WHITENING" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning
@@ -239,7 +239,7 @@ Teeth cleaning prompt lifts staining to a believable shade while keeping enamel 
 ## Prompt #4
 
 **1 · POST TITLE**
-Eyeglass Glare and Reflection Removal Prompt (2026)
+Eyeglass Glare and Reflection Removal Prompt
 
 **2 · INTRODUCTION**
 A lens-first cleanup that removes flash bounce, window reflections and bright glare patches from spectacles while restoring the eyes behind them. Made for corporate headshot teams, wedding photographers, ID portrait studios and remote workers shooting at home. You get clear eyes, intact frames and believable glass that still looks like glass.
@@ -248,7 +248,7 @@ A lens-first cleanup that removes flash bounce, window reflections and bright gl
 A headshot of a man wearing thick black rectangular eyeglasses, both lenses covered by a broad white flash reflection that hides most of his eyes, a second smaller window reflection with a visible curtain rod ghost on the left lens, bright blown specular patches along the upper frame edge, one lens showing a faint blue-violet coating flare, dark shadowed eyes barely visible behind the glare, a smudge of fingerprints and a dust smear across the right lens, the frame slightly cropped at one hinge, flat frontal lighting that throws light straight back into the camera, plain office wall background with a taped notice, ordinary unedited snapshot with soft detail on the eyelashes, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after eyeglass glare and reflection removal prompt, clear lenses with visible eyes 2026
+Before and after eyeglass glare and reflection removal prompt, clear lenses with visible eyes
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — headshot with flash glare and window reflections hiding the eyes behind thick lenses
@@ -305,7 +305,7 @@ Tool-specific tips:
 • Leonardo AI: use a small feathered brush on the rim edge and check the hinge area afterwards for patch seams
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a headshot where thick flash glare and a window ghost hide the eyes behind eyeglasses; right side shows the clean professional result with clear lenses, sharp visible eyes and an intact frame. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "LENS CLEANUP" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a headshot where thick flash glare and a window ghost hide the eyes behind eyeglasses; right side shows the clean professional result with clear lenses, sharp visible eyes and an intact frame. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "LENS CLEANUP" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -319,7 +319,7 @@ Eyeglass glare removal prompt clears flash bounce and reflections from lenses wh
 ## Prompt #5
 
 **1 · POST TITLE**
-Red Eye Removal Prompt for Family Flash Photos (2026)
+Red Eye Removal Prompt for Family Flash Photos
 
 **2 · INTRODUCTION**
 A flash-artefact fix that returns dark pupils, true iris colour and natural catchlights in red-eye portraits without painting new eyes. Made for family and event photographers, school picture teams and anyone rescuing a birthday set. You get believable eyes, a preserved expression and a flash look that still feels like the night it happened.
@@ -328,7 +328,7 @@ A flash-artefact fix that returns dark pupils, true iris colour and natural catc
 A indoor flash photograph of two children laughing at a birthday table, both eyes showing strong red-eye reflex with bright crimson pupils and a pink-orange bleed into the iris, one eye worse than the other because of the flash angle, harsh direct flash flattening facial contrast and throwing a hard dark shadow on the wall behind their heads, shiny skin highlights on the noses and foreheads, a blown specular spot on one cheek, colour fringing along the hair edges, slightly warm overall cast from the flash tube, faint sensor noise in the dark background, soft motion blur on one hand, ordinary unedited camera-phone flash snapshot, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after red eye removal prompt for family flash photos, natural pupils and kept catchlights 2026
+Before and after red eye removal prompt for family flash photos, natural pupils and kept catchlights
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — birthday flash photo with strong red-eye reflex and pink bleeding into both irises
@@ -385,7 +385,7 @@ Tool-specific tips:
 • Leonardo AI: batch the correction across an event set with the same mask size so eyes stay consistent
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a birthday flash snapshot with strong red-eye in both children's eyes and a hard wall shadow behind them; right side shows the corrected professional result with natural dark pupils, true iris colour and the same candid expression. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "RED EYE FIX" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a birthday flash snapshot with strong red-eye in both children's eyes and a hard wall shadow behind them; right side shows the corrected professional result with natural dark pupils, true iris colour and the same candid expression. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "RED EYE FIX" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning
@@ -399,7 +399,7 @@ Red eye removal prompt restores natural pupils and iris colour in flash portrait
 ## Prompt #6
 
 **1 · POST TITLE**
-Wrinkle Smoothing Prompt for Mature Skin Portraits (2026)
+Wrinkle Smoothing Prompt for Mature Skin Portraits
 
 **2 · INTRODUCTION**
 An age-respectful cleanup that softens the depth of lines without deleting the face's history. Built for family photographers, senior portraits, memorial prints and estate profiles. You keep pores, expression and character while the harsh etched shadows ease, producing dignified skin that still belongs to this person.
@@ -408,7 +408,7 @@ An age-respectful cleanup that softens the depth of lines without deleting the f
 A close-up portrait of a woman in her seventies under hard side light that carves every line into deep shadow, strongly etched forehead creases, deep crow's feet fanning from both eyes, pronounced nasolabial folds, vertical lip lines with a cracked upper lip edge, uneven age pigmentation across the temples and cheekbones, visible dry crepe texture with flaking around the jaw, a purple-toned under-eye hollow, thin brows with sparse patches, a silver ponytail with flyaways against a plain wall, heavy contrast from a single bare bulb, mild noise in the shadowed neck area, ordinary unedited snapshot with slight sharpening halos along each deep line, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after wrinkle smoothing prompt for mature skin portraits, softened lines with real texture 2026
+Before and after wrinkle smoothing prompt for mature skin portraits, softened lines with real texture
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — mature portrait under hard light with deeply carved lines and dry crepe texture
@@ -464,7 +464,7 @@ Tool-specific tips:
 • Midjourney: use it only to test an overall lighting mood, never to repair the face itself
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a mature portrait under hard light with deeply carved lines, uneven pigmentation and dry crepe texture; right side shows the corrected professional result with softened line depth, even tone and character fully preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "WRINKLE SOFTENING" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a mature portrait under hard light with deeply carved lines, uneven pigmentation and dry crepe texture; right side shows the corrected professional result with softened line depth, even tone and character fully preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "WRINKLE SOFTENING" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning
@@ -478,7 +478,7 @@ Mature skin portrait prompt softens line depth while keeping pores, character li
 ## Prompt #7
 
 **1 · POST TITLE**
-Background Clutter Removal Prompt for Busy Interiors (2026)
+Background Clutter Removal Prompt for Busy Interiors
 
 **2 · INTRODUCTION**
 A background-only cleanup that removes toys, cables, paperwork and stray furniture while rebuilding the wall and floor behind them. Made for family photographers, real-estate teams, remote workers and lifestyle brands shooting in real homes. You get a tidy frame with matched light, honest geometry and the subject untouched.
@@ -487,7 +487,7 @@ A background-only cleanup that removes toys, cables, paperwork and stray furnitu
 A family portrait shot in a lived-in living room, a tangled pile of charging cables and a power strip on the floor behind the subjects, two children's shoes and a plastic toy under the sofa edge, a stack of mail and an open laptop on the side table, a hanging jacket and a towel over the back of an armchair, a half-empty water bottle on the window sill, a bright laundry basket at the far right edge, a crooked picture frame and a taped poster on the wall, a mismatched light patch on the wallpaper where a shelf was removed, visible scuff marks along the skirting board, a coat rail intruding at the top-left corner, slightly tilted framing, ordinary unedited snapshot, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after background clutter removal prompt for busy interiors, clean walls and untouched subjects 2026
+Before and after background clutter removal prompt for busy interiors, clean walls and untouched subjects
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — family portrait in a cluttered living room with cables, toys, laundry and wall marks
@@ -544,7 +544,7 @@ Tool-specific tips:
 • Leonardo AI: split large floor areas into two passes so board direction stays consistent across the repair
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a family portrait in a cluttered living room with cables, toys, a laundry basket and wall marks; right side shows the cleaned result with rebuilt wall and floor, matched light and the subjects untouched. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DECLUTTER" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a family portrait in a cluttered living room with cables, toys, a laundry basket and wall marks; right side shows the cleaned result with rebuilt wall and floor, matched light and the subjects untouched. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DECLUTTER" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Cleaning, Background Change
@@ -558,7 +558,7 @@ Interior background cleaning prompt removes cables, toys and clutter, then rebui
 ## Prompt #8
 
 **1 · POST TITLE**
-Lens Flare and Sun Glare Removal Prompt for Outdoors (2026)
+Lens Flare and Sun Glare Removal Prompt for Outdoors
 
 **2 · INTRODUCTION**
 A haze-lifting edit that removes veiling flare, bright streaks and blown sun patches from outdoor portraits while restoring skin tone, contrast and the original light direction. Made for wedding photographers, travel creators, real-estate shooters and sports teams. You get the sunny day back without a flat grey replacement.
@@ -567,7 +567,7 @@ A haze-lifting edit that removes veiling flare, bright streaks and blown sun pat
 An outdoor portrait of a couple shot into low afternoon sun, a broad milky haze washing diagonally across the whole frame from the sun just outside the left edge, three hexagonal flare ghosts stacked across the subjects' chests, a bright streak running from the top-left corner to the centre, washed-out low contrast skin with a yellow-green cast over the faces, blown highlights on the shoulder and hair edge losing all detail, deep shaded sides with no visible texture, a bright ring artefact around the sun position, faded blacks across the darker clothing, slight magenta tint in the highlight roll-off, a lens smudge creating a soft bloom near the bottom-right corner, ordinary unedited camera capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after lens flare and sun glare removal prompt, restored contrast with honest sunlight 2026
+Before and after lens flare and sun glare removal prompt, restored contrast with honest sunlight
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — outdoor portrait veiled by milky flare with ghosts, streaks and washed-out skin
@@ -624,7 +624,7 @@ Tool-specific tips:
 • Flux: cap denoise so the correction restores contrast rather than repainting the couple
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows an outdoor portrait veiled by milky flare with hexagonal ghosts, a bright streak and washed-out skin; right side shows the cleaned professional result with restored contrast, recovered highlights and true skin tone. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FLARE REMOVAL" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows an outdoor portrait veiled by milky flare with hexagonal ghosts, a bright streak and washed-out skin; right side shows the cleaned professional result with restored contrast, recovered highlights and true skin tone. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FLARE REMOVAL" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Cleaning, Color Grading, HD Enhance
@@ -638,7 +638,7 @@ Outdoor lens flare removal prompt lifts haze, ghosts and streaks, restoring cont
 ## Prompt #9
 
 **1 · POST TITLE**
-Object Removal Prompt for Landscape Photography (2026)
+Object Removal Prompt for Landscape Photography
 
 **2 · INTRODUCTION**
 A landscape cleanup that takes power lines, signs, bins and distant people out of a scene while rebuilding sky, rock and foliage to match. Built for travel photographers, tourism boards, print sellers and real-estate land shooters. You get an uninterrupted frame with continuous horizon lines and invisible repair edges.
@@ -647,7 +647,7 @@ A landscape cleanup that takes power lines, signs, bins and distant people out o
 A wide landscape photograph of a mountain lake at morning, three overhead power cables cutting diagonally across the sky and continuing down to a wooden utility pole on the left bank, a metal transmission tower on the ridge line, a rusty bin and a stack of plastic chairs behind the foreground boulders, a small group of three distant people standing on the shoreline path, a faded billboard fixed to the hillside, a mooring rope and a floating plastic bottle on the water, a weathered signpost leaning into the bottom-right frame edge, patchy clouds behind the cables that need to be continuous, slight lens softness in the far ridge, ordinary unedited travel snapshot, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after object removal prompt for landscape photography, clean sky and continuous horizon 2026
+Before and after object removal prompt for landscape photography, clean sky and continuous horizon
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — mountain lake landscape crossed by power cables with a pole, tower, bin and distant people
@@ -704,7 +704,7 @@ Tool-specific tips:
 • Leonardo AI: split a wide ridge repair into overlapping passes so the silhouette stays continuous
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a mountain lake landscape cut by power cables with a pole, transmission tower, bin and distant people; right side shows the cleaned result with continuous clouds, an unbroken ridge and a reconstructed shoreline. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SCENE CLEANUP" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a mountain lake landscape cut by power cables with a pole, transmission tower, bin and distant people; right side shows the cleaned result with continuous clouds, an unbroken ridge and a reconstructed shoreline. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SCENE CLEANUP" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Cleaning, Background Change
@@ -718,7 +718,7 @@ Landscape object removal prompt clears power lines, poles and clutter while rebu
 ## Prompt #10
 
 **1 · POST TITLE**
-Fingerprint and Smudge Removal Prompt for Print Scans (2026)
+Fingerprint and Smudge Removal Prompt for Print Scans
 
 **2 · INTRODUCTION**
 A surface-only cleanup for glossy prints and framed scans that lifts fingerprints, oily smudges and dust without touching the photograph beneath. Made for archivers, scan-to-digital services, print sellers and frame restorers. You get a clean scan that keeps colour, grain and print texture honest.
@@ -727,7 +727,7 @@ A surface-only cleanup for glossy prints and framed scans that lifts fingerprint
 A scan of a glossy six-by-four colour print from the late 1990s, the surface covered in overlapping curved fingerprint ridges across the lower half, a broad oily smudge film over the top-left quarter that lifts the blacks into grey, several small dust specks and one fibre hair trapped between print and scanner glass, a bright diagonal reflection band from an unblocked scanner lid, faint Newton-ring interference circles over the darker background of the photograph, slight yellowing at the print edges and a small corner dent, visible halftone-free glossy substrate texture with fine grain, mild colour noise in the reflection area, ordinary unedited flatbed scan, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after fingerprint and smudge removal prompt for glossy print scans, clean surface detail 2026
+Before and after fingerprint and smudge removal prompt for glossy print scans, clean surface detail
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — glossy print scan covered in fingerprint ridges, oily smudge film, dust and reflection bands
@@ -783,7 +783,7 @@ Tool-specific tips:
 • Leonardo AI: split large gloss reflection zones into overlapping passes so the tonal depth stays even
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a glossy print scan covered in fingerprint ridges, an oily smudge film, dust specks and a bright reflection band; right side shows the cleaned result with surface marks gone, true blacks and print grain preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SCAN CLEANUP" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a glossy print scan covered in fingerprint ridges, an oily smudge film, dust specks and a bright reflection band; right side shows the cleaned result with surface marks gone, true blacks and print grain preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SCAN CLEANUP" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning
@@ -797,7 +797,7 @@ Print scan cleaning prompt removes fingerprints, smudges, dust and glare while k
 ## Prompt #11
 
 **1 · POST TITLE**
-Faded Photo Color and Contrast Recovery Prompt (2026)
+Faded Photo Color and Contrast Recovery Prompt
 
 **2 · INTRODUCTION**
 A recovery pass for prints whose dyes have faded: milky shadows, a yellow or cyan cast, crushed tonal range and colour that has drifted away from what the camera first recorded. Built for archivists, album owners, museum catalogues and print sellers who need original contrast and colour balance brought back without inventing saturation the exposure never held.
@@ -806,7 +806,7 @@ A recovery pass for prints whose dyes have faded: milky shadows, a yellow or cya
 A faded colour snapshot from a family album, the print covered in a milky yellow cast with lifted blacks, washed highlights, cyan shift in the shadows and magenta loss in the mid-tones, contrast flattened into one narrow band, skin tones pale and sallow, sky reduced to a blank pale wash, fabric colours indistinguishable from one another, uneven fading that is heavier along the edges and corners, brown foxing patches across the lower border, a soft horizontal crease with dye loss, fine surface scratches, dust and paper fibre visible through the thin emulsion, slight grain from the original print, soft low-resolution scan, ordinary unedited archival capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Faded photo color and contrast recovery prompt before and after split thumbnail restoration 2026
+Faded photo color and contrast recovery prompt before and after split thumbnail restoration
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a faded colour print with milky shadows, a yellow cast, washed highlights and flattened contrast
@@ -862,7 +862,7 @@ Tool-specific tips:
 • Flux: split the job into one pass for tonal balance and one for texture, since a single heavy correction overshoots colour
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a faded colour print with milky shadows, yellow cast and washed highlights; right side shows the same print with full tonal range, period-accurate colour and recovered detail. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FADED TO RESTORED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a faded colour print with milky shadows, yellow cast and washed highlights; right side shows the same print with full tonal range, period-accurate colour and recovered detail. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FADED TO RESTORED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -876,7 +876,7 @@ Restore faded colour, contrast and tonal range in old prints with an AI prompt t
 ## Prompt #12
 
 **1 · POST TITLE**
-Crack and Crease Repair Prompt for Scanned Photos (2026)
+Crack and Crease Repair Prompt for Scanned Photos
 
 **2 · INTRODUCTION**
 A physical damage pass for scans of creased, cracked and delaminated photographs: white paper showing through fold lines, a crack network across the emulsion, chipped edges and torn corners. Built for archivists, album digitisers and print sellers who need material continuity rebuilt across the damage while grain, paper fibre and every face stay exactly as the print left them.
@@ -885,7 +885,7 @@ A physical damage pass for scans of creased, cracked and delaminated photographs
 A scanned black and white family photograph with a deep horizontal crease across the centre where the image material is lost and white paper shows through, a fine crack network running across the sky and the shoulders, chipped emulsion along the top border, two torn corners with missing fragments, a diagonal scratch crossing a cheek, flaking at the edges where the emulsion has lifted from the paper base, dust specks settled into the cracks, faint yellowing in the highlights, printed grain visible throughout, slight banding from an old flatbed scanner, ordinary unedited archival scan, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Scanned photo crack and crease repair prompt before and after split thumbnail restoration 2026
+Scanned photo crack and crease repair prompt before and after split thumbnail restoration
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a scanned photograph crossed by white creases, a crack network and chipped emulsion along the borders
@@ -941,7 +941,7 @@ Tool-specific tips:
 • Leonardo AI: accept a repaired region only after checking it at print scale in the Canvas editor rather than at zoom
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a scanned photograph crossed by white creases, a crack network and chipped edges; right side shows the same image with continuity rebuilt and grain, tone and texture matched. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CRACKS REPAIRED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a scanned photograph crossed by white creases, a crack network and chipped edges; right side shows the same image with continuity rebuilt and grain, tone and texture matched. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CRACKS REPAIRED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -955,7 +955,7 @@ Rebuild cracks, creases, chipping and paper loss in scanned photos with an AI pr
 ## Prompt #13
 
 **1 · POST TITLE**
-Mold and Water Damage Removal Prompt for Old Photos (2026)
+Mold and Water Damage Removal Prompt for Old Photos
 
 **2 · INTRODUCTION**
 A conservation-grade cleaning pass for prints attacked by biology and water: mold colonies, foxing specks, tide lines from a flooded shelf, mineral rings and dye bleed. Built for archivists, estate cleaners, insurers and families recovering album damage who need staining lifted and losses filled without rewriting the faces, clothing or tonal character of the print.
@@ -964,7 +964,7 @@ A conservation-grade cleaning pass for prints attacked by biology and water: mol
 A water-damaged vintage photograph with black and green mold colonies growing across the lower third, brown foxing speckles scattered over the faces, wavy tide lines where water dried, white mineral rings around the borders, dye bleed streaking the clothing, warped and cockled paper with fused emulsion along one edge, softened detail where staining crossed the eyes and hands, active rot eating the corners, faded colour and uneven discolouration throughout, paper fibre exposed at chipped areas, dust and surface grime, old print artefacts, soft low-resolution scan, ordinary unedited archival capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Mold and water damage photo removal prompt before and after split thumbnail cleaning 2026
+Mold and water damage photo removal prompt before and after split thumbnail cleaning
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — an old print covered in mold speckles, tide lines and brown staining that crosses the faces and borders
@@ -1020,7 +1020,7 @@ Tool-specific tips:
 • Leonardo AI: check each accepted repair against the tone reference inside Canvas before moving to the next region
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a mold- and water-damaged print with black speckling, tide lines and brown staining; right side shows the cleaned version with staining lifted and paper texture, tone and detail rebuilt. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DAMAGE REMOVED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a mold- and water-damaged print with black speckling, tide lines and brown staining; right side shows the cleaned version with staining lifted and paper texture, tone and detail rebuilt. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DAMAGE REMOVED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -1034,7 +1034,7 @@ Clean mold, foxing, tide lines and water staining from damaged prints with an AI
 ## Prompt #14
 
 **1 · POST TITLE**
-Noise Reduction Prompt for Low Light Night Portraits (2026)
+Noise Reduction Prompt for Low Light Night Portraits
 
 **2 · INTRODUCTION**
 A sensor noise pass for frames shot at high ISO after dark: coloured speckle in the shadows, luminance grain across night skies, mottled banding behind a subject and crushed black detail. Built for event, wedding and travel photographers who need clean shadows and smooth tonal transitions while eyelashes, pores, hair strands and fabric weave stay sharp instead of waxy.
@@ -1043,7 +1043,7 @@ A sensor noise pass for frames shot at high ISO after dark: coloured speckle in 
 A low light indoor portrait at high ISO with heavy magenta and green chroma speckling across the shadows, coarse luminance grain in the dark background and night sky behind the subject, mottled banding in the wall where the exposure was lifted, crushed blacks swallowing a doorway, softened eyelashes and eyebrows, smeared hair strands against a dark backdrop, blotchy skin texture from noise plus aggressive in-camera reduction, point lights in the background turned into coloured blobs, visible compression artefacts, faded colour in the mid-tones, slight motion softness from a slow shutter, ordinary unedited low light capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Low light night portrait noise reduction prompt before and after split thumbnail 2026
+Low light night portrait noise reduction prompt before and after split thumbnail
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a night portrait with magenta and green speckling in the shadows, grainy skin and a banded background
@@ -1099,7 +1099,7 @@ Tool-specific tips:
 • Flux: regenerate texture only inside a masked region, because unmasked passes restyle hair and fabric as a side effect
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a noisy low light night portrait with chroma speckling, muddled shadows and a banded background; right side shows the same frame with clean shadows, smooth tonal transitions and preserved skin and hair detail. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NOISE REDUCTION" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a noisy low light night portrait with chroma speckling, muddled shadows and a banded background; right side shows the same frame with clean shadows, smooth tonal transitions and preserved skin and hair detail. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NOISE REDUCTION" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -1113,7 +1113,7 @@ Cut high ISO noise in low light portraits with an AI prompt that clears speckle 
 ## Prompt #15
 
 **1 · POST TITLE**
-Blurry Photo Sharpening Prompt for Soft Family Frames (2026)
+Blurry Photo Sharpening Prompt for Soft Family Frames
 
 **2 · INTRODUCTION**
 A focus recovery pass for frames that missed: shutter lag, a moving child, a lens that hunted, or softness left behind by an old enlarger. Built for families, archivists and portrait sellers who need edge definition and readable eyes brought back from the blur type actually present, without inventing facial detail the capture never recorded or leaving anyone looking different.
@@ -1122,7 +1122,7 @@ A focus recovery pass for frames that missed: shutter lag, a moving child, a len
 A soft family photograph with missed focus across the group, directional smear on a turning child, indistinct eyes with no catchlight detail, fuzzy hair strands merging into the background, blurred lace and knit textures on clothing, smeared fingertips, low micro contrast over the whole frame, mild chroma noise in the shadows, crushed blacks behind the subjects, faded colour from an aged print, faint dust and hairline scratches across the surface, banding from a low-resolution scan and upscale, ordinary unedited family snapshot, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Blurry family photo sharpening recovery prompt before and after split thumbnail 2026
+Blurry family photo sharpening recovery prompt before and after split thumbnail
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a soft family photo with missed focus, smeared edges and indistinct eyes and hair
@@ -1178,7 +1178,7 @@ Tool-specific tips:
 • Leonardo AI: use enhancement for output size and do the final sharpening yourself so the amount applied stays auditable
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a blurry family photo with missed focus, smeared edges and indistinct eyes; right side shows the same frame with recovered edge definition, readable eyes and original grain and tone preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SOFT TO SHARP" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a blurry family photo with missed focus, smeared edges and indistinct eyes; right side shows the same frame with recovered edge definition, readable eyes and original grain and tone preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SOFT TO SHARP" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -1192,7 +1192,7 @@ Recover sharpness from blurry family photos with an AI prompt that rebuilds edge
 ## Prompt #16
 
 **1 · POST TITLE**
-Product Shadow and Highlight Cleanup Prompt (2026)
+Product Shadow and Highlight Cleanup Prompt
 
 **2 · INTRODUCTION**
 A tonal cleanup pass for product shots wrecked by lighting rather than by the product: blown specular hits on metal and glass, crushed shadows swallowing the base, and hotspot reflections that hide the shape customers need to judge. Built for e-commerce sellers, catalogue studios and marketplace resellers who need recovery that keeps material honesty.
@@ -1201,7 +1201,7 @@ A tonal cleanup pass for product shots wrecked by lighting rather than by the pr
 A studio product photograph with blown white specular highlights across a curved metal and glass surface, deep crushed shadows under the base hiding the contact edge, harsh hotspots on the top bevel, uneven lighting falling off to one side, visible shadow spill from the photographer and tripod on a white seamless backdrop, colour cast from bounce cards, glare streaks along the reflective edges, dust specks and fingerprint smudges on the surface, slight sensor noise in the dark shadow areas, a hard-edged reflection of a softbox on the glass, flat background with visible gradient and vignette, ordinary unedited catalogue capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Product shadow and highlight cleanup prompt before and after split thumbnail catalogue 2026
+Product shadow and highlight cleanup prompt before and after split thumbnail catalogue
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a product shot with blown specular highlights, crushed shadows, glare streaks and a softbox reflection
@@ -1257,7 +1257,7 @@ Tool-specific tips:
 • Canva AI: use it for exposure and backdrop cleanup in a batch, then finish highlight recovery in a tool with tonal controls
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a product photograph with blown highlights, crushed shadows and visible softbox glare; right side shows the cleaned result with recovered highlights, opened contact shadow and true-to-life colour. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PRODUCT TONES FIXED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a product photograph with blown highlights, crushed shadows and visible softbox glare; right side shows the cleaned result with recovered highlights, opened contact shadow and true-to-life colour. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PRODUCT TONES FIXED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -1271,7 +1271,7 @@ Fix blown highlights and crushed shadows in product shots with an AI prompt that
 ## Prompt #17
 
 **1 · POST TITLE**
-Window and Mirror Reflection Removal Prompt (2026)
+Window and Mirror Reflection Removal Prompt
 
 **2 · INTRODUCTION**
 An optical cleanup pass for glass photographs: the photographer reflected in a shop window, ceiling lights and blinds mirrored on a mirror, ghost double images and veiling flare that hide what sits behind the pane. Built for real estate teams, interior photographers, museum catalogues and architecture practices who need the view recovered without geometry, colour or daylight being rewritten.
@@ -1280,7 +1280,7 @@ An optical cleanup pass for glass photographs: the photographer reflected in a s
 An interior photograph shot through a large window with a strong reflection of the photographer and camera standing behind them, ceiling downlights and fluorescent strips mirrored across the glass, horizontal blind lines reflected over the view outside, a green glass colour cast over the whole frame, veiling flare reducing contrast in the sky, ghost double edges around window mullions, bright hotspot streaks running diagonally, faint dust and fingerprints on the pane, blown outdoor highlights behind the reflections, dark interior shadows losing detail, warped vertical lines near the frame edge, ordinary unedited architectural capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Window and mirror reflection removal prompt before and after split thumbnail glass 2026
+Window and mirror reflection removal prompt before and after split thumbnail glass
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a window photograph showing the reflected photographer, ceiling lights, blind lines and a green glass cast
@@ -1336,7 +1336,7 @@ Tool-specific tips:
 • Leonardo AI: use Canvas to check the result against the source at full size before accepting the inpainted area
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a window photograph with a reflected photographer, ceiling lights and blind lines veiling the view; right side shows the recovered frame with reflections lifted, glass cast corrected and verticals still straight. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "REFLECTIONS GONE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a window photograph with a reflected photographer, ceiling lights and blind lines veiling the view; right side shows the recovered frame with reflections lifted, glass cast corrected and verticals still straight. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "REFLECTIONS GONE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Cleaning, HD Enhance, Background Change
@@ -1350,7 +1350,7 @@ Remove photographer reflections, glare and blind lines from window and mirror sh
 ## Prompt #18
 
 **1 · POST TITLE**
-Watermark and Logo Removal Prompt for Personal Photos (2026)
+Watermark and Logo Removal Prompt for Personal Photos
 
 **2 · INTRODUCTION**
 A reconstruction pass for images you hold rights to but no longer have clean files for: your own watermark on a lost original, a preview mark on a licensed purchase, a logo sticker shot into a family photo. Built for photographers rebuilding archives and households cleaning marks off personal prints without touching anyone else's protected work.
@@ -1359,7 +1359,7 @@ A reconstruction pass for images you hold rights to but no longer have clean fil
 A personal photograph with a large translucent stock watermark tiled diagonally across the frame, a solid logo block covering part of the lower right corner, a photographer credit overlay sitting across the subject's torso, repeated copyright text ghosted over the background, a white logo sticker stuck on a car door inside the scene, tape and paper labels on a print edge, soft blurring where the watermark overlapped detail, colour banding around the semi-transparent lettering, dust and scratch marks in the marked areas, uneven exposure behind the overlay, ordinary unedited personal photo, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Watermark and logo removal prompt personal photo before and after split thumbnail 2026
+Watermark and logo removal prompt personal photo before and after split thumbnail
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a personal photo carrying a tiled watermark, a logo block and a credit overlay across the subject
@@ -1415,7 +1415,7 @@ Tool-specific tips:
 • Canva AI: reserve Magic Eraser for flat background marks and hand the detailed regions to a masked workflow
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a personal photo covered by a translucent tiled watermark, a logo block and a credit overlay; right side shows the same frame with the marks removed and texture, grain and focus rebuilt. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "MARKS REMOVED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a personal photo covered by a translucent tiled watermark, a logo block and a credit overlay; right side shows the same frame with the marks removed and texture, grain and focus rebuilt. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "MARKS REMOVED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -1429,7 +1429,7 @@ Rebuild watermarked areas in photos you have rights to with an AI prompt that re
 ## Prompt #19
 
 **1 · POST TITLE**
-Flyaway Hair Cleanup Prompt for Portrait Sessions (2026)
+Flyaway Hair Cleanup Prompt for Portrait Sessions
 
 **2 · INTRODUCTION**
 A hairline cleanup pass for the stray strands that ruin an otherwise good frame: flyaways lit from behind, wisps crossing a forehead or cheek, wind-blown volume and frizz silhouetted against a bright window. Built for wedding, family, headshot and studio photographers who need the hairline tidied without turning hair into a painted helmet.
@@ -1438,7 +1438,7 @@ A hairline cleanup pass for the stray strands that ruin an otherwise good frame:
 A portrait with dozens of thin flyaway strands standing away from the crown, backlit wisps glowing against a bright window, loose hairs crossing the forehead, cheek and ear, frizz along the parting, wind-blown strands sticking out at the left side of the head, fine baby hairs above the hairline, split ends and dry texture at the mid-lengths, stray hairs on the shoulder and collar, slight motion softness on the outer strands, visible scalp where hair has separated, halo glow around the hair edge from lens flare, bright background blowing out fine detail, ordinary unedited studio capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Flyaway hair cleanup prompt portrait before and after split thumbnail hairline 2026
+Flyaway hair cleanup prompt portrait before and after split thumbnail hairline
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a portrait covered in backlit flyaways, loose strands across the face and frizz along the parting
@@ -1494,7 +1494,7 @@ Tool-specific tips:
 • Flux: limit the request to the outer silhouette, because generous masks there restyle the whole head instead of tidying it
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a portrait covered in backlit flyaway strands, wisps across the forehead and frizz along the parting; right side shows the cleaned result with stray hairs gone and natural texture, volume and edge light preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FLYAWAYS GONE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a portrait covered in backlit flyaway strands, wisps across the forehead and frizz along the parting; right side shows the cleaned result with stray hairs gone and natural texture, volume and edge light preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FLYAWAYS GONE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -1508,7 +1508,7 @@ Tidy backlit flyaways and stray strands in portraits with an AI prompt that remo
 ## Prompt #20
 
 **1 · POST TITLE**
-Makeup Smudge Cleanup Prompt for Bridal Portraits (2026)
+Makeup Smudge Cleanup Prompt for Bridal Portraits
 
 **2 · INTRODUCTION**
 A cosmetics cleanup pass for long event days: mascara transferred under the eyes, lipstick on teeth, powder that has cracked under flash, blush gone patchy and concealer caught in fine lines. Built for wedding, portrait and event photographers who need makeup corrected frame by frame without smoothing skin or changing whose face it is.
@@ -1517,7 +1517,7 @@ A cosmetics cleanup pass for long event days: mascara transferred under the eyes
 A bridal portrait with mascara smudged under both eyes and transferred onto the cheek, eyeliner that has printed a faint line across the lid, lipstick smeared onto the front teeth and the corner of the mouth, a red tint on the bride's own veil where she wiped her face, powder cracked and catching the flash along the nose and forehead, blush patchy on one cheek, concealer settled into fine lines under the eyes, a shiny T-zone, chapped lip edges with flaking, faint transfer marks on the groom's cheek where she kissed him, soft motion on stray hairs, slightly blown highlights from on-camera flash, ordinary unedited event capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Makeup smudge cleanup bridal portrait before and after split thumbnail event 2026
+Makeup smudge cleanup bridal portrait before and after split thumbnail event
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a bride with mascara smudges under the eyes, lipstick on the teeth and cracked powder catching the flash
@@ -1573,7 +1573,7 @@ Tool-specific tips:
 • Flux: restrict requests to cheeks, forehead and neck, since lip and eye regions are where the model invents makeup
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a bridal portrait with mascara smudged under the eyes, lipstick on the teeth and cracked powder catching flash; right side shows the cleaned result with transfers removed and skin texture, makeup colour and expression intact. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SMUDGE REMOVED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a bridal portrait with mascara smudged under the eyes, lipstick on the teeth and cracked powder catching flash; right side shows the cleaned result with transfers removed and skin texture, makeup colour and expression intact. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SMUDGE REMOVED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, Wedding Edit
@@ -1587,7 +1587,7 @@ Clean mascara, lipstick and powder smudges in bridal portraits with an AI prompt
 ## Prompt #21
 
 **1 · POST TITLE**
-Sky and Cloud Cleanup Prompt for Outdoor Photos (2026)
+Sky and Cloud Cleanup Prompt for Outdoor Photos
 
 **2 · INTRODUCTION**
 An above-horizon cleanup pass for outdoor frames: haze-flattened skies, drifting grey cloud, power lines and pylons crossing the ridge, and birds caught as soft smears. Built for landscape, travel, real estate exterior and event photographers who need the sky simplified and steadied while the foreground, its light and its reflections stay exactly as photographed.
@@ -1596,7 +1596,7 @@ An above-horizon cleanup pass for outdoor frames: haze-flattened skies, drifting
 A mountain landscape under a dull hazy overcast sky, the cloud flat and featureless with no separation between grey bands, power lines and a steel pylon crossing the upper third, thin wires repeating across the horizon, a few small birds caught as soft smears, visible haze softening the distant ridge lines, blown pale highlights where the cloud thins, flat low-contrast light over the foreground, faint lens dust marks in the sky area, colour cast leaning cool and milky, wet ground reflecting the dull grey above, ordinary unedited outdoor capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Sky and cloud cleanup outdoor photo prompt before and after split thumbnail 2026
+Sky and cloud cleanup outdoor photo prompt before and after split thumbnail
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a landscape under a flat hazy sky crossed by power lines, wires and small blurred birds
@@ -1652,7 +1652,7 @@ Tool-specific tips:
 • Flux: run structure and tone as two passes, checking water reflections after each one before accepting the change
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a landscape under a flat hazy sky crossed by power lines, wires and blurred birds; right side shows the cleaned frame with a defined believable sky, clutter removed and the foreground light unchanged. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SKY CLEANUP" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a landscape under a flat hazy sky crossed by power lines, wires and blurred birds; right side shows the cleaned frame with a defined believable sky, clutter removed and the foreground light unchanged. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SKY CLEANUP" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Cleaning, HD Enhance, Background Change
@@ -1666,7 +1666,7 @@ Clear power lines, birds and flat haze from outdoor skies with an AI prompt that
 ## Prompt #22
 
 **1 · POST TITLE**
-People Removal Prompt for Group and Event Photos (2026)
+People Removal Prompt for Group and Event Photos
 
 **2 · INTRODUCTION**
 A composition cleanup pass for event frames that had one person too many: a photobomber at the edge, a guest mid-yawn behind the row, an ex-manager in the office group shot. Built for wedding, corporate and family photographers who need an unwanted figure gone, the background rebuilt and the remaining group standing where they actually stood.
@@ -1675,7 +1675,7 @@ A composition cleanup pass for event frames that had one person too many: a phot
 A wedding group photograph on a lawn with twenty people arranged in two rows, a guest at the far right cropped at the shoulder by the frame edge, an unfamiliar man in the back row mid-expression with his mouth open, a waiter crossing behind the group with a tray, a stranger's head visible between two bridesmaids, a partially cut arm holding a drink at the left border, overlapping shadows cast onto the grass by the removed figures, an uneven stretch of lawn where people are standing, a patterned stone wall behind the group that breaks where bodies overlap it, slight motion softness on the moving waiter, ordinary unedited event capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-People removal group and event photo prompt before and after split thumbnail 2026
+People removal group and event photo prompt before and after split thumbnail
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a wedding group photo with a cropped stranger at the edge, a waiter behind and faces in the gaps
@@ -1731,7 +1731,7 @@ Tool-specific tips:
 • Leonardo AI: accept the inpaint region only after checking it at full size, as small limb remnants are easy to miss
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a wedding group photo with a cropped stranger at the edge, a waiter crossing behind and faces visible in the gaps; right side shows the same group with unwanted people removed, background rebuilt and spacing kept natural. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "GUESTS REMOVED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a wedding group photo with a cropped stranger at the edge, a waiter crossing behind and faces visible in the gaps; right side shows the same group with unwanted people removed, background rebuilt and spacing kept natural. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "GUESTS REMOVED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, Background Change
@@ -1745,7 +1745,7 @@ Remove photobombers and unwanted guests from group photos with an AI prompt that
 ## Prompt #23
 
 **1 · POST TITLE**
-Furniture Removal Prompt for Real Estate Interiors (2026)
+Furniture Removal Prompt for Real Estate Interiors
 
 **2 · INTRODUCTION**
 A decluttering pass for listing photography: an inherited wardrobe in a double bedroom, a chair and lamp in the corner, cables and boxes on the floor, a wall-mounted TV blocking the feature wall. Built for estate agents, Airbnb hosts, home stagers and property photographers who need rooms emptied honestly, with floors, walls and architecture rebuilt and lines kept straight.
@@ -1754,7 +1754,7 @@ A decluttering pass for listing photography: an inherited wardrobe in a double b
 A real estate interior photograph of a bedroom with a large dark wooden wardrobe, a matching dresser cluttered with cables and a lamp, a chair piled with clothes, boxes stacked in the corner, a wall-mounted television with visible wiring, family photographs and hooks left on the wallpaper, scuff marks and furniture shadows on the carpet, an uneven wear line where a rug used to sit, skirting board missing behind the dresser, patchy paint where furniture blocked the wall, slight perspective lean from a wide lens, mixed daylight and warm bulb colour cast, ordinary unedited listing capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Furniture removal real estate interior prompt before and after split thumbnail 2026
+Furniture removal real estate interior prompt before and after split thumbnail
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a bedroom listing photo with wardrobes, a cluttered dresser, cables, boxes and marks left by furniture
@@ -1810,7 +1810,7 @@ Tool-specific tips:
 • Leonardo AI: use Canvas for isolated items only, and leave whole-room decluttering to tools with geometry controls
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a bedroom listing photo filled with wardrobes, clutter, cables and furniture marks; right side shows the same room emptied with rebuilt carpet, walls and lighting and verticals kept straight. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "ROOM EMPTIED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a bedroom listing photo filled with wardrobes, clutter, cables and furniture marks; right side shows the same room emptied with rebuilt carpet, walls and lighting and verticals kept straight. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "ROOM EMPTIED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Cleaning, Background Change
@@ -1824,7 +1824,7 @@ Empty listing photos of furniture, clutter and cables with an AI prompt that reb
 ## Prompt #24
 
 **1 · POST TITLE**
-Car Reflection and Surface Detail Cleaning Prompt (2026)
+Car Reflection and Surface Detail Cleaning Prompt
 
 **2 · INTRODUCTION**
 A detailing pass for vehicle photography: tree and building shapes mirrored across the paint, the photographer standing in a door panel, dust and water spot film over the roof, and swirl scratches catching the sun. Built for dealership shooters, listing photographers and automotive sellers who need a car cleaned optically without changing its colour, panel lines or trim.
@@ -1833,7 +1833,7 @@ A detailing pass for vehicle photography: tree and building shapes mirrored acro
 A luxury black car photographed outdoors with strong reflections of trees, a pale sky and a nearby building mirrored across the bonnet and doors, the photographer and tripod visible in the driver's door panel, water spots and dust film across the roof and rear screen, swirl marks and fine scratches catching the sunlight along the wing, dirt splashed along the lower sills and wheel arches, a blurred number plate, pollen on the glass, dull paint where reflections wash out the depth, harsh hotspot on the chrome trim, uneven shadow under the body, tyre shine patchy on one wheel, ordinary unedited dealership capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Car reflection and surface detail cleaning prompt before and after split thumbnail 2026
+Car reflection and surface detail cleaning prompt before and after split thumbnail
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a black car shot outdoors covered in tree and building reflections, dust, water spots and swirl marks
@@ -1889,7 +1889,7 @@ Tool-specific tips:
 • Leonardo AI: turn style enhancement off and judge the result against the original paint hue before exporting the listing file
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a black car outdoors covered in tree, building and photographer reflections, dust, water spots and swirl marks; right side shows the cleaned paint with controlled reflections and recovered depth while colour and panel lines stay exact. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PAINT CLEANED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a black car outdoors covered in tree, building and photographer reflections, dust, water spots and swirl marks; right side shows the cleaned paint with controlled reflections and recovered depth while colour and panel lines stay exact. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PAINT CLEANED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -1903,7 +1903,7 @@ Clean car photos with an AI prompt that removes reflections, dust and swirl mark
 ## Prompt #25
 
 **1 · POST TITLE**
-Pet Eye and Fur Cleanup Prompt for Animal Portraits (2026)
+Pet Eye and Fur Cleanup Prompt for Animal Portraits
 
 **2 · INTRODUCTION**
 A pet portrait cleanup pass for the frames clients actually order: red-eye from a flash, discharge crusted at the inner corner, matted fur round the mouth, a dirty coat after a walk, and stray hairs across a busy background. Built for pet photographers, breeders, shelters and owners who need the animal cleaned without losing the markings that identify it.
@@ -1912,7 +1912,7 @@ A pet portrait cleanup pass for the frames clients actually order: red-eye from 
 A close-up golden retriever portrait with a strong red-eye flash reflection in one eye and a faint green catch in the other, dull iris detail with no visible catchlight, tear staining and discharge at the inner corners, dried food and matted fur around the mouth and chin, mud dried on the chest and front legs, grass seeds and burrs caught in the coat behind the ears, a tangle along the flank where the fur has matting, stray whiskers and loose hairs crossing the nose, a dull coat lacking individual strand separation, dust particles floating in the background, slight softness on the far ear, ordinary unedited flash capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Pet eye and fur cleanup portrait prompt before and after split thumbnail 2026
+Pet eye and fur cleanup portrait prompt before and after split thumbnail
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a dog portrait with red-eye flash, tear staining, matted fur around the mouth and debris in the coat
@@ -1968,7 +1968,7 @@ Tool-specific tips:
 • Flux: restrict generation to named coat regions and compare the marking pattern with the original before accepting
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a dog portrait with red-eye flash, tear staining, matted fur and debris in the coat; right side shows the cleaned portrait with bright natural eyes, groomed fur texture and every identifying marking preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PET PORTRAIT FIXED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a dog portrait with red-eye flash, tear staining, matted fur and debris in the coat; right side shows the cleaned portrait with bright natural eyes, groomed fur texture and every identifying marking preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PET PORTRAIT FIXED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -1982,7 +1982,7 @@ Fix red-eye, tear staining, matted fur and coat debris in pet photos with an AI 
 ## Prompt #26
 
 **1 · POST TITLE**
-Food Photography Crumb and Spill Cleanup Prompt (2026)
+Food Photography Crumb and Spill Cleanup Prompt
 
 **2 · INTRODUCTION**
 A styling cleanup pass for food shots that were perfect until service: crumbs scattered around the plate, sauce drips running down the rim, stray lettuce pieces and fingerprints on the cutlery. Built for restaurant menus, cookbooks, delivery listings and food bloggers who need a clean plate without turning real, glossy food into a plastic studio prop.
@@ -1991,7 +1991,7 @@ A styling cleanup pass for food shots that were perfect until service: crumbs sc
 A gourmet burger on a ceramic plate photographed for a menu, with toasted crumbs scattered across the table surface, three sauce drips running down the plate rim and pooling on the board, a stray lettuce leaf and two loose tomato seeds beside the plate, a fingerprint smear on the cutlery, salt grains and pepper flecks on the cloth napkin, a splash of dressing on the table, crumbs stuck to the plate's glossy glaze, slightly burnt crumbs on the board, visible steam fading into a flat highlight, dull shadow under the plate with a photographer reflection, ordinary unedited restaurant capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Food photography crumb and spill cleanup prompt before and after split thumbnail menu 2026
+Food photography crumb and spill cleanup prompt before and after split thumbnail menu
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a menu photo of a burger with crumbs around the plate, sauce drips on the rim and stray lettuce
@@ -2047,7 +2047,7 @@ Tool-specific tips:
 • Canva AI: use it only for isolated crumbs on flat cloth and hand drips near the rim to a masked workflow
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a menu photo of a plated burger with crumbs on the board, sauce drips on the rim and stray lettuce leaves; right side shows the cleaned frame with a tidy plate, rebuilt surface texture and the food left glossy and unchanged. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PLATE CLEANED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a menu photo of a plated burger with crumbs on the board, sauce drips on the rim and stray lettuce leaves; right side shows the cleaned frame with a tidy plate, rebuilt surface texture and the food left glossy and unchanged. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PLATE CLEANED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -2061,7 +2061,7 @@ Remove crumbs, sauce drips and spills from food photos with an AI prompt that cl
 ## Prompt #27
 
 **1 · POST TITLE**
-Wedding Veil and Dress Cleaning Prompt for Brides (2026)
+Wedding Veil and Dress Cleaning Prompt for Brides
 
 **2 · INTRODUCTION**
 A fabric cleanup pass for the day itself: creases pressed into a tulle veil, grass stains and floor smudges along the hem, dirt spots from an outdoor ceremony and loose threads catching the light. Built for wedding photographers and brides who need the gown and veil cleaned without erasing lace, beading or the natural fall and movement of the fabric.
@@ -2070,7 +2070,7 @@ A fabric cleanup pass for the day itself: creases pressed into a tulle veil, gra
 A bride in a long lace wedding dress and fingertip tulle veil photographed outdoors, with hard creases pressed across the veil panels, three dark dirt spots on the train, grass stain along the front hem, mud splatter near the hem edge, loose threads and pulled tulle at the shoulder seam, lint and pet hair caught in the lace, a smear of makeup on the bodice, faint dust on the beading, creases where the dress was folded for travel, a slightly yellow cast in shadowed tulle, and pressed folds flattening the skirt's volume, ordinary unedited wedding capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Wedding veil and dress cleaning prompt before and after split thumbnail bridal fabric 2026
+Wedding veil and dress cleaning prompt before and after split thumbnail bridal fabric
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a bride with creased tulle veil, dirt spots on the train, grass stain on the hem and lint in the lace
@@ -2126,7 +2126,7 @@ Tool-specific tips:
 • Flux: work on plain satin regions only, and hand patterned lace to a tool where a mask can be drawn precisely
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a bride with creased tulle veil, dirt spots on the train, grass stain on the hem and lint caught in the lace; right side shows the same gown and veil cleaned with lace pattern, beading, drape and fabric movement preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DRESS CLEANED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a bride with creased tulle veil, dirt spots on the train, grass stain on the hem and lint caught in the lace; right side shows the same gown and veil cleaned with lace pattern, beading, drape and fabric movement preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "DRESS CLEANED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, Wedding Edit
@@ -2140,7 +2140,7 @@ Clean wedding veils and gowns of creases, dirt and lint with an AI prompt that r
 ## Prompt #28
 
 **1 · POST TITLE**
-Film Negative Scratch and Dust Removal Scan Prompt (2026)
+Film Negative Scratch and Dust Removal Scan Prompt
 
 **2 · INTRODUCTION**
 An emulsion-side cleaning pass for scans of old 35mm negatives: vertical scratch lines, dust and hair settled in the film base, chemical stains from exhausted fixer and Newton-ring marks. Built for scanning studios, labs, archives and film photographers who need the negative cleaned without losing grain structure, colour character or the density range the film originally held.
@@ -2149,7 +2149,7 @@ An emulsion-side cleaning pass for scans of old 35mm negatives: vertical scratch
 A high-resolution scan of a faded 35mm colour negative with long vertical scratch lines running across the frame, dust particles and two hairs embedded in the base, orange-brown chemical stain patches from exhausted fixer, Newton-ring circular interference marks, pinhole abrasions at the sprocket edge, base fog reducing density in the shadows, dye deterioration shifting the magenta layer, scratches crossing faces and sky alike, dust settled in the rebates and along the frame edge, uneven scan banding from a drum scanner, halation around bright areas, ordinary unedited negative scan, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Film negative scratch and dust removal scan prompt before and after split thumbnail 2026
+Film negative scratch and dust removal scan prompt before and after split thumbnail
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a scanned 35mm negative crossed by vertical scratches, dust, hairs and chemical stain patches
@@ -2205,7 +2205,7 @@ Tool-specific tips:
 • Flux: restrict requests to flat mid-tone areas such as sky or background, where the fill cannot disturb a subject's edge
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a scanned 35mm negative crossed by vertical scratches, dust, hairs and orange chemical stains; right side shows the cleaned scan with damage removed and grain, density and colour character left intact. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NEGATIVE CLEANED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a scanned 35mm negative crossed by vertical scratches, dust, hairs and orange chemical stains; right side shows the cleaned scan with damage removed and grain, density and colour character left intact. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NEGATIVE CLEANED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -2219,7 +2219,7 @@ Clean scratches, dust, hairs and chemical stains from scanned film negatives wit
 ## Prompt #29
 
 **1 · POST TITLE**
-Haze and Fog Removal Prompt for Landscape Clarity (2026)
+Haze and Fog Removal Prompt for Landscape Clarity
 
 **2 · INTRODUCTION**
 An atmospheric cleanup pass for hazy frames: distant ridges dissolving into a grey wash, low contrast across the mid-ground, and colour drained by moisture in the air. Built for landscape, travel, aerial and real estate exterior photographers who need visibility recovered ridge by ridge while the scene keeps the depth that real atmosphere provides.
@@ -2228,7 +2228,7 @@ An atmospheric cleanup pass for hazy frames: distant ridges dissolving into a gr
 A mountain landscape photographed on a hazy day, the distant ridges reduced to pale grey silhouettes, a flat white wash sitting between the mid-ground trees and the far valley, low contrast across the whole frame, washed out colour in the forest and meadow, a milky veil over a lake surface, faint banding in the bright sky where haze meets exposure, soft edges on the nearest rocks, distant details invisible behind fog, slight blue-green cast from scattered light, no separation between overlapping ridgelines, foreground grass slightly overexposed against the pale background, ordinary unedited outdoor capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Haze and fog removal landscape clarity prompt before and after split thumbnail 2026
+Haze and fog removal landscape clarity prompt before and after split thumbnail
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a hazy mountain landscape with pale ridges, a milky valley and washed out colour across the scene
@@ -2284,7 +2284,7 @@ Tool-specific tips:
 • Flux: restrict any generative work to foreground rock and grass, and check distance layers against the original every time
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a hazy mountain landscape with pale dissolving ridges, milky valley and washed out colour; right side shows the same scene clarified layer by layer with colour recovered and natural aerial perspective intact. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "HAZE REMOVED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a hazy mountain landscape with pale dissolving ridges, milky valley and washed out colour; right side shows the same scene clarified layer by layer with colour recovered and natural aerial perspective intact. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "HAZE REMOVED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Cleaning, Color Grading, HD Enhance
@@ -2298,7 +2298,7 @@ Clear haze and fog from landscape photos with an AI prompt that recovers colour 
 ## Prompt #30
 
 **1 · POST TITLE**
-Sunspot and Overexposure Recovery Prompt for Outdoors (2026)
+Sunspot and Overexposure Recovery Prompt for Outdoors
 
 **2 · INTRODUCTION**
 A lighting recovery pass for portraits shot in hard sun: dappled hot spots across a face and shoulders, blown highlights on skin and white clothing, and the crushed shadow that follows each bright patch. Built for outdoor, beach, wedding and travel photographers who need exposure evened out without turning a sunlit frame into flat, shadowless studio light.
@@ -2307,7 +2307,7 @@ A lighting recovery pass for portraits shot in hard sun: dappled hot spots acros
 An outdoor portrait in bright midday sun with harsh dappled sunspots across the forehead, cheek and shoulder, blown white highlights on skin where light hits directly, a bright patch burning through a white cotton shirt, deep shadow cast by a hat brim across the eyes, hard nose shadow falling onto the cheek, overexposed background highlights in pale sand and sky, clipped reflections on sunglasses, loss of skin texture in the lit areas, warm colour shift on the sunlit side and cool cast in shade, faint highlight flare bleeding across one hair edge, ordinary unedited outdoor capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Sunspot and overexposure recovery outdoor portrait prompt before and after split 2026
+Sunspot and overexposure recovery outdoor portrait prompt before and after split
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a sunlit portrait with harsh dappled sunspots, blown highlights on skin and shirt and deep brim shadow
@@ -2363,7 +2363,7 @@ Tool-specific tips:
 • Flux: use it for clothing and hat texture only, and never let a face enter the generated region
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows an outdoor portrait with harsh dappled sunspots, blown highlights on skin and shirt and a deep shadow across the eyes; right side shows the recovered frame with even lit skin, readable eyes and sunlight direction still clear. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SUNSPOTS FIXED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows an outdoor portrait with harsh dappled sunspots, blown highlights on skin and shirt and a deep shadow across the eyes; right side shows the recovered frame with even lit skin, readable eyes and sunlight direction still clear. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SUNSPOTS FIXED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -2377,7 +2377,7 @@ Recover blown sunspots and harsh highlights in outdoor portraits with an AI prom
 ## Prompt #31
 
 **1 · POST TITLE**
-E-commerce Product Background Cleanup Prompt (2026)
+E-commerce Product Background Cleanup Prompt
 
 **2 · INTRODUCTION**
 A listing-grade background pass for products shot anywhere but a light tent: a vase on a scratched table, dust and clutter behind it, reflections of the room bouncing off the surface. Built for marketplace sellers, catalogue studios and small brands who need a clean seamless backdrop, a spotless product and lighting that still agrees with the new background.
@@ -2386,7 +2386,7 @@ A listing-grade background pass for products shot anywhere but a light tent: a v
 A white ceramic vase photographed on a textured wooden table with visible scratches, knife marks and a sticky ring, dust settled along the table grain, a soft reflection of the vase in the varnished wood, a busy background with a chair leg, a power strip and a window frame, warm orange colour cast bouncing from the table onto the vase base, harsh shadow falling to the left with a second faint shadow from a lamp, cluttered props at the frame edge, a fingerprint on the glaze, small paint specks on the ceramic, uneven lighting brighter on one side, slight vignette from a wide lens, ordinary unedited listing capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-E-commerce product background cleanup prompt before and after split thumbnail listing 2026
+E-commerce product background cleanup prompt before and after split thumbnail listing
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a ceramic vase on a scratched wooden table with dust, clutter behind it and a warm colour cast
@@ -2442,7 +2442,7 @@ Tool-specific tips:
 • Canva AI: reserve it for final resizing and pure-white compliance rather than for the edge work itself
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a ceramic vase on a scratched wooden table with dust, clutter and a warm colour cast; right side shows the same product on a clean seamless background with its surface cleaned and lighting left consistent. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "LISTING READY" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a ceramic vase on a scratched wooden table with dust, clutter and a warm colour cast; right side shows the same product on a clean seamless background with its surface cleaned and lighting left consistent. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "LISTING READY" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Cleaning, Background Change
@@ -2456,7 +2456,7 @@ Replace busy product backgrounds with a clean seamless sweep using an AI prompt 
 ## Prompt #32
 
 **1 · POST TITLE**
-Jewellery Cleaning and Sparkle Enhancement Prompt (2026)
+Jewellery Cleaning and Sparkle Enhancement Prompt
 
 **2 · INTRODUCTION**
 A macro cleanup pass for jewellery photography: fingerprint oils smeared across a band, dust caught in the prongs, water spots on the metal and reflections that have gone flat. Built for jewellers, online stores, auction catalogues and engagement photographers who need stones and metal cleaned and brightened without inventing facets, changing proportions or turning gemstones into glowing cartoon props.
@@ -2465,7 +2465,7 @@ A macro cleanup pass for jewellery photography: fingerprint oils smeared across 
 A macro photograph of a diamond ring on a dark surface, fingerprint oils smeared across the polished band, dust and fine fibres caught between the prongs and under the setting, water spots and polishing compound residue along the shoulder, dull flat reflections in the metal where light should roll off, a stone showing grey face-up with no visible fire, tiny grease marks on the table facet, a faint scratch across the side of the band, blurred background reflections of the photographer and a window, slightly warm colour cast from a bedside lamp, soft focus at the far edge of the ring, ordinary unedited macro capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Jewellery cleaning and sparkle enhancement prompt before and after split thumbnail ring 2026
+Jewellery cleaning and sparkle enhancement prompt before and after split thumbnail ring
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a diamond ring photographed macro with fingerprint oils, dust in the prongs and dull flat reflections
@@ -2521,7 +2521,7 @@ Tool-specific tips:
 • Canva AI: limit it to cropping and background tone, and hand the sparkle work to a precision editor
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a macro diamond ring with fingerprint oils, dust in the prongs and dull flat reflections; right side shows the same ring cleaned, with continuous metal roll-off and real fire returned to the stone without changing its cut. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SPARKLE RESTORED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a macro diamond ring with fingerprint oils, dust in the prongs and dull flat reflections; right side shows the same ring cleaned, with continuous metal roll-off and real fire returned to the stone without changing its cut. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SPARKLE RESTORED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -2535,7 +2535,7 @@ Clean fingerprints, dust and reflections from jewellery photos with an AI prompt
 ## Prompt #33
 
 **1 · POST TITLE**
-Graffiti Removal Prompt for Architectural Photography (2026)
+Graffiti Removal Prompt for Architectural Photography
 
 **2 · INTRODUCTION**
 A facade cleaning pass for buildings photographed with vandalism across the lower walls: spray-paint tags, marker scrawls, poster residue and paint overspray. Built for heritage photographers, real estate agents listing period properties, tourism boards and municipal teams who need the surface rebuilt from the masonry that is actually there rather than from an imagined new wall.
@@ -2544,7 +2544,7 @@ A facade cleaning pass for buildings photographed with vandalism across the lowe
 A historic stone and brick facade photographed straight on, with a large spray-paint tag across the lower brick course, smaller marker tags on the mortar joints, overspray misting the base of a carved window surround, a torn poster with adhesive residue left on the stone, paint drips running down the render, graffiti scratched through the surface so the stone beneath is abraded, soot blackening under the sill, moss in one joint, mismatched repointing from an old repair, faded colour in the eroded mortar, slight damp staining near the ground, soft shadow cast by a drainpipe crossing the marked area, ordinary unedited architectural capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Graffiti removal architectural facade prompt before and after split thumbnail heritage 2026
+Graffiti removal architectural facade prompt before and after split thumbnail heritage
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a historic facade with a spray-paint tag across the brick, marker scrawls and torn poster residue
@@ -2600,7 +2600,7 @@ Tool-specific tips:
 • Leonardo AI: use Canvas only for isolated small tags, and verify the joint line continues under the repair
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a historic facade with a spray-paint tag across brickwork, marker scrawls and torn poster residue; right side shows the cleaned wall with brick, mortar and genuine weathering rebuilt and preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FACADE RESTORED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a historic facade with a spray-paint tag across brickwork, marker scrawls and torn poster residue; right side shows the cleaned wall with brick, mortar and genuine weathering rebuilt and preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FACADE RESTORED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Cleaning, HD Enhance, Background Change
@@ -2614,7 +2614,7 @@ Remove graffiti, tags and poster residue from building photos with an AI prompt 
 ## Prompt #34
 
 **1 · POST TITLE**
-Portrait Background Blur and Bokeh Cleanup Prompt (2026)
+Portrait Background Blur and Bokeh Cleanup Prompt
 
 **2 · INTRODUCTION**
 A depth cleanup pass for portraits taken where the background refused to fall away: a sharp sign, a passing pedestrian, branches and distracting lines competing with the face. Built for portrait, headshot, event and family photographers who need a busier backdrop softened and cleared while hair, shoulders and the transition into the blur stay natural.
@@ -2623,7 +2623,7 @@ A depth cleanup pass for portraits taken where the background refused to fall aw
 An environmental portrait shot at a modest aperture where the background never separated, a sharp road sign and its pole beside the subject's head, a pedestrian in a bright jacket frozen in focus two metres behind the shoulder, tree branches with crisp leaves crossing the frame, a patterned brick wall competing with the face, a parked bicycle with hard edges near the frame border, distracting bright window reflections behind the subject, a visible line of fencing cutting across neck height, busy colour patches in the mid-background, subject's hair blending into the sharp foliage, slightly flat light on the background, ordinary unedited portrait capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Portrait background blur and bokeh cleanup prompt before and after split thumbnail 2026
+Portrait background blur and bokeh cleanup prompt before and after split thumbnail
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a portrait with a sharp sign, focused pedestrian and crisp branches competing with the subject's face
@@ -2679,7 +2679,7 @@ Tool-specific tips:
 • Leonardo AI: use Canvas for the removal step only, and do the graded blur in software with real depth controls
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a portrait with a sharp road sign, an in-focus pedestrian and crisp branches competing with the subject's face; right side shows the same portrait with distractions removed and a graded soft background while hair and shoulder edges stay natural. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BOKEH CLEANUP" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a portrait with a sharp road sign, an in-focus pedestrian and crisp branches competing with the subject's face; right side shows the same portrait with distractions removed and a graded soft background while hair and shoulder edges stay natural. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BOKEH CLEANUP" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Cleaning
@@ -2693,7 +2693,7 @@ Soften a busy portrait background with an AI prompt that clears distractions and
 ## Prompt #35
 
 **1 · POST TITLE**
-Old Book and Manuscript Scan Cleaning Prompt (2026)
+Old Book and Manuscript Scan Cleaning Prompt
 
 **2 · INTRODUCTION**
 A page-cleaning pass for scans of old books and manuscripts: yellowed paper, foxing spots, ink bleed through from the reverse, creases, dust and a faint show of the binding curve. Built for archivists, digitisation teams, genealogists, libraries and family historians who need text made legible without modernising the page or altering a single character.
@@ -2702,7 +2702,7 @@ A page-cleaning pass for scans of old books and manuscripts: yellowed paper, fox
 A high-resolution scan of an old book page, the paper yellowed unevenly and darker near the binding gutter, brown foxing spots scattered across the margins and through the paragraphs, ink bleed visible from the reverse side as ghost lettering, a horizontal crease crossing the middle of the page with a small tear at the edge, dust and fibres sitting in the gutter, a thumbprint at the lower corner, tide lines near the fore-edge, foxing that has settled over words making them faint, slight warping of the sheet so the line of text curves, faint show-through of the pastedown, and low contrast between faded brown ink and the aged paper, ordinary unedited archival scan, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Old book and manuscript scan cleaning prompt before and after split thumbnail archival 2026
+Old book and manuscript scan cleaning prompt before and after split thumbnail archival
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a scanned book page with yellowed paper, foxing spots, ghost lettering from the reverse and a crease
@@ -2758,7 +2758,7 @@ Tool-specific tips:
 • Canva AI: limit it to straightening, cropping and brightness before an archival tool does the actual cleaning
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a scanned book page with yellowed paper, foxing spots, ghost lettering from the reverse and a crease; right side shows the cleaned page with legible text and lifted stains while paper tone, warp and ageing are kept. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PAGE CLEANED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a scanned book page with yellowed paper, foxing spots, ghost lettering from the reverse and a crease; right side shows the cleaned page with legible text and lifted stains while paper tone, warp and ageing are kept. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PAGE CLEANED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -2772,7 +2772,7 @@ Clean scanned book and manuscript pages with an AI prompt that lifts foxing, ble
 ## Prompt #36
 
 **1 · POST TITLE**
-Underwater Colour and Clarity Restoration Prompt (2026)
+Underwater Colour and Clarity Restoration Prompt
 
 **2 · INTRODUCTION**
 A cast and clarity pass for natural-light underwater frames: red wavelengths lost to depth, a blue-green veil over the reef, drifting backscatter and visibility closed down by suspended particles. Built for dive photographers, marine programmes, charter operators and conservation teams who need colour and contrast recovered while the water still behaves like water.
@@ -2781,7 +2781,7 @@ A cast and clarity pass for natural-light underwater frames: red wavelengths los
 A coral reef photograph taken at twelve metres with natural light only, a strong blue-green colour cast over the whole frame, red and orange pigment missing from the coral and fish, low contrast between the subject and the water behind it, drifting backscatter lit by the camera's strobe as soft white flecks, suspended particles smeared in the beam, visibility reduced by plankton haze, blown pale highlights at the surface above, crushed shadow inside the reef structure, slight softness from water movement, faint green shift in the whites of a diver's mask, muted detail in distant coral, ordinary unedited underwater capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Underwater colour and clarity restoration prompt before and after split thumbnail reef 2026
+Underwater colour and clarity restoration prompt before and after split thumbnail reef
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a reef photo under a blue-green cast with backscatter flecks, low contrast and lost red pigment
@@ -2837,7 +2837,7 @@ Tool-specific tips:
 • Flux: restrict generation to open water between the subject and the surface, where a fill cannot misrepresent anything
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a reef photo under a heavy blue-green cast with backscatter flecks, lost red pigment and low contrast; right side shows the same dive with natural colour recovered, particles dimmed and believable open-water depth retained. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "REEF COLOUR RESTORED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a reef photo under a heavy blue-green cast with backscatter flecks, lost red pigment and low contrast; right side shows the same dive with natural colour recovered, particles dimmed and believable open-water depth retained. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "REEF COLOUR RESTORED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Cleaning, Color Grading, HD Enhance
@@ -2851,7 +2851,7 @@ Restore colour and clarity to underwater photos with an AI prompt that corrects 
 ## Prompt #37
 
 **1 · POST TITLE**
-Night Street Noise and Light Cleanup Prompt (2026)
+Night Street Noise and Light Cleanup Prompt
 
 **2 · INTRODUCTION**
 A night-frame pass for urban photography: heavy high-ISO grain across shadowed streets, blooming halos around streetlights, headlight flares smearing the frame and uneven exposure from mixed artificial sources. Built for street, travel, events and night-scene photographers who need clean darkness and controlled lights while the drama of the night stays intact.
@@ -2860,7 +2860,7 @@ A night-frame pass for urban photography: heavy high-ISO grain across shadowed s
 A night street photograph with heavy luminance and chroma noise across the shadows, bright orange streetlight halos blooming into the surrounding wall, headlight flares streaking across the frame with green and violet ghosting, harsh clipped highlights on wet asphalt, crushed black areas swallowing doorway detail, mixed colour temperature from sodium, LED and shop signage, magenta speckling in the dark road surface, soft motion on a passing cyclist, smeared light trails where a shutter was too slow, banding in the illuminated sky above buildings, rain-wet reflections broken by noise, ordinary unedited night capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Night street noise and light cleanup prompt before and after split thumbnail urban 2026
+Night street noise and light cleanup prompt before and after split thumbnail urban
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a night street with heavy grain, blooming streetlight halos, headlight flare and crushed black doorways
@@ -2916,7 +2916,7 @@ Tool-specific tips:
 • Flux: regenerate wet-surface texture inside a mask, then check every light source against the original exposure
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a night street with heavy grain, blooming streetlight halos, headlight flare and crushed black doorways; right side shows the cleaned frame with controlled bloom, readable shadows and the night's mood kept dark and dramatic. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NIGHT CLEANUP" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a night street with heavy grain, blooming streetlight halos, headlight flare and crushed black doorways; right side shows the cleaned frame with controlled bloom, readable shadows and the night's mood kept dark and dramatic. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NIGHT CLEANUP" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -2930,7 +2930,7 @@ Clean night street photos with an AI prompt that reduces noise, tames streetligh
 ## Prompt #38
 
 **1 · POST TITLE**
-Macro Dust and Particle Removal Prompt for Close-ups (2026)
+Macro Dust and Particle Removal Prompt for Close-ups
 
 **2 · INTRODUCTION**
 A surface-level cleaning pass for extreme macro work: dust specks and fibres resting on wing scales, pollen grains, hairs and contamination that a 5x lens reveals on everything. Built for macro and insect photographers, scientific imaging teams, product detail shooters and collectors who need specks lifted without removing the microscopic structure that is the entire point of the frame.
@@ -2939,7 +2939,7 @@ A surface-level cleaning pass for extreme macro work: dust specks and fibres res
 An extreme macro photograph of a butterfly wing, hundreds of tiny dust specks and white fibres resting across the overlapping scales, a pollen grain stuck near the vein, two long hairs draped across the colour bands, lint caught at the wing edge, a fingerprint smear across one clear section, moisture droplets flattening scales in a patch, fine grit sitting in the grooves between scale rows, contamination partially hiding the iridescent structure, slight focus falloff toward the wing tip, a bright specular hit on one droplet, sensor dust visible as soft grey discs in the darker background, ordinary unedited macro capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Macro dust and particle removal close-up prompt before and after split thumbnail 2026
+Macro dust and particle removal close-up prompt before and after split thumbnail
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a butterfly wing macro covered in dust specks, fibres, pollen and droplets flattening the scales
@@ -2995,7 +2995,7 @@ Tool-specific tips:
 • Flux: use it for flat background regions and out-of-focus zones only, never on the in-focus specimen
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a butterfly wing macro covered with dust specks, fibres, pollen and droplets; right side shows the cleaned wing with contamination lifted and every scale row, vein and colour band continued correctly. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "MACRO CLEANED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a butterfly wing macro covered with dust specks, fibres, pollen and droplets; right side shows the cleaned wing with contamination lifted and every scale row, vein and colour band continued correctly. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "MACRO CLEANED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -3009,7 +3009,7 @@ Clear dust, fibres and pollen from macro photos with an AI prompt that removes c
 ## Prompt #39
 
 **1 · POST TITLE**
-Harsh Studio Shadow Softening Prompt for Portraits (2026)
+Harsh Studio Shadow Softening Prompt for Portraits
 
 **2 · INTRODUCTION**
 A lighting-balance pass for studio frames where one hard source did too much work: a split-lit face with half in deep shadow, blacked-out eye sockets, a hard nose shadow and a hairline cut into a dark background. Built for headshot photographers, beauty and portrait studios who need shadow detail recovered while facial modelling, drama and skin texture stay three-dimensional.
@@ -3018,7 +3018,7 @@ A lighting-balance pass for studio frames where one hard source did too much wor
 A studio portrait lit with a single hard source from the left, strong directional shadow dividing the face, deep black eye sockets on the shaded side, a hard-edged nose shadow falling onto the cheek, an unflattering dark triangle under the lower lip, half the neck in heavy shadow, ear lost against a dark backdrop, harsh highlight on the lit cheekbone and forehead, visible skin texture in the light and crushed detail in the shade, a sharp shadow line cast onto the background, deep shadow swallowing the shoulder and clothing detail, slight colour cooling in the shaded side, ordinary unedited studio capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Harsh studio shadow softening portrait prompt before and after split thumbnail beauty 2026
+Harsh studio shadow softening portrait prompt before and after split thumbnail beauty
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a studio portrait with a hard split-light shadow, blacked-out eye sockets and a harsh nose shadow
@@ -3074,7 +3074,7 @@ Tool-specific tips:
 • Flux: use it on clothing and background shadow, where a lift cannot disturb facial structure or identity
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a studio portrait with a hard split-light shadow, blacked-out eye sockets and a harsh nose shadow; right side shows the same face with shadow detail opened and texture matched while modelling and light direction remain clearly visible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SHADOW SOFTENED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a studio portrait with a hard split-light shadow, blacked-out eye sockets and a harsh nose shadow; right side shows the same face with shadow detail opened and texture matched while modelling and light direction remain clearly visible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SHADOW SOFTENED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning
@@ -3088,7 +3088,7 @@ Soften harsh studio shadows with an AI prompt that opens eye, nose and jaw detai
 ## Prompt #40
 
 **1 · POST TITLE**
-Low Resolution Photo Enhancement and Cleanup Prompt (2026)
+Low Resolution Photo Enhancement and Cleanup Prompt
 
 **2 · INTRODUCTION**
 A recovery pass for files that have been resized, re-shared and compressed: pixel blocks, mosquito noise, colour banding in skies and softness from a poor earlier upscale. Built for families reprinting an old phone photo, archivists working from small scans and social teams using the only file that exists, who need a larger clean image without invented faces.
@@ -3097,7 +3097,7 @@ A recovery pass for files that have been resized, re-shared and compressed: pixe
 An old low-resolution family photograph around eight hundred pixels wide that has been upscaled poorly once already, visible square pixel blocks in the background, mosquito noise ringing faces and edges, colour banding across a plain sky, smeared hair merging with the background, blocky compression artefacts in busy fabric patterns, soft and undefined eyes with lost catchlights, blurry text on a sign, staircase artefacts along diagonal lines, a milky overall cast from a previous auto-enhance, flattened contrast and noise baked into the skin tones, ordinary unedited inherited file, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Low resolution photo enhancement and cleanup prompt before and after split thumbnail upscale 2026
+Low resolution photo enhancement and cleanup prompt before and after split thumbnail upscale
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a small upscaled family photo with pixel blocks, mosquito noise, banding and soft undefined eyes
@@ -3153,7 +3153,7 @@ Tool-specific tips:
 • Flux: avoid it for portrait enlargement, and reserve it for flat graphic or product subjects where invented texture is harmless
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a small low-resolution photo with pixel blocks, mosquito noise, banding and soft undefined eyes; right side shows the enlarged clean result with artefacts reduced and recorded detail recovered while faces stay unchanged. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "LOW RES RECOVERED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a small low-resolution photo with pixel blocks, mosquito noise, banding and soft undefined eyes; right side shows the enlarged clean result with artefacts reduced and recorded detail recovered while faces stay unchanged. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "LOW RES RECOVERED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -3167,7 +3167,7 @@ Enlarge and clean low-resolution photos with an AI prompt that removes pixel blo
 ## Prompt #41
 
 **1 · POST TITLE**
-Historical Archive Photo Full Restoration Prompt (2026)
+Historical Archive Photo Full Restoration Prompt
 
 **2 · INTRODUCTION**
 A multi-defect recovery pass for archive material where everything has gone wrong at once: scratches, fading, stains, creases and lost contrast on one irreplaceable print. Built for museums, historical societies, genealogists and documentary researchers who need a damaged photograph made legible and stable while accuracy, provenance and documented change outrank any idea of making it look beautiful.
@@ -3176,7 +3176,7 @@ A multi-defect recovery pass for archive material where everything has gone wron
 A severely damaged 1920s black and white archival photograph of a public gathering, covered in deep scratches and hairline abrasions, with two vertical creases carrying image loss, brown staining and water tide lines across the lower quarter, faded silver tone with a yellow cast in the highlights, crushed mid-tones flattening faces, emulsion loss at one corner where the image is missing entirely, dust and mould specks settled in the scratches, torn and rounded edges with exposed paper fibre, a librarian's pencil annotation on the reverse bleeding faintly through, a previous amateur repair leaving a glossy tape patch across a sleeve, low contrast throughout, ordinary unedited archival scan, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Historical archive photo full restoration prompt before and after split thumbnail museum 2026
+Historical archive photo full restoration prompt before and after split thumbnail museum
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a damaged 1920s photograph with scratches, creases, staining, tape repairs and lost tonal range
@@ -3232,7 +3232,7 @@ Tool-specific tips:
 • Flux: use it only where an area is verifiably flat, such as sky or a plain wall, and never across people or lettering
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a damaged 1920s archival photograph with scratches, creases, staining, tape repairs and flattened tone; right side shows the stabilised result with damage closed, contrast recovered and faces, dress and provenance marks left accurate. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "ARCHIVE RESTORED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a damaged 1920s archival photograph with scratches, creases, staining, tape repairs and flattened tone; right side shows the stabilised result with damage closed, contrast recovered and faces, dress and provenance marks left accurate. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "ARCHIVE RESTORED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -3246,7 +3246,7 @@ Stabilise severely damaged archive photos with an AI prompt that repairs scratch
 ## Prompt #42
 
 **1 · POST TITLE**
-Fashion Editorial Spot and Blemish Cleanup Prompt (2026)
+Fashion Editorial Spot and Blemish Cleanup Prompt
 
 **2 · INTRODUCTION**
 A high-end cleanup pass for editorial frames: skin texture issues under hard studio light, lint and stray threads on clothing, minor makeup breaks and fabric creases that read as mistakes. Built for fashion photographers, retouchers, magazines and brand campaigns who need an image finished to editorial standard without the over-retouched look the industry now flags.
@@ -3255,7 +3255,7 @@ A high-end cleanup pass for editorial frames: skin texture issues under hard stu
 A high fashion editorial portrait under hard studio lighting, visible dry patches and small spots along the jaw and forehead, texture catching the light unevenly on the nose, a shine block across the cheekbone, mascara flaking slightly at the lower lash line, powder separating in fine lines, white lint and pet hairs caught in a dark wool coat, loose threads at a lapel edge, a crease pressed into a silk sleeve, dust on a leather belt, a stray hair across the collarbone, fabric pilling under the arm, harsh highlight on the shoulder that reads as an exposure error, slight redness at the neck from a collar, ordinary unedited editorial capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Fashion editorial spot and blemish cleanup prompt before and after split thumbnail campaign 2026
+Fashion editorial spot and blemish cleanup prompt before and after split thumbnail campaign
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — an editorial portrait with spots, shine, flaking mascara, lint in wool and a pressed sleeve crease
@@ -3311,7 +3311,7 @@ Tool-specific tips:
 • Flux: work on plain fabric panels only, and never let a printed pattern or a logo enter the generated area
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows an editorial fashion portrait with visible spots, shine, flaking mascara, lint in wool and a pressed sleeve crease; right side shows the same frame cleaned to campaign standard with pores, fabric weave and the original lighting left visible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "EDITORIAL FINISHED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows an editorial fashion portrait with visible spots, shine, flaking mascara, lint in wool and a pressed sleeve crease; right side shows the same frame cleaned to campaign standard with pores, fabric weave and the original lighting left visible. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "EDITORIAL FINISHED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -3325,7 +3325,7 @@ Finish fashion editorial frames with an AI prompt that clears spots, shine and l
 ## Prompt #43
 
 **1 · POST TITLE**
-Passport and ID Photo Cleanup Prompt for Documents (2026)
+Passport and ID Photo Cleanup Prompt for Documents
 
 **2 · INTRODUCTION**
 A compliance-oriented cleanup pass for official photographs: a background that is uneven or shadowed, lint on a shirt, minor skin blemishes and slight shadow across the face. Built for photographers, studio chains, travel agents and applicants who need an acceptable ID frame brought within specification without changing features, expression or head size in ways that risk rejection.
@@ -3334,7 +3334,7 @@ A compliance-oriented cleanup pass for official photographs: a background that i
 An informal passport photo of an adult applicant, soft shadow falling on one side of the face and a heavier shadow behind the head on the wall, an off-white background with a visible socket outline and a paint patch, uneven colour cast from a domestic ceiling light, lint and pet hair on a dark collared shirt, small skin blemishes on the chin and forehead, a slightly shiny nose, stray hairs crossing the forehead and touching the eyebrows, mild redness around the nose, a collar crease, slight motion softness on one ear, and a faint yellow cast in the whites of the eyes, ordinary unedited phone-camera capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Passport and ID photo cleanup compliance prompt before and after split thumbnail document 2026
+Passport and ID photo cleanup compliance prompt before and after split thumbnail document
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — an ID photo with a shadowed wall, a cast shadow on the face, lint on the shirt and blemishes on the chin
@@ -3390,7 +3390,7 @@ Tool-specific tips:
 • Leonardo AI: avoid all retouch presets for this task, as skin smoothing is precisely what must not happen
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows an ID photo with a shadowed wall, cast shadow on the face, lint on a dark shirt and blemishes on the chin; right side shows the same applicant with an even compliant background, soft light and facial features, expression and head size unchanged. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "ID PHOTO FIXED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows an ID photo with a shadowed wall, cast shadow on the face, lint on a dark shirt and blemishes on the chin; right side shows the same applicant with an even compliant background, soft light and facial features, expression and head size unchanged. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "ID PHOTO FIXED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, Background Change
@@ -3404,7 +3404,7 @@ Prepare passport and ID photos with an AI prompt that evens the background and l
 ## Prompt #44
 
 **1 · POST TITLE**
-Snow Cleanup Prompt for Winter Landscape Photos (2026)
+Snow Cleanup Prompt for Winter Landscape Photos
 
 **2 · INTRODUCTION**
 A winter surface cleanup pass for scenes spoiled by other people's presence: boot prints, tire tracks, sled marks, litter and coloured slush in an otherwise pristine foreground. Built for travel and resort photographers, ski marketing teams, postcard shooters and homeowners who need unbroken snow while keeping sparkle, texture and the shadow behaviour of a real winter day.
@@ -3413,7 +3413,7 @@ A winter surface cleanup pass for scenes spoiled by other people's presence: boo
 A winter landscape with mountains behind a foreground of dirty snow, rows of boot prints crossing the open field, paired tire tracks pressing through to brown grass, a sled run scraped into slush, scattered litter and a crushed paper cup near the tree line, coloured melt patches with grit in them, blue-grey shadow inside the prints, old yellowed tracks from earlier in the day, footprint edges catching low sunlight, a muddy splash along the road edge, flattened crust where people have walked, and sparse patchy grass poking through where the snow has been compressed, ordinary unedited winter capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Snow cleanup winter landscape prompt before and after split thumbnail pristine scene 2026
+Snow cleanup winter landscape prompt before and after split thumbnail pristine scene
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a mountain snow scene crossed by boot prints, tire tracks, slush marks and litter near the treeline
@@ -3469,7 +3469,7 @@ Tool-specific tips:
 • Leonardo AI: reserve it for litter and small debris, and hand the track repairs to tools with mask control
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a winter landscape crossed by boot prints, tire tracks, slush marks and litter in dirty foreground snow; right side shows the same scene with unbroken snow rebuilt in matching crust, sparkle and shadow direction while mountains and treeline stay unchanged. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PRISTINE SNOW" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a winter landscape crossed by boot prints, tire tracks, slush marks and litter in dirty foreground snow; right side shows the same scene with unbroken snow rebuilt in matching crust, sparkle and shadow direction while mountains and treeline stay unchanged. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PRISTINE SNOW" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Cleaning, HD Enhance, Background Change
@@ -3483,7 +3483,7 @@ Remove footprints, tire tracks and litter from snow scenes with an AI prompt tha
 ## Prompt #45
 
 **1 · POST TITLE**
-Vintage Car Photo Restoration and Cleaning Prompt (2026)
+Vintage Car Photo Restoration and Cleaning Prompt
 
 **2 · INTRODUCTION**
 A restoration pass for photographs of classic cars rather than for the cars themselves: scratched and faded prints of a 1950s coupe, with dust, creases, lost colour and a cluttered background working against the subject. Built for collectors, marques clubs, auction catalogues and automotive historians who need the photograph cleaned and the car's original colour and patina represented accurately.
@@ -3492,7 +3492,7 @@ A restoration pass for photographs of classic cars rather than for the cars them
 A scanned 1950s colour photograph of a classic coupe parked on a street, the print covered in dust and hairline scratches, two creases crossing the sky and the boot lid, faded colour with a yellow cast and shifted reds, low contrast flattening the chrome, minor rust spots visible on the front wing and along the sill, background clutter including a modern signage board, a plastic bin and a parked contemporary car that does not belong, chipped print edges, tape marks on the reverse showing through, silvering where the emulsion has deteriorated, banding from an old consumer scan, grain and print texture across the paintwork, ordinary unedited archive scan, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Vintage car photo restoration and cleaning prompt before and after split thumbnail collector 2026
+Vintage car photo restoration and cleaning prompt before and after split thumbnail collector
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a faded, scratched print of a classic coupe with creases, silvering, rust and clutter behind it
@@ -3548,7 +3548,7 @@ Tool-specific tips:
 • Flux: restrict work to background clutter and flat sky areas, where invented detail cannot misrepresent the car
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a faded, scratched print of a classic 1950s coupe with creases, silvering, rust spots and modern clutter behind it; right side shows the restored photograph with period colour recovered, chrome readable and the car's patina left honest. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PRINT RESTORED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a faded, scratched print of a classic 1950s coupe with creases, silvering, rust spots and modern clutter behind it; right side shows the restored photograph with period colour recovered, chrome readable and the car's patina left honest. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PRINT RESTORED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, Color Grading
@@ -3562,7 +3562,7 @@ Restore old photographs of classic cars with an AI prompt that repairs damage an
 ## Prompt #46
 
 **1 · POST TITLE**
-Beach Photo Sand and Water Reflection Cleanup Prompt (2026)
+Beach Photo Sand and Water Reflection Cleanup Prompt
 
 **2 · INTRODUCTION**
 A shoreline cleanup pass for beach frames where the location did most of the damage: grit clinging to damp skin and swimwear, seaweed stranded on the sand, and strangers mirrored across the water surface behind the couple. Built for destination wedding photographers, travel shooters, swimwear brands and families who need the sand gone without erasing the beach itself.
@@ -3571,7 +3571,7 @@ A shoreline cleanup pass for beach frames where the location did most of the dam
 A beach portrait of a couple standing at the waterline, wet sand clinging to the man's calves and feet, grit pressed into the woman's sandal straps and the hem of her dress, grains scattered across sunlit shoulders, a strand of seaweed caught around her ankle, dark tide line and shell fragments in the foreground sand, reflections of two sunbathers and a beach umbrella mirrored in the shallow water behind them, a discarded towel and a plastic bottle on the sand to the left, footprints trampling otherwise smooth wet sand, blown white reflections on the water surface, warm sand bounce lifting colour off the shadows, slight motion in the receding foam, ordinary unedited beach capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Beach photo sand and water reflection cleanup prompt before and after split thumbnail 2026
+Beach photo sand and water reflection cleanup prompt before and after split thumbnail
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a beach couple with wet sand on legs and dress hem, seaweed at the ankle and people mirrored in the water
@@ -3627,7 +3627,7 @@ Tool-specific tips:
 • Flux: limit requests to flat wet sand, where a fill cannot disturb the reflected figures or the couple's detail
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a beach couple with wet sand on their legs and dress hem, seaweed at the ankle and strangers mirrored in the water behind them; right side shows the same frame cleaned while skin texture, wet sand sheen and the shoreline itself stay untouched. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BEACH CLEANED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a beach couple with wet sand on their legs and dress hem, seaweed at the ankle and strangers mirrored in the water behind them; right side shows the same frame cleaned while skin texture, wet sand sheen and the shoreline itself stay untouched. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BEACH CLEANED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, Background Change
@@ -3641,7 +3641,7 @@ Clear wet sand, seaweed and reflected strangers from beach photos with an AI pro
 ## Prompt #47
 
 **1 · POST TITLE**
-Document Scan Text Enhancement and Cleanup Prompt (2026)
+Document Scan Text Enhancement and Cleanup Prompt
 
 **2 · INTRODUCTION**
 A legibility pass for scanned papers whose ink has faded against aged stock: handwriting sinking into the sheet, ink smudges, show-through, creases and scanner noise that defeat reading and transcription alike. Built for archivists, genealogists, legal researchers and families digitising letters who need every existing character recoverable without a single letter being rewritten.
@@ -3650,7 +3650,7 @@ A legibility pass for scanned papers whose ink has faded against aged stock: han
 A scanned handwritten letter on aged paper, faint brown ink sinking into a yellowed sheet, ink smudges and blots where the writer's pen caught, show-through of writing from the reverse side ghosting through the page, a crossed crease with a small tear at the fold, dust and paper fibres scattered across the surface, foxing spots sitting over words, scanner noise speckling the margins, uneven lighting with one corner darker, low contrast between faded strokes and the sheet, a bleed patch where ink has run in damp, faint pencil annotations layered over the writing, slight page warp from a curved scan, ordinary unedited archival scan, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Document scan text enhancement and cleanup prompt before and after split thumbnail legibility 2026
+Document scan text enhancement and cleanup prompt before and after split thumbnail legibility
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a faded handwritten letter with smudges, ghost writing from the reverse, creases and scanner noise
@@ -3706,7 +3706,7 @@ Tool-specific tips:
 • Canva AI: limit it to straightening, cropping and brightness before a fidelity-preserving editor does the contrast work
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a faded handwritten letter with smudges, ghost writing from the reverse, creases and scanner noise; right side shows the same page with strokes clarified and noise lifted while the writer's hand, wording and paper ageing stay unchanged. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "TEXT RECOVERED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a faded handwritten letter with smudges, ghost writing from the reverse, creases and scanner noise; right side shows the same page with strokes clarified and noise lifted while the writer's hand, wording and paper ageing stay unchanged. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "TEXT RECOVERED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -3720,7 +3720,7 @@ Improve legibility of scanned letters and documents with an AI prompt that raise
 ## Prompt #48
 
 **1 · POST TITLE**
-Sports Action Photo Blur and Dirt Cleanup Prompt (2026)
+Sports Action Photo Blur and Dirt Cleanup Prompt
 
 **2 · INTRODUCTION**
 A matchday cleanup pass for action frames that came close: slight motion softness on the athlete, grass stains and mud across a kit, and a background full of distracting spectators and signage. Built for sports photographers, clubs, schools and league media teams who need a sharp, clean subject while the movement that made the shot is preserved.
@@ -3729,7 +3729,7 @@ A matchday cleanup pass for action frames that came close: slight motion softnes
 An action photograph of a soccer player mid-stride, slight directional motion blur across the trailing arm and lower leg, grass stains and mud splashes down the front of a white kit, a scuff mark across the shorts, dirt on the boot leather, blades of grass stuck to a sock, sweat sheen catching the floodlights harshly, a distracting spectator in a bright yellow jacket behind the player, advertising boards with half-legible logos, a blurred photographer's shadow on the pitch, crowd faces competing with the subject, noise in the dark upper stands, and a slightly soft number on the shirt, ordinary unedited matchday capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Sports action photo blur and dirt cleanup prompt before and after split thumbnail matchday 2026
+Sports action photo blur and dirt cleanup prompt before and after split thumbnail matchday
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a soccer player with motion softness on the trailing arm, grass stains on the kit and a busy background
@@ -3785,7 +3785,7 @@ Tool-specific tips:
 • Flux: restrict generation to fabric and pitch areas, and never allow a face or logo inside the generated region
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a soccer player with motion softness, grass stains on a white kit and a crowded distracting background; right side shows the same frame with the athlete defined and cleaned while motion, kit markings and the stadium character are preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "ACTION CLEANED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a soccer player with motion softness, grass stains on a white kit and a crowded distracting background; right side shows the same frame with the athlete defined and cleaned while motion, kit markings and the stadium character are preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "ACTION CLEANED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -3799,7 +3799,7 @@ Define sports action shots with an AI prompt that cleans kit stains and busy bac
 ## Prompt #49
 
 **1 · POST TITLE**
-Glassware Cleaning and Transparency Recovery Prompt (2026)
+Glassware Cleaning and Transparency Recovery Prompt
 
 **2 · INTRODUCTION**
 A transparency-aware cleanup pass for glass product photography: fingerprints arcing across a wine goblet, water spots drying on the bowl, dust inside and outside, and unwanted room reflections in every facet. Built for tableware brands, catalogues, hospitality menus and product studios who need crystal to look spotless while its refraction and light play stay physically believable.
@@ -3808,7 +3808,7 @@ A transparency-aware cleanup pass for glass product photography: fingerprints ar
 A product photograph of three elegant wine glasses on a table, fingerprint arcs smeared across each bowl, water spots and dried droplet rings on the rim and stem, dust settled inside the bowls and on the table surface, room reflections of a window, a lamp and the photographer visible in the glass, dull flat highlights where brilliance should roll off, a smudge across one base, adhesive residue from a price sticker on the foot, scratches in the tabletop showing through the glass, warped background shapes behind each bowl, uneven shadow under the bases, slight softness at the far rim, ordinary unedited studio capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Glassware cleaning and transparency recovery prompt before and after split thumbnail product 2026
+Glassware cleaning and transparency recovery prompt before and after split thumbnail product
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — wine glasses with fingerprint arcs, water spots, dust inside the bowls and room reflections in the glass
@@ -3864,7 +3864,7 @@ Tool-specific tips:
 • Leonardo AI: skip enhancement on bowls and reserve it for final output size before exporting the file
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows wine glasses with fingerprint arcs, water spots, dust inside the bowls and room reflections across every facet; right side shows the same glasses cleaned and bright with refraction, transparency and contact shadows left physically believable. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CRYSTAL CLEANED" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows wine glasses with fingerprint arcs, water spots, dust inside the bowls and room reflections across every facet; right side shows the same glasses cleaned and bright with refraction, transparency and contact shadows left physically believable. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CRYSTAL CLEANED" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -3878,7 +3878,7 @@ Clean fingerprints, spots and dust from glassware photos with an AI prompt that 
 ## Prompt #50
 
 **1 · POST TITLE**
-Complete Photo Restoration and Cleaning Prompt (2026)
+Complete Photo Restoration and Cleaning Prompt
 
 **2 · INTRODUCTION**
 A staged all-damage pass for the family print where everything happened at once: scratches, dust, creases, fading, stains, low contrast and a torn edge on one 1980s colour photograph. Built for families restoring a treasured memory, restoration freelancers and print shops who need every defect class handled in sequence with a review between passes rather than one heroic edit.
@@ -3887,7 +3887,7 @@ A staged all-damage pass for the family print where everything happened at once:
 A damaged 1980s colour family photograph of children in a garden, the print covered in dust and hairline scratches, two creases running diagonally with image loss along one, brown staining and a spill mark across the lower corner, faded colour with a magenta shift and washed highlights, low contrast flattening faces and clothing, a torn corner with a missing fragment, silvering where the emulsion has deteriorated, yellowing at the edges, a previous repair with tape on the reverse showing through, slight blur on one child's face, grain and print texture throughout, ordinary unedited archive scan, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Complete old photo restoration and cleaning prompt before and after split thumbnail family 2026
+Complete old photo restoration and cleaning prompt before and after split thumbnail family
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — a faded 1980s family print with scratches, creases, staining, a torn corner and flattened colour
@@ -3943,7 +3943,7 @@ Tool-specific tips:
 • Flux: use it only on background areas such as grass and sky, where a plausible fill cannot misrepresent a person
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a faded, scratched 1980s family print with creases, staining, a torn corner and flattened colour; right side shows the fully restored version with damage closed and period colour recovered while grain, faces and honest ageing are preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FULL RESTORATION" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a faded, scratched 1980s family print with creases, staining, a torn corner and flattened colour; right side shows the fully restored version with damage closed and period colour recovered while grain, faces and honest ageing are preserved. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FULL RESTORATION" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance

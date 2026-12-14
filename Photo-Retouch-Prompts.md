@@ -9,7 +9,7 @@ Complete collection of 50 photo retouch prompts, merged from five parts: 01–10
 ## Prompt #1
 
 **1 · POST TITLE**
-Professional High-End Skin Retouching Prompt (2026)
+Professional High-End Skin Retouching Prompt
 
 **2 · INTRODUCTION**
 A high-end frequency separation skin retouching prompt that clears blemishes, redness and oily shine while keeping real pores and micro texture completely intact. Built for portrait photographers, beauty editors and content creators who need magazine-grade natural skin. Expect balanced exposure, sculpted cheekbones, neutral white balance and a flawless editorial finish.
@@ -18,7 +18,7 @@ A high-end frequency separation skin retouching prompt that clears blemishes, re
 Extreme close-up smartphone portrait of [SUBJECT TYPE] shot under flat overhead ceiling light with an on-camera flash, visible active acne, post-acne marks and scattered blackheads, blotchy redness around the nose, cheeks and chin, shiny oily T-zone, dry flaking patches, dark under-eye circles, stray flyaway facial hairs, smeared makeup, dull lifeless complexion with no shaping shadow, blown highlight patch on the forehead, plain unironed bedroom wall and cluttered dresser in the background, raw unedited camera jpeg with mild noise, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after high-end AI skin retouching prompt, flawless natural portrait texture edit tutorial in 2026
+Before and after high-end AI skin retouching prompt, flawless natural portrait texture edit tutorial
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — dull close-up portrait with active acne, blotchy redness, oily shine and flat harsh flash lighting
@@ -74,7 +74,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a raw close-up portrait with active acne, blotchy redness, oily shine and flat harsh flash lighting; right side shows the clean professional after result with even toned skin, visible pores, sculpted cheekbones and soft beauty-dish light. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SKIN RETOUCH" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a raw close-up portrait with active acne, blotchy redness, oily shine and flat harsh flash lighting; right side shows the clean professional after result with even toned skin, visible pores, sculpted cheekbones and soft beauty-dish light. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SKIN RETOUCH" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -88,7 +88,7 @@ High-end AI skin retouching prompt that removes blemishes and shine while keepin
 ## Prompt #2
 
 **1 · POST TITLE**
-Natural Beauty Glow Retouch Prompt for Portraits (2026)
+Natural Beauty Glow Retouch Prompt for Portraits
 
 **2 · INTRODUCTION**
 A subtle beauty enhancement retouch that brightens tired eyes, adds catchlights, defines brows, tints lips and lifts a dull complexion into a healthy natural glow. Perfect for influencers, brides and dating-profile photos shot in weak indoor light. You get a fresh, luminous portrait with balanced exposure, soft pastel colour harmony and texture that still reads real.
@@ -97,7 +97,7 @@ A subtle beauty enhancement retouch that brightens tired eyes, adds catchlights,
 Casual indoor selfie of [SUBJECT TYPE] in front of a plain scuffed wall, tired dull eyes with no catchlights, faint sparse eyebrows, pale colourless lips, grey under-eye shadows and visible puffiness, flat lifeless complexion with no glow or highlight, dry patchy skin, smeared mascara, uneven orange-yellow cast from a cheap bulb, slightly underexposed with heavy shadow in the eye sockets, cluttered wardrobe and hanging clothes behind, raw unedited front-camera photo with lens smudge softness, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after natural beauty glow retouch prompt, bright eyes and radiant skin portrait edit for 2026
+Before and after natural beauty glow retouch prompt, bright eyes and radiant skin portrait edit
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — dull selfie with tired eyes, no catchlights, pale lips and flat grey skin tone
@@ -153,7 +153,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a dull underexposed selfie with tired eyes, no catchlights and grey flat skin; right side shows the clean professional after result with bright eyes, defined brows, soft lip tint and dewy luminous glow. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NATURAL GLOW" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a dull underexposed selfie with tired eyes, no catchlights and grey flat skin; right side shows the clean professional after result with bright eyes, defined brows, soft lip tint and dewy luminous glow. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NATURAL GLOW" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, HD Enhance
@@ -167,7 +167,7 @@ Natural beauty glow retouch prompt for bright eyes, dewy skin and soft lip tint.
 ## Prompt #3
 
 **1 · POST TITLE**
-Flawless Skin Cleanup and Blemish Removal Prompt (2026)
+Flawless Skin Cleanup and Blemish Removal Prompt
 
 **2 · INTRODUCTION**
 A fast targeted cleanup pass that erases acne, dark spots, blackheads and oil shine while protecting freckles, moles and identity. Made for real-estate agents, doctors, teachers and anyone publishing a professional headshot from an unretouched photo. You get clean healthy believable skin, neutralised redness and a natural matte finish in one generate cycle.
@@ -176,7 +176,7 @@ A fast targeted cleanup pass that erases acne, dark spots, blackheads and oil sh
 Straight-on headshot of [SUBJECT TYPE] under ordinary flat office lighting, active acne across the jaw and forehead, clustered blackheads on the nose, scattered dark post-pimple spots, flaking dry patches near the mouth, heavy oil shine on forehead and cheeks, red blotchy tone around nose and chin, tired puffy under-eye area, chapped lips, visible stray hairs on the neck, wrinkled collared shirt, beige partition wall and sticky notes in the background, raw unedited webcam-quality photo with slight sensor noise, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after AI skin cleanup prompt, acne and blemish removal with natural texture kept in 2026
+Before and after AI skin cleanup prompt, acne and blemish removal with natural texture kept
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — raw headshot with active acne, blackheads, dry patches and shiny forehead under flat light
@@ -233,7 +233,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows an unretouched headshot with active acne, blackheads, dry patches and oily shine under flat office light; right side shows the clean professional after result with an even matte complexion and preserved freckles. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BLEMISH CLEAR" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows an unretouched headshot with active acne, blackheads, dry patches and oily shine under flat office light; right side shows the clean professional after result with an even matte complexion and preserved freckles. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BLEMISH CLEAR" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -247,7 +247,7 @@ AI skin cleanup prompt removes acne, spots and oil shine while keeping freckles 
 ## Prompt #4
 
 **1 · POST TITLE**
-Timeless Wedding Portrait Editing Prompt for Albums (2026)
+Timeless Wedding Portrait Editing Prompt for Albums
 
 **2 · INTRODUCTION**
 A wedding portrait retouch that fixes mixed venue colour casts, rescues dingy gown whites and lays a soft warm grade over the couple. Written for wedding photographers and editors delivering large galleries on deadline. You get creamy skin, restored lace detail, clean whites and a romantic film-like finish that survives print albums and sharing sites.
@@ -256,7 +256,7 @@ A wedding portrait retouch that fixes mixed venue colour casts, rescues dingy go
 Indoor wedding portrait of a bride and groom under mixed tungsten and fluorescent ballast lighting, harsh greenish-blue colour cast over the whole frame, flat dull exposure, greyish dingy whites on the wedding gown with lost lace and embroidery detail, muddy sallow skin tones, hard ceiling downlight shadows cutting across both foreheads and under the nose, shiny sweat patches on the groom's temple, blurry background of stacked banquet chairs, used plates and a folding sign stand, cropped feet and tilted horizon, raw unedited event camera jpeg, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after wedding portrait editing prompt, warm light and airy colour grade with gown detail in 2026
+Before and after wedding portrait editing prompt, warm light and airy colour grade with gown detail
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — wedding photo with green cast, grey dingy gown, hard ceiling shadows and cluttered hall
@@ -313,7 +313,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a dull wedding portrait with green colour cast, grey dingy gown and harsh ceiling shadows; right side shows the clean professional after result with an airy warm grade, restored lace detail and creamy skin. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "WEDDING EDIT" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a dull wedding portrait with green colour cast, grey dingy gown and harsh ceiling shadows; right side shows the clean professional after result with an airy warm grade, restored lace detail and creamy skin. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "WEDDING EDIT" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading, Wedding Edit
@@ -327,7 +327,7 @@ Wedding portrait editing prompt for light and airy grading, clean gown whites an
 ## Prompt #5
 
 **1 · POST TITLE**
-High-Fashion Editorial Photo Retouching Prompt (2026)
+High-Fashion Editorial Photo Retouching Prompt
 
 **2 · INTRODUCTION**
 A magazine-grade editorial retouch that replaces flat daylight with sculpted studio contrast, sharpens garment structure and gives skin a matte luxury finish. Designed for fashion students, lookbook shooters and brand content teams publishing campaign grids. You get rich blacks, crisp specular highlights, runway-ready fabric detail and a controlled Vogue-style colour story.
@@ -336,7 +336,7 @@ A magazine-grade editorial retouch that replaces flat daylight with sculpted stu
 Full-length casual photo of a fashion model standing in an ordinary rented apartment under flat ambient daylight, low-contrast washed-out lighting with no directional shadow, dull muted colours, wrinkled unpressed garment with no visible structure or stitch detail, loose fraying hem, shiny uneven skin, flat lifeless hair, bored slack posture, cluttered background with a plastic chair, laundry basket and exposed power strip, tilted vertical framing that cuts the feet off, unedited smartphone snapshot with soft focus and digital noise, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after high-fashion editorial retouch prompt, dramatic studio lighting and fabric detail in 2026
+Before and after high-fashion editorial retouch prompt, dramatic studio lighting and fabric detail
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — flat amateur lookbook snapshot with wrinkled garment, dull colour and cluttered room
@@ -392,7 +392,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat amateur fashion snapshot with wrinkled garment, dull colour and cluttered room; right side shows the clean professional after result with sculpted studio light, deep shadows, rich blacks and crisp fabric structure. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "EDITORIAL RETOUCH" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat amateur fashion snapshot with wrinkled garment, dull colour and cluttered room; right side shows the clean professional after result with sculpted studio light, deep shadows, rich blacks and crisp fabric structure. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "EDITORIAL RETOUCH" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -406,7 +406,7 @@ High-fashion editorial retouch prompt for dramatic studio lighting, matte skin a
 ## Prompt #6
 
 **1 · POST TITLE**
-Luxury Portrait Retouch with Premium Lighting (2026)
+Luxury Portrait Retouch with Premium Lighting
 
 **2 · INTRODUCTION**
 A premium personal-branding retouch that swaps cheap on-camera flash for a Rembrandt key, rim separation and warm gold accents. Built for founders, executives, jewellers and hospitality owners who need a face that reads expensive. You get deep cinematic tone, refined skin, realistic jewellery sheen and a gallery-worthy dark backdrop.
@@ -415,7 +415,7 @@ A premium personal-branding retouch that swaps cheap on-camera flash for a Rembr
 Chest-up portrait of [SUBJECT TYPE] shot with a pop-up on-camera flash at a conference table, harsh flat frontal lighting with no shaping shadow or rim separation, faint red-eye tint, greasy shiny forehead and nose, dull uneven skin, lifeless eyes with no catchlight, cheap creased fabric suit with no sheen, tarnished watch and ring that look like plastic, weak muted colour, blown highlight on the shirt collar, busy background of a whiteboard, tangled cables, paper cups and a half-open door, snapshot framing with a cut-off elbow, unedited camera jpeg with lifted muddy blacks, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after luxury portrait retouch prompt, premium cinematic lighting and rich colour grade in 2026
+Before and after luxury portrait retouch prompt, premium cinematic lighting and rich colour grade
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — flat flash-lit executive portrait with dull skin, no catchlights and messy conference room
@@ -472,7 +472,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat flash-lit portrait with dull skin, no catchlights and a messy conference room; right side shows the clean professional after result with a Rembrandt key light, rim separation, gold accents and a dark studio backdrop. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "LUXURY LIGHT" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat flash-lit portrait with dull skin, no catchlights and a messy conference room; right side shows the clean professional after result with a Rembrandt key light, rim separation, gold accents and a dark studio backdrop. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "LUXURY LIGHT" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch
@@ -486,7 +486,7 @@ Luxury portrait prompt with Rembrandt lighting, rim separation and rich cinemati
 ## Prompt #7
 
 **1 · POST TITLE**
-Corporate Headshot Editing Prompt for LinkedIn (2026)
+Corporate Headshot Editing Prompt for LinkedIn
 
 **2 · INTRODUCTION**
 A corporate headshot retouch that evens harsh window light, tidies hair and collar, subtly whitens teeth and replaces a cluttered room with soft neutral office bokeh. Made for job seekers, consultants and medical or legal teams publishing profile grids. You get trustworthy natural skin, accurate colour, moderate contrast and a business-ready crop.
@@ -495,7 +495,7 @@ A corporate headshot retouch that evens harsh window light, tidies hair and coll
 Casual phone snapshot of [SUBJECT TYPE] taken in a home office, harsh uneven side window light casting a strong shadow across one half of the face and beside the nose, cool mixed colour cast, tired dull eyes with no catchlight, mildly coffee-stained teeth, messy flyaway hair, creased wrinkled shirt collar with one flipped-out point, lint and a small mark on the lapel, slightly open unflattering mouth, off-centre framing with too much headroom, busy background of unorganized shelves, charging cables, a laundry pile and an open laptop, unedited low-resolution photo with visible noise, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after corporate headshot editing prompt, clean lighting and professional background fix in 2026
+Before and after corporate headshot editing prompt, clean lighting and professional background fix
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — home office phone snapshot with hard shadows, creased collar and messy shelves behind
@@ -551,7 +551,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a cluttered home-office snapshot with harsh window shadow, creased collar and messy shelves; right side shows the clean professional after result with soft even light, a tidy collar and neutral office bokeh. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "HEADSHOT FIX" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a cluttered home-office snapshot with harsh window shadow, creased collar and messy shelves; right side shows the clean professional after result with soft even light, a tidy collar and neutral office bokeh. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "HEADSHOT FIX" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Background Change
@@ -565,7 +565,7 @@ Corporate headshot editing prompt for even lighting, natural retouch and a clean
 ## Prompt #8
 
 **1 · POST TITLE**
-Classic Three-Point Studio Portrait Lighting Setup (2026)
+Classic Three-Point Studio Portrait Lighting Setup
 
 **2 · INTRODUCTION**
 A studio relight that turns one harsh ceiling bulb into a balanced three-point setup: soft key, gentle fill and a crisp rim over a smooth gradient backdrop. Ideal for family portraits, acting headshots and graduation photos taken at home. You get dimensional skin, sharp catchlights, controlled contrast and a timeless professional finish.
@@ -574,7 +574,7 @@ A studio relight that turns one harsh ceiling bulb into a balanced three-point s
 Portrait of [SUBJECT TYPE] photographed standing under a single harsh ceiling bulb in a small living room, uneven top-down lighting creating deep raccoon shadows in the eye sockets and a hard nose shadow on the upper lip, one side of the face falling into murky darkness, no rim light so hair merges straight into the wall, dull flat skin tone, no catchlights, greenish cast from an old fluorescent tube, faint red-eye flecks, background of a sofa corner, hanging photo frames, a doorway and a standing fan, slightly tilted framing with cropped ears, unedited snapshot with visible noise in the shadows, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after studio portrait lighting prompt, three-point setup with gradient backdrop and catchlights 2026
+Before and after studio portrait lighting prompt, three-point setup with gradient backdrop and catchlights
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — top-lit home photo with sunken eyes, hard shadows, colour cast and cluttered living room
@@ -631,7 +631,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a harsh top-lit home photo with sunken eye shadows, colour cast and a cluttered living room; right side shows the clean professional after result with soft key, gentle fill, crisp rim and a smooth gradient backdrop. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "STUDIO SETUP" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a harsh top-lit home photo with sunken eye shadows, colour cast and a cluttered living room; right side shows the clean professional after result with soft key, gentle fill, crisp rim and a smooth gradient backdrop. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "STUDIO SETUP" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Background Change
@@ -645,7 +645,7 @@ Classic studio portrait prompt with three-point lighting, gradient backdrop and 
 ## Prompt #9
 
 **1 · POST TITLE**
-Instagram Influencer Aesthetic Photo Edit Prompt (2026)
+Instagram Influencer Aesthetic Photo Edit Prompt
 
 **2 · INTRODUCTION**
 A feed-ready creator grade that lifts grey shadows, warms creamy skin, adds a soft airy fade and balances teal with peach so every post matches the set. Built for lifestyle, travel, fitness and fashion accounts shooting on phones. You get glow, polished colour, sharp eyes and a bright aspirational look that keeps real skin texture.
@@ -654,7 +654,7 @@ A feed-ready creator grade that lifts grey shadows, warms creamy skin, adds a so
 Candid full-body phone photo of [SUBJECT TYPE] leaning against a random street wall, flat grey midtones with heavy muddy shadows, dull desaturated colours, slightly underexposed face with no glow or highlight, lifeless dry complexion, flat unflattering overcast daylight, boring background of parked scooters, a wet dustbin, taped-up poster remnants and an electrical box, awkward straight-leg standing pose with one cropped hand, tilted horizon, visible lens dust smudges and jpeg compression artefacts, raw straight-out-of-camera unedited image, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after Instagram influencer aesthetic edit prompt, bright airy teal and peach grade in 2026
+Before and after Instagram influencer aesthetic edit prompt, bright airy teal and peach grade
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — flat grey street snapshot with dull colour, muddy shadows and cluttered background
@@ -711,7 +711,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat grey underexposed street snapshot with dull colour, muddy shadows and cluttered background; right side shows the clean professional after result with a bright airy grade, creamy glow and teal peach harmony. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FEED GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat grey underexposed street snapshot with dull colour, muddy shadows and cluttered background; right side shows the clean professional after result with a bright airy grade, creamy glow and teal peach harmony. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FEED GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -725,7 +725,7 @@ Instagram influencer aesthetic prompt for bright airy colour, creamy skin and te
 ## Prompt #10
 
 **1 · POST TITLE**
-Moody Cinematic Portrait Color Grading Prompt (2026)
+Moody Cinematic Portrait Color Grading Prompt
 
 **2 · INTRODUCTION**
 A low-key cinematic retouch that carves a face out of darkness with one directional source, deep teal-and-orange grading and fine film grain. Crafted for photographers, musicians and storytellers who want emotion instead of a happy snapshot. You get shadow sculpting, atmospheric falloff, film-still colour and dramatic impact that holds on large screens.
@@ -734,7 +734,7 @@ A low-key cinematic retouch that carves a face out of darkness with one directio
 Portrait of [SUBJECT TYPE] standing under bright evenly diffused overcast daylight, cheerful neutral flat tones, extremely low contrast with no shadow drama, weak washed-out colours, dull grey skin highlights, lifeless eyes with no clear direction of light, ordinary frontal lighting from every side that erases cheekbone shape, casual slouched relaxed expression, busy household background of an ironing board, drying clothes, a parked bicycle and a half-open gate, slight motion blur across the shoulders, unedited flat snapshot jpeg, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after moody cinematic portrait prompt, low-key lighting and teal orange grading in 2026
+Before and after moody cinematic portrait prompt, low-key lighting and teal orange grading
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — flat overcast snapshot with no shadows, washed-out colour and a cluttered backyard
@@ -791,7 +791,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat overcast snapshot with washed-out colour, no shadows and a cluttered backyard; right side shows the clean professional after result with hard directional light, deep atmospheric falloff and a teal orange cinematic grade. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "MOODY CINEMATIC" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat overcast snapshot with washed-out colour, no shadows and a cluttered backyard; right side shows the clean professional after result with hard directional light, deep atmospheric falloff and a teal orange cinematic grade. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "MOODY CINEMATIC" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -809,7 +809,7 @@ Moody cinematic portrait prompt with low-key lighting, teal orange grading and f
 ## Prompt #11
 
 **1 · POST TITLE**
-Vintage Old Photo Restoration Prompt for Scans (2026)
+Vintage Old Photo Restoration Prompt for Scans
 
 **2 · INTRODUCTION**
 An archival old-photo restoration prompt that repairs scratches, tears, creases and yellow staining while rebuilding lost face and clothing detail. Made for families digitising heirlooms, archivists and print-on-demand sellers. You get a clean, sharp, faithful scan with balanced exposure, real grain kept and every original face preserved exactly.
@@ -818,7 +818,7 @@ An archival old-photo restoration prompt that repairs scratches, tears, creases 
 A badly damaged vintage family photograph from the 1950s lying flat on a scanner bed, deep diagonal scratches cutting across both faces, cracked emulsion with flaking silvering, a torn bottom-right corner with a missing chunk of image, horizontal crease lines folding through the subjects' shoulders, yellowed brown staining and foxing spots across the entire surface, dust specks and scanner hair, faded low contrast with muddy blocked shadows and no highlight separation, blurred lost detail in eyes, lace collar and suit fabric, slight curl shadow at the print edge, visible scanner glass dust, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after vintage old photo restoration prompt, scratched torn family print repair guide for 2026
+Before and after vintage old photo restoration prompt, scratched torn family print repair guide
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — torn 1950s family print with deep scratches, cracked emulsion, yellow stains and faded faces
@@ -875,7 +875,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a torn, scratched and yellowed 1950s family print with cracked emulsion and faded faces; right side shows the clean professional after result with repaired surfaces, recovered detail and balanced archival tone. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PHOTO RESTORE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a torn, scratched and yellowed 1950s family print with cracked emulsion and faded faces; right side shows the clean professional after result with repaired surfaces, recovered detail and balanced archival tone. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PHOTO RESTORE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -889,7 +889,7 @@ Vintage old photo restoration prompt repairs scratches, tears and stains while k
 ## Prompt #12
 
 **1 · POST TITLE**
-Black and White Photo Colorization Prompt Guide (2026)
+Black and White Photo Colorization Prompt Guide
 
 **2 · INTRODUCTION**
 A period-accurate colorization prompt that paints believable skin, hair, fabric and sky onto a genuine monochrome frame using its own tonal values as the guide. Built for genealogy hobbyists, historians and gift sellers restoring family archives. You get natural restrained colour, preserved grain and detail, and an image that still reads as a real photograph.
@@ -898,7 +898,7 @@ A period-accurate colorization prompt that paints believable skin, hair, fabric 
 A genuine vintage black-and-white studio portrait on dull grey card, full grayscale with no colour information anywhere, flat mid-century tonal range with weak separation between the suit and the backdrop, visible silver halide sheen and fine film grain, dust flecks and faint scratches across the emulsion, slightly faded highlight on the forehead, muddied detail in dark hair, a frayed collar edge lost into shadow, aged sepia staining along one border, uneven scan exposure with a bright band at the top edge, no depth or warmth anywhere in the tonality, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after black and white photo colorization prompt, natural period-accurate colour in 2026
+Before and after black and white photo colorization prompt, natural period-accurate colour
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — flat grey monochrome studio portrait with no colour, faded detail and stained borders
@@ -955,7 +955,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat grey monochrome studio portrait with no colour, crushed shadows and stained borders; right side shows the clean professional after result with restrained natural skin, period fabric tones and preserved grain. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "COLORIZE PHOTO" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat grey monochrome studio portrait with no colour, crushed shadows and stained borders; right side shows the clean professional after result with restrained natural skin, period fabric tones and preserved grain. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "COLORIZE PHOTO" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading, HD Enhance
@@ -969,7 +969,7 @@ Black and white photo colorization prompt for natural skin, period-correct cloth
 ## Prompt #13
 
 **1 · POST TITLE**
-HDR Detail and Dynamic Range Enhancement Prompt (2026)
+HDR Detail and Dynamic Range Enhancement Prompt
 
 **2 · INTRODUCTION**
 A natural HDR retouch that rescues blown skies and crushed shadows, then rebuilds micro-contrast so texture returns without the gritty halo look. Written for real-estate shooters, travel photographers and product teams working from hard-contrast single frames. You get balanced exposure, recovered detail in both ends and clean, punchy but believable colour.
@@ -978,7 +978,7 @@ A natural HDR retouch that rescues blown skies and crushed shadows, then rebuild
 A real-estate interior shot and window view captured in harsh midday sun, completely blown pure-white sky with zero cloud information, deep crushed black shadows in the corner and under the sill hiding all furniture detail, flat dull midtones with muddy contrast, limited dynamic range from a small sensor, visible banding in the bright wall gradient, greenish cast where blinds filtered the light, sharpening halos already present along window frames, sensor noise in the dark underside of the sofa, slight tilt and a tripod leg intruding at the bottom, unedited raw phone jpeg, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after HDR enhancement prompt, recovered highlights and shadow detail without halos in 2026
+Before and after HDR enhancement prompt, recovered highlights and shadow detail without halos
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — high-contrast interior with white-blown windows, crushed shadows and flat dull midtones
@@ -1035,7 +1035,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a harsh high-contrast interior with a blown white window sky, crushed shadows and flat midtones; right side shows the clean professional after result with recovered cloud detail, open shadows and crisp natural texture. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "HDR RECOVERY" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a harsh high-contrast interior with a blown white window sky, crushed shadows and flat midtones; right side shows the clean professional after result with recovered cloud detail, open shadows and crisp natural texture. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "HDR RECOVERY" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading, HD Enhance
@@ -1044,12 +1044,12 @@ Photo Editing, Photo Retouch, Color Grading, HD Enhance
 hdr-detail-dynamic-range-enhancement-prompt
 
 **13 · SEARCH DESCRIPTION**
-HDR enhancement prompt recovers blown highlights and crushed shadows for natural dynamic range without halos. Clean detail-first AI editing 2026.
+HDR enhancement prompt recovers blown highlights and crushed shadows for natural dynamic range without halos. Clean detail-first AI editing.
 
 ## Prompt #14
 
 **1 · POST TITLE**
-Ultra Face Detail Enhancement Prompt for Portraits (2026)
+Ultra Face Detail Enhancement Prompt for Portraits
 
 **2 · INTRODUCTION**
 A precision detail pass that rebuilds crisp eyes, lash lines, brow hairs, lip texture and skin pores on soft or downscaled portraits without changing identity. Perfect for old headshots, compressed dating photos and cropped web images. You get a macro-lens look with micro-contrast, clean catchlights and believable texture instead of crunchy AI sharpening.
@@ -1058,7 +1058,7 @@ A precision detail pass that rebuilds crisp eyes, lash lines, brow hairs, lip te
 A soft slightly out-of-focus close-up portrait cropped from a compressed web image, low facial detail with mushy undefined skin showing no pores, blurred eyelashes and smeared eyebrow hairs, dull flat eyes with weak no catchlight, soft shapeless lips with no lip-line texture, indistinct hair strands merging into the background, visible jpeg blocking artefacts across the forehead and neck, faint purple-green chromatic aberration at the ear edge, mild motion blur along the jaw, flat even room light with no contrast modelling, washed grey colour, upscaled pixelation in the background, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after ultra face detail enhancement prompt, sharper eyes lashes and skin texture in 2026
+Before and after ultra face detail enhancement prompt, sharper eyes lashes and skin texture
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — soft compressed portrait with blurry eyes, smeared brows, mushy skin and jpeg blocking
@@ -1114,7 +1114,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a soft compressed portrait with blurry eyes, smeared brows, mushy skin and jpeg blocking; right side shows the clean professional after result with crisp irises, defined lashes, visible pores and clean catchlights. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FACE DETAIL" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a soft compressed portrait with blurry eyes, smeared brows, mushy skin and jpeg blocking; right side shows the clean professional after result with crisp irises, defined lashes, visible pores and clean catchlights. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FACE DETAIL" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, HD Enhance
@@ -1128,7 +1128,7 @@ Ultra face detail prompt rebuilds sharp eyes, lashes, lip texture and pores on s
 ## Prompt #15
 
 **1 · POST TITLE**
-Luxury Lighting Effects Overlay for Portraits (2026)
+Luxury Lighting Effects Overlay for Portraits
 
 **2 · INTRODUCTION**
 A glamour relight that layers golden rim light, soft highlight bloom and gentle haze onto flat studio frames for an expensive atmosphere. Designed for bridal artists, jewellery brands, musician promos and personal-branding shoots done under ordinary bulbs. You keep the subject's real face while gaining cinematic glow, warm-cool balance and deep controlled contrast.
@@ -1137,7 +1137,7 @@ A glamour relight that layers golden rim light, soft highlight bloom and gentle 
 A bridal-makeup test portrait shot under a flat ring light in a small studio corner, lifeless even illumination with no directional modelling, no rim light so hair merges into the grey wall, dull muted tones with no glow or sparkle anywhere, washed-out skin with a flat white shine across the forehead, tired eyes with no catchlight, cheap dull fabric with no sheen, visible clutter of a makeup trolley, extension cord, tape marks and a water bottle behind the subject, harsh ring-light reflection spots in the eyes, lifted muddy grey blacks from low-quality sensor, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after luxury lighting overlay prompt, golden rim light and bloom glow for portraits 2026
+Before and after luxury lighting overlay prompt, golden rim light and bloom glow for portraits
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — flat ring-lit studio test with no rim light, dull tones and cluttered corner behind
@@ -1194,7 +1194,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat ring-lit portrait with no rim light, dull muted tones and a cluttered studio corner; right side shows the clean professional after result with golden rim light, soft bloom, gentle haze and deep cinematic contrast. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "LUXURY GLOW" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat ring-lit portrait with no rim light, dull muted tones and a cluttered studio corner; right side shows the clean professional after result with golden rim light, soft bloom, gentle haze and deep cinematic contrast. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "LUXURY GLOW" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -1208,7 +1208,7 @@ Luxury lighting overlay prompt adds golden rim light, soft bloom and cinematic h
 ## Prompt #16
 
 **1 · POST TITLE**
-Premium Background Blur and Bokeh Portrait Prompt (2026)
+Premium Background Blur and Bokeh Portrait Prompt
 
 **2 · INTRODUCTION**
 A depth-of-field edit that replaces a busy, equally-sharp background with creamy wide-aperture prime bokeh while the subject stays tack-sharp. Built for phone portrait shooters, event photographers and content creators working in messy locations. You get real optical falloff, clean hair edges and soft circular highlights instead of cutout halos and depth-map errors.
@@ -1217,7 +1217,7 @@ A depth-of-field edit that replaces a busy, equally-sharp background with creamy
 A portrait of a woman standing on a crowded public park path where everything is equally sharp from foreground to background, no depth separation at all, distracting strangers mid-stride behind her shoulder, a bright red notice board, bicycles, litter bin, dangling plastic bag and an exposed sign post competing with her face, flat smartphone computational focus with the same clarity everywhere, harsh high-noon daylight with hard shadow under the nose, crisp readable text on distant posters pulling attention, harsh edges along her hair where wind blew strands across a bright sky, unedited phone photo with heavy sharpening, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after portrait background blur prompt, creamy f1.4 bokeh and subject isolation in 2026
+Before and after portrait background blur prompt, creamy f1.4 bokeh and subject isolation
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — sharp cluttered park background with strangers, signs and litter competing with the subject
@@ -1274,7 +1274,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a portrait with a sharp cluttered park background full of strangers, signs and litter; right side shows the clean professional after result with a tack-sharp subject, creamy optical bokeh and soft round background highlights. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CREAMY BOKEH" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a portrait with a sharp cluttered park background full of strangers, signs and litter; right side shows the clean professional after result with a tack-sharp subject, creamy optical bokeh and soft round background highlights. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CREAMY BOKEH" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch
@@ -1288,7 +1288,7 @@ Premium background blur prompt for creamy f1.4 bokeh, clean hair edges and true 
 ## Prompt #17
 
 **1 · POST TITLE**
-Smartphone to DSLR Photo Conversion Editing Prompt (2026)
+Smartphone to DSLR Photo Conversion Editing Prompt
 
 **2 · INTRODUCTION**
 A full camera-character conversion that strips the over-sharpened phone HDR look and rebuilds a frame like a full-frame body with a prime lens. Made for creators, small brands and real-estate teams whose only files are phone shots. You get organic colour, gentle tonal rolloff, believable depth, clean shadows and real film-like grain.
@@ -1297,7 +1297,7 @@ A full camera-character conversion that strips the over-sharpened phone HDR look
 A typical smartphone photo of a man walking out of a cafe, aggressively over-processed computational HDR with glowing edges around his hair, crunchy over-sharpened texture on the wall bricks, everything in deep focus from pavement to far traffic, punchy artificial oversaturated colours on the shop signage, slightly noisy crushed shadow under the awning with colour blotches, narrow flat dynamic range with clipped window highlights, smeared sky with no tonal gradation, unnatural clarity boost haloes around the spectacle frames, small-sensor flat perspective with no compression, plain busy background of parked motorbikes and plastic chairs, unedited phone image, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after smartphone to DSLR conversion prompt, organic colour depth and natural grain in 2026
+Before and after smartphone to DSLR conversion prompt, organic colour depth and natural grain
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — over-sharpened phone HDR frame with crunchy edges, flat depth and smeared sky
@@ -1354,7 +1354,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows an over-sharpened phone HDR frame with edge haloes, flat depth, clipped windows and smeared sky; right side shows the clean professional after result with organic colour, gentle highlight rolloff and believable shallow depth. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PHONE TO DSLR" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows an over-sharpened phone HDR frame with edge haloes, flat depth, clipped windows and smeared sky; right side shows the clean professional after result with organic colour, gentle highlight rolloff and believable shallow depth. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PHONE TO DSLR" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, HD Enhance
@@ -1363,12 +1363,12 @@ Photo Editing, Photo Retouch, HD Enhance
 smartphone-to-dslr-style-conversion-prompt
 
 **13 · SEARCH DESCRIPTION**
-Smartphone to DSLR conversion prompt removes HDR haloes, adds organic colour, real grain and natural depth for full-frame camera looks 2026.
+Smartphone to DSLR conversion prompt removes HDR haloes, adds organic colour, real grain and natural depth for full-frame camera looks.
 
 ## Prompt #18
 
 **1 · POST TITLE**
-Golden Hour Portrait Glow Color Grading Prompt (2026)
+Golden Hour Portrait Glow Color Grading Prompt
 
 **2 · INTRODUCTION**
 An outdoor relight that swaps cold overcast daylight for low-angle amber sun, backlit hair rim and honey-toned grading with cooler shadow balance. Ideal for couples, travel creators, family photographers and brand lifestyle shooters stuck with grey skies. You get radiant warm skin, atmospheric haze, lifted shadows and a magic-hour mood that still looks captured.
@@ -1377,7 +1377,7 @@ An outdoor relight that swaps cold overcast daylight for low-angle amber sun, ba
 An outdoor couple portrait shot under flat cool overcast midday light, strong bluish-grey colour cast over both faces, dull lifeless low-contrast tones, no warm glow or backlight anywhere, hard shadow under the nose and brow from a high flat sun, washed pale lips and grey-looking skin, flat unmodelling light on the hair with no edge separation, dull desaturated grass and a muddy beige pathway, boring public park background with a dustbin, a bench, a bicycle and two strangers walking behind, slight camera tilt, cool white balance locked from the sky, unedited phone jpeg, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after golden hour portrait glow prompt, warm backlight and honey colour grade 2026
+Before and after golden hour portrait glow prompt, warm backlight and honey colour grade
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — cold flat overcast couple portrait with blue cast, dull grass and grey skin tones
@@ -1434,7 +1434,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a cold flat overcast couple portrait with blue cast, dull grass, grey skin and cluttered park; right side shows the clean professional after result with warm low sun, backlit hair rim, honey grade and lifted shadows. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "GOLDEN HOUR" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a cold flat overcast couple portrait with blue cast, dull grass, grey skin and cluttered park; right side shows the clean professional after result with warm low sun, backlit hair rim, honey grade and lifted shadows. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "GOLDEN HOUR" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -1448,7 +1448,7 @@ Golden hour portrait prompt for warm low sun, backlit hair glow and honey colour
 ## Prompt #19
 
 **1 · POST TITLE**
-Night Portrait Enhancement and Noise Cleanup (2026)
+Night Portrait Enhancement and Noise Cleanup
 
 **2 · INTRODUCTION**
 A low-light rescue that brightens an underexposed face, kills colour-blotchy noise and balances mixed street lighting without turning night into day. Built for travellers, wedding night shooters, food and event creators capturing phone frames after dark. You get clean shadows, accurate skin, neon atmosphere kept and soft city-light bokeh.
@@ -1457,7 +1457,7 @@ A low-light rescue that brightens an underexposed face, kills colour-blotchy noi
 A low-light night portrait of a young man on a busy city street, heavily underexposed face with muddy shadow across the eyes, strong colour blotching across the whole frame from multi-frame phone stacking, orange and green mixed cast from sodium streetlights and shop neon on the skin, crushed black shadows with lost jacket and hair detail, visible luminance and chroma noise in the dark areas, smeared watercolour texture in the shadows, blurry slight motion miss-focus on one ear, harsh flat frontal phone flash washing the forehead, hard black drop-off behind the subject with no bokeh, wet asphalt glare, unreadable shop sign text, raw unedited night jpeg, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after night portrait enhancement prompt, noise cleanup and neon colour balance in 2026
+Before and after night portrait enhancement prompt, noise cleanup and neon colour balance
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — dark grainy night portrait with colour blotches, mixed streetlight cast and crushed shadows
@@ -1514,7 +1514,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a dark grainy underexposed night portrait with colour blotches, mixed streetlight cast and crushed shadows; right side shows the clean professional after result with accurate skin, open shadows, neon glow kept and soft city bokeh. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NIGHT PORTRAIT" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a dark grainy underexposed night portrait with colour blotches, mixed streetlight cast and crushed shadows; right side shows the clean professional after result with accurate skin, open shadows, neon glow kept and soft city bokeh. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NIGHT PORTRAIT" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading, HD Enhance
@@ -1528,7 +1528,7 @@ Night portrait prompt brightens dark faces, removes colour-blotchy noise and kee
 ## Prompt #20
 
 **1 · POST TITLE**
-Premium Cinematic Color Grading Prompt for Photos (2026)
+Premium Cinematic Color Grading Prompt for Photos
 
 **2 · INTRODUCTION**
 A film-grade colour pass that turns a flat neutral capture into a graded movie frame with teal-and-orange separation, filmic contrast and smooth highlight rolloff. Made for photographers, reel editors and brand teams building one consistent look across a campaign. You get mood, protected skin tones, deep balanced blacks and a reusable grade signature.
@@ -1537,7 +1537,7 @@ A film-grade colour pass that turns a flat neutral capture into a graded movie f
 An ungraded photo straight out of camera with a dull flat profile, low contrast with no separation between subject and wall, muddy grey lifeless midtones, neutral uninspired colour with a faint green-magenta drift from auto white balance, washed dull skin with no warmth, soft blown highlight on the window edge with abrupt hard clipping instead of rolloff, blocked shadows losing fabric detail, plain everyday living room scene with no atmosphere, visible colour banding across the large flat wall area, slight digital noise in the shadow region, entirely unedited flat log-style capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after cinematic color grading prompt, teal orange film look with deep blacks 2026
+Before and after cinematic color grading prompt, teal orange film look with deep blacks
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — flat ungraded capture with grey midtones, hard clipped highlights and banding on walls
@@ -1594,7 +1594,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat ungraded capture with grey midtones, hard clipped highlights and banding on a large wall; right side shows the clean professional after result with teal orange filmic contrast, protected skin and smooth highlight rolloff. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CINEMATIC GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat ungraded capture with grey midtones, hard clipped highlights and banding on a large wall; right side shows the clean professional after result with teal orange filmic contrast, protected skin and smooth highlight rolloff. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "CINEMATIC GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -1612,7 +1612,7 @@ Premium cinematic color grading prompt for teal-orange separation, filmic contra
 ## Prompt #21
 
 **1 · POST TITLE**
-Professional Sharpness and Clarity Enhancement (2026)
+Professional Sharpness and Clarity Enhancement
 
 **2 · INTRODUCTION**
 A whole-frame sharpness prompt that recovers crisp edges, micro-contrast and readable texture on soft or downsized images without halos, ringing or crunchy noise. Built for product shooters, print sellers and anyone rescuing a slightly missed-focus file. You get clean optical clarity, smooth flat tones and tack-sharp detail that still looks photographed.
@@ -1621,7 +1621,7 @@ A whole-frame sharpness prompt that recovers crisp edges, micro-contrast and rea
 A soft, slightly out-of-focus photograph of a leather handbag on a wooden studio table, mushy indistinct edges where the handle meets the background, blurry stitching and unreadable embossed branding, hair and dust specks across the surface left unretouched, fabric lining with no visible weave, hazy overall low clarity from a missed focus ring, flat even room light with no contrast modelling, gentle chromatic fringing along the high-contrast top edge, faint jpeg blocking across the shadowed table, milky washed highlights on the window side, ordinary unedited smartphone capture with low detail and soft texture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after sharpness enhancement prompt, crisp edges and micro-contrast without halos in 2026
+Before and after sharpness enhancement prompt, crisp edges and micro-contrast without halos
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — soft low-clarity product frame with blurry stitching, hazy edges and jpeg blocking
@@ -1678,7 +1678,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a soft low-clarity product frame with blurry stitching, hazy edges and jpeg blocking; right side shows the clean professional after result with crisp edges, recovered texture and smooth noise-free tones. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SHARPNESS FIX" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a soft low-clarity product frame with blurry stitching, hazy edges and jpeg blocking; right side shows the clean professional after result with crisp edges, recovered texture and smooth noise-free tones. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SHARPNESS FIX" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, HD Enhance
@@ -1687,12 +1687,12 @@ Photo Editing, Photo Retouch, HD Enhance
 professional-sharpness-enhancement-prompt
 
 **13 · SEARCH DESCRIPTION**
-Professional sharpness prompt recovers crisp edges and micro-contrast without halos or noise. Clean detail-first clarity editing for 2026.
+Professional sharpness prompt recovers crisp edges and micro-contrast without halos or noise. Clean detail-first clarity editing.
 
 ## Prompt #22
 
 **1 · POST TITLE**
-AI Face Restoration and Reconstruction Prompt (2026)
+AI Face Restoration and Reconstruction Prompt
 
 **2 · INTRODUCTION**
 A face-first reconstruction pass that rebuilds blurry, pixelated or heavily compressed portraits into clear lifelike detail while locking the person's real identity. Made for archivists, genealogy hobbyists and anyone rescuing a tiny saved image. You get restored eyes, nose, mouth and skin structure with honest ageing, natural texture and no invented features.
@@ -1701,7 +1701,7 @@ A face-first reconstruction pass that rebuilds blurry, pixelated or heavily comp
 A very low-resolution blurry portrait of a smiling man cropped from a compressed chat app image, blocky pixel artefacts across the whole frame, smeared indistinct eyes with no visible iris structure, a nose merged into the cheek, a mouth with a soft undefined edge, mushy skin with zero texture, heavy macroblocking around the hairline, colour blotching in the shadow under the chin, stair-stepped edges where the shoulder meets a busy wall, faint mosquito noise on the forehead, stretched artefacts from an old upsize, soft undefined jaw and ear, tiny thumbnail-scale detail everywhere, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after AI face restoration prompt, blurry pixelated portrait rebuilt with real identity kept in 2026
+Before and after AI face restoration prompt, blurry pixelated portrait rebuilt with real identity kept
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — tiny compressed portrait with pixel blocks, smeared eyes and mushy undefined features
@@ -1758,7 +1758,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a tiny pixelated compressed portrait with smeared eyes, mushy skin and macroblocking; right side shows the clean professional after result with defined eyes, natural skin texture and preserved identity. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FACE RESTORE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a tiny pixelated compressed portrait with smeared eyes, mushy skin and macroblocking; right side shows the clean professional after result with defined eyes, natural skin texture and preserved identity. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FACE RESTORE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -1767,12 +1767,12 @@ Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 ai-face-restoration-reconstruction-prompt
 
 **13 · SEARCH DESCRIPTION**
-AI face restoration prompt rebuilds blurry pixelated portraits with real identity kept, natural skin texture and sharp detail for 2026.
+AI face restoration prompt rebuilds blurry pixelated portraits with real identity kept, natural skin texture and sharp detail.
 
 ## Prompt #23
 
 **1 · POST TITLE**
-Luxury Jewelry Photo Enhancement Prompt for Sellers (2026)
+Luxury Jewelry Photo Enhancement Prompt for Sellers
 
 **2 · INTRODUCTION**
 A catalog-grade jewelry retouch that restores sparkle to stones, cleans metal of dust and fingerprints and rebuilds reflections on a seamless premium background. Written for jewellers, resellers and product photographers shooting under household light. You get brilliant facets, accurate metal tone, razor edges and an advertisement-ready finish that sells the piece.
@@ -1781,7 +1781,7 @@ A catalog-grade jewelry retouch that restores sparkle to stones, cleans metal of
 A gold ring with a small diamond photographed on a kitchen table under flat dim ceiling light, dull lifeless metal with no sparkle or specular highlight, visible dust specks and fingerprint smudges across the band, tiny hairline scratches in the gold, weak gemstone brilliance with cloudy facets, muddy grey reflections of the room on the metal, greenish colour cast from mixed bulbs, a distracting background of a tissue box, keys and a cloth, uneven white balance making the gold look brassy, slight camera tilt and a soft focus miss on the stone, unedited smartphone photo, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after luxury jewelry photo enhancement prompt, sparkle and clean metal reflections in 2026
+Before and after luxury jewelry photo enhancement prompt, sparkle and clean metal reflections
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — dim flat jewelry shot with dust, fingerprints, dull metal and a cluttered table
@@ -1838,7 +1838,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a dull dim jewelry photo with dust, fingerprints, scratched metal and a cluttered kitchen table; right side shows the clean professional after result with sparkling facets, clean reflections and a seamless premium background. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "JEWELRY SPARKLE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a dull dim jewelry photo with dust, fingerprints, scratched metal and a cluttered kitchen table; right side shows the clean professional after result with sparkling facets, clean reflections and a seamless premium background. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "JEWELRY SPARKLE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning
@@ -1852,7 +1852,7 @@ Luxury jewelry photo prompt restores gemstone sparkle, cleans metal and rebuilds
 ## Prompt #24
 
 **1 · POST TITLE**
-Commercial Product Portrait Editing Prompt Guide (2026)
+Commercial Product Portrait Editing Prompt Guide
 
 **2 · INTRODUCTION**
 A commercial product retouch that turns a table-top snapshot into an ad-ready shot with clean studio light, accurate colour, defined materials and a premium seamless background. Built for D2C sellers, Amazon and Shopify listings and catalogue teams shooting on phones. You get crisp edges, honest colour, grounding shadow and a listing-ready file.
@@ -1861,7 +1861,7 @@ A commercial product retouch that turns a table-top snapshot into an ad-ready sh
 A skincare bottle photographed on a kitchen table under a single overhead bulb, flat uneven lighting with a harsh dark shadow behind the bottle, visible dust, fingerprints and a smeared label edge, dull plastic material with no defined texture or highlight, slight yellow colour cast from the bulb, a distracting background of a spice rack, a sponge and a fruit bowl, tilted vertical framing with the bottle base touching the frame edge, blown reflection on the cap losing all shape, soft focus on the printed text, ordinary unedited smartphone snapshot, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after commercial product portrait editing prompt, studio light and clean listing look 2026
+Before and after commercial product portrait editing prompt, studio light and clean listing look
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — flat kitchen-table product shot with harsh shadow, dust, cast and cluttered props
@@ -1918,7 +1918,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat kitchen-table product snapshot with harsh shadow, dust, colour cast and cluttered props; right side shows the clean professional after result with soft studio light, accurate colour and a grounded seamless backdrop. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PRODUCT SHOOT" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat kitchen-table product snapshot with harsh shadow, dust, colour cast and cluttered props; right side shows the clean professional after result with soft studio light, accurate colour and a grounded seamless backdrop. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PRODUCT SHOOT" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Background Change
@@ -1932,7 +1932,7 @@ Commercial product portrait prompt for clean studio lighting, accurate colour an
 ## Prompt #25
 
 **1 · POST TITLE**
-Editorial Magazine Cover Look Prompt for Portraits (2026)
+Editorial Magazine Cover Look Prompt for Portraits
 
 **2 · INTRODUCTION**
 A cover-ready portrait grade that combines polished skin, fashion lighting, rich tonal separation and deliberate negative space for masthead and cover lines. Made for independent models, brand lookbooks, podcast hosts and photographers pitching portfolio covers. You get a high-impact hero frame with luxury skin, expressive eyes and layout-safe composition.
@@ -1941,7 +1941,7 @@ A cover-ready portrait grade that combines polished skin, fashion lighting, rich
 A casual portrait of a young woman standing indoors under flat ordinary ceiling light, dull muted colours with no tonal separation, unsculpted features and a soft low-contrast face, plain everyday makeup with uneven brow edges and no lip definition, frizzy unstyled hair merging into the background, a busy distracting wall of stickers, a coat hook and a door frame filling every side of the head, zero headroom above the hair for typography, tight edge-to-edge framing with cropped shoulders, slightly tilted horizon, soft lifeless eyes with no catchlight, unedited snapshot, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after editorial magazine cover portrait prompt, luxury skin and cover-grade lighting 2026
+Before and after editorial magazine cover portrait prompt, luxury skin and cover-grade lighting
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — cramped casual portrait with flat light, dull colour and a cluttered sticker wall
@@ -1998,7 +1998,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a cramped casual portrait with flat light, dull colour, messy hair and a cluttered sticker wall; right side shows the clean professional after result with sculpted fashion light, luxury skin and clear typography space. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "COVER LOOK" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a cramped casual portrait with flat light, dull colour, messy hair and a cluttered sticker wall; right side shows the clean professional after result with sculpted fashion light, luxury skin and clear typography space. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "COVER LOOK" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -2012,7 +2012,7 @@ Editorial magazine cover prompt for luxury skin, fashion lighting and rich gradi
 ## Prompt #26
 
 **1 · POST TITLE**
-Travel Portrait Enhancement Prompt for Creators (2026)
+Travel Portrait Enhancement Prompt for Creators
 
 **2 · INTRODUCTION**
 A travel portrait retouch that fixes a dark subject against a blown sky, enriches scenery and keeps skin honest while the landscape gains depth and colour. Built for travel creators, couples and tour brands publishing destination galleries. You get balanced exposure, vivid believable skies, accurate skin and a polished magazine-quality sense of place.
@@ -2021,7 +2021,7 @@ A travel portrait retouch that fixes a dark subject against a blown sky, enriche
 A travel portrait of a man standing in front of a mountain viewpoint, his face and jacket underexposed and almost black against a completely blown pale white sky, flat dull scenery with no colour in the grass or rock, hazy low contrast from a bright morning, weak muted tones across the distant village rooftops, a harsh bright rim behind his shoulder causing a lens flare smudge, visible sensor noise in the dark jacket fabric, slightly tilted horizon cutting across the frame, litter and a tripod bag in the foreground, tourists half-cut at the frame edge, unedited phone photo with aggressive sharpening on the rocks, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after travel portrait enhancement prompt, balanced subject and vivid scenery grade in 2026
+Before and after travel portrait enhancement prompt, balanced subject and vivid scenery grade
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — dark underexposed traveller against a blown white sky with flat dull scenery
@@ -2078,7 +2078,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a dark underexposed traveller against a blown white sky with flat dull mountain scenery; right side shows the clean professional after result with a lit face, recovered sky detail and vivid believable landscape colour. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "TRAVEL GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a dark underexposed traveller against a blown white sky with flat dull mountain scenery; right side shows the clean professional after result with a lit face, recovered sky detail and vivid believable landscape colour. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "TRAVEL GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, HD Enhance
@@ -2092,7 +2092,7 @@ Travel portrait prompt balances a dark subject with a blown sky, enriches scener
 ## Prompt #27
 
 **1 · POST TITLE**
-Professional LinkedIn Profile Photo Editing Prompt (2026)
+Professional LinkedIn Profile Photo Editing Prompt
 
 **2 · INTRODUCTION**
 A profile-picture retouch built around avatar reality: crop, headroom, expression and clean light that still reads at tiny sizes. Made for job seekers, founders, recruiters and consulting teams replacing casual cropped photos. You get a confident approachable portrait, natural skin, neutral background and a square crop that never clips the face.
@@ -2101,7 +2101,7 @@ A profile-picture retouch built around avatar reality: crop, headroom, expressio
 A badly cropped casual photo of a woman reused as a work profile picture, the top of her head touching the frame edge with no headroom, one shoulder cut off by the crop, poor uneven indoor lighting with a hard bright patch on one cheek and a dark shadow on the other, slight green colour cast from a nearby plant, tired flat expression with only a half-smile, messy loose hair across one eye, a creased wrinkled collar, faintly stained teeth, dull skin with visible shine, a busy distracting home background of a sofa, laundry and a bright window behind her, heavy digital zoom softness from re-cropping an old image, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after LinkedIn profile photo editing prompt, clean crop and professional lighting fix in 2026
+Before and after LinkedIn profile photo editing prompt, clean crop and professional lighting fix
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — over-cropped casual photo with clipped head, patchy light and a cluttered home
@@ -2158,7 +2158,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows an over-cropped casual profile photo with a clipped head, patchy window light and a cluttered home background; right side shows the clean professional after result with even soft light, avatar-safe headroom and a neutral backdrop. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PROFILE PHOTO" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows an over-cropped casual profile photo with a clipped head, patchy window light and a cluttered home background; right side shows the clean professional after result with even soft light, avatar-safe headroom and a neutral backdrop. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PROFILE PHOTO" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Background Change
@@ -2172,7 +2172,7 @@ LinkedIn profile photo prompt for an avatar-safe crop, soft even light and natur
 ## Prompt #28
 
 **1 · POST TITLE**
-Luxury Wedding Cinematic Look Prompt for Albums (2026)
+Luxury Wedding Cinematic Look Prompt for Albums
 
 **2 · INTRODUCTION**
 A cinematic wedding grade that turns flat venue frames into opulent film imagery with warm gold highlights, deep controlled blacks and atmospheric glow. Built for wedding photographers selling premium albums and couples editing self-shot ceremony photos. You get emotional depth, protected gown detail, natural skin and a timeless movie-still mood.
@@ -2181,7 +2181,7 @@ A cinematic wedding grade that turns flat venue frames into opulent film imagery
 A wedding ceremony photo shot indoors under flat ambient house lighting, dull bluish-green colour cast over the whole frame, low contrast with grey muddy midtones, an ordinary-looking venue of folding chairs and a plastic-covered dance floor, washed-out florals with no petal separation, lost lace detail on the bride's gown that reads as a flat white blob, hard unflattering shadows under both faces from a ceiling fitting, no atmosphere or glow anywhere, a cluttered background with a standing speaker, cables, a water bottle and a guest raising a phone, slightly soft focus on the couple, lifted noisy blacks from a high-iso capture, unedited event photo, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after luxury wedding cinematic grading prompt, warm gold highlights and film mood in 2026
+Before and after luxury wedding cinematic grading prompt, warm gold highlights and film mood
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — flat blue-cast ceremony frame with muddy tones, washed gown detail and venue clutter
@@ -2238,7 +2238,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat blue-cast wedding frame with muddy tones, washed gown detail, venue clutter and lifted noisy blacks; right side shows the clean professional after result with golden cinematic light, deep blacks, glow and protected lace detail. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "WEDDING CINEMATIC" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat blue-cast wedding frame with muddy tones, washed gown detail, venue clutter and lifted noisy blacks; right side shows the clean professional after result with golden cinematic light, deep blacks, glow and protected lace detail. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "WEDDING CINEMATIC" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading, Wedding Edit
@@ -2252,7 +2252,7 @@ Luxury wedding cinematic prompt for warm gold grading, deep blacks and atmospher
 ## Prompt #29
 
 **1 · POST TITLE**
-Celebrity Red Carpet Portrait Glamour Prompt (2026)
+Celebrity Red Carpet Portrait Glamour Prompt
 
 **2 · INTRODUCTION**
 A star-quality portrait retouch that delivers event-camera glamour: crisp catchlights, polished skin, wardrobe shine, jewellery sparkle and a press-wall style backdrop. Made for artists, hosts, influencers and event photographers rescuing amateur candid shots. You get confident presence, high-fashion colour and a radiant awards-night finish.
@@ -2261,7 +2261,7 @@ A star-quality portrait retouch that delivers event-camera glamour: crisp catchl
 An ordinary portrait of a woman in a party dress photographed by a friend with a phone in a hotel corridor, harsh flat on-camera flash creating a bright blown chest area and a hard black shadow directly behind her on the wall, dull muted colours with no tonal separation, lifeless eyes with no catchlight and visible red-eye flecks, unsculpted features with a shiny forehead and nose, flat dull hair with frizzy edges merging into the background, no sparkle at all on her earrings or necklace, creased fabric on the dress, a distracting background of a fire exit sign, a trolley, a plant and open room doors, slightly tilted framing, lifted grey blacks and mild noise, unedited snapshot, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after celebrity red carpet portrait prompt, event-camera glamour polish and glow in 2026
+Before and after celebrity red carpet portrait prompt, event-camera glamour polish and glow
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — harsh flash corridor snapshot with black wall shadow, dull skin and no sparkle
@@ -2318,7 +2318,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a harsh flash hotel-corridor snapshot with a black wall shadow, dull skin, flat hair and no sparkle; right side shows the clean professional after result with crisp catchlights, polished skin, jewellery sparkle and a premium soft backdrop. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "RED CARPET" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a harsh flash hotel-corridor snapshot with a black wall shadow, dull skin, flat hair and no sparkle; right side shows the clean professional after result with crisp catchlights, polished skin, jewellery sparkle and a premium soft backdrop. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "RED CARPET" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -2332,7 +2332,7 @@ Celebrity red carpet portrait prompt for crisp catchlights, polished skin, real 
 ## Prompt #30
 
 **1 · POST TITLE**
-Classic 35mm Film Look Portrait Editing Prompt (2026)
+Classic 35mm Film Look Portrait Editing Prompt
 
 **2 · INTRODUCTION**
 An analog emulation pass that replaces clinical digital sharpness with fine-grain 35mm character: soft highlight rolloff, lifted blacks, organic warmth and gentle halation. Perfect for portrait shooters, brands chasing a nostalgic identity and anyone tired of sterile phone files. You get a timeless film frame with authentic skin, real grain and mood.
@@ -2341,7 +2341,7 @@ An analog emulation pass that replaces clinical digital sharpness with fine-grai
 A clinical over-digital portrait of a person shot on a modern camera with harsh digital sharpness, crunchy edge contrast on the hair and glasses, flat neutral colours with no warmth, a cold sterile white balance, blown highlight patches on the forehead with abrupt clipped rolloff, deep black shadows with no lifted detail, plastic-looking smoothed skin from in-camera noise reduction, no grain or texture anywhere, ordinary even room light with no mood, a plain boring wall background, over-processed crisp look with visible sharpening haloes along every edge, lifeless contrast and no atmosphere, unedited digital photo, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after classic 35mm film look portrait prompt, organic grain and soft highlight rolloff 2026
+Before and after classic 35mm film look portrait prompt, organic grain and soft highlight rolloff
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — sterile digital portrait with crunchy edges, clipped highlights and no grain
@@ -2398,7 +2398,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a sterile digital portrait with crunchy edges, clipped highlights, cold tones and no grain; right side shows the clean professional after result with soft highlight rolloff, lifted blacks, warm organic colour and fine film grain. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FILM LOOK" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a sterile digital portrait with crunchy edges, clipped highlights, cold tones and no grain; right side shows the clean professional after result with soft highlight rolloff, lifted blacks, warm organic colour and fine film grain. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "FILM LOOK" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -2416,7 +2416,7 @@ Classic 35mm film look prompt for soft highlight rolloff, fine organic grain and
 ## Prompt #31
 
 **1 · POST TITLE**
-Glamour Beauty Dish Retouch Prompt for Skin (2026)
+Glamour Beauty Dish Retouch Prompt for Skin
 
 **2 · INTRODUCTION**
 A beauty-campaign retouch that rebuilds the signature beauty-dish look: soft yet punchy falloff, one crisp round catchlight and sculpted cheekbones over glowing skin. Made for cosmetologists, bridal artists, models and beauty brands shooting under ordinary lights. You get luminous luxury skin with real pores, refined makeup detail and elegant studio contrast.
@@ -2425,7 +2425,7 @@ A beauty-campaign retouch that rebuilds the signature beauty-dish look: soft yet
 A beauty test portrait of a woman under flat undefined room lighting with a single bare bulb overhead, no shaping falloff and no catchlight in either eye, dull uneven complexion with visible shine across the forehead and nose, undefined cheekbones swallowed by flat light, lifeless tired eyes with faint red rims, faded smeared mascara and powder that has broken through, chapped lipstick with a dry patchy edge, no glow or highlight structure anywhere, a plain cluttered background of a curtain, a folding chair and a hanging towel, mild sensor noise in the shadowed jaw area, ordinary unedited snapshot straight from camera, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after glamour beauty dish retouch prompt, sculpted glow and crisp catchlights in 2026
+Before and after glamour beauty dish retouch prompt, sculpted glow and crisp catchlights
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — flat bare-bulb beauty test with shiny skin, no catchlight and broken makeup
@@ -2481,7 +2481,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat bare-bulb beauty test portrait with shiny skin, no catchlights, dull complexion and a cluttered curtain background; right side shows the clean professional after result with soft sculpted falloff, one round catchlight in each eye and glowing campaign skin. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BEAUTY DISH" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat bare-bulb beauty test portrait with shiny skin, no catchlights, dull complexion and a cluttered curtain background; right side shows the clean professional after result with soft sculpted falloff, one round catchlight in each eye and glowing campaign skin. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BEAUTY DISH" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch
@@ -2495,7 +2495,7 @@ Glamour beauty dish retouch prompt for soft sculpted light, crisp catchlights an
 ## Prompt #32
 
 **1 · POST TITLE**
-Maternity Portrait Soft Glow Editing Prompt (2026)
+Maternity Portrait Soft Glow Editing Prompt
 
 **2 · INTRODUCTION**
 A maternity portrait edit that trades harsh cold indoor light for warm, tender, luminous softness while keeping the mother's real body and skin completely honest. Built for maternity photographers, husbands shooting at home and studios delivering gallery albums. You get a gentle glow, creamy pastel tones, flowing fabric and an emotional, timeless frame.
@@ -2504,7 +2504,7 @@ A maternity portrait edit that trades harsh cold indoor light for warm, tender, 
 A maternity portrait of a pregnant woman standing by a window in a bedroom, shot under harsh cold uneven indoor lighting with a strong bluish cast, hard shadow cutting across her face and under the chin, flat heavy contrast that makes the dress read as one dull shapeless block of fabric, creased and bunched maternity gown with visible elastic marks on the skin, dull tired complexion with dry patches on the lips, no glow or softness anywhere in the frame, a cluttered background of an unmade bed, a hanging jacket, a laundry basket and a half-open door, slight tilt, mild noise in the shadowed wall, ordinary unedited photo, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after maternity portrait soft glow editing prompt, warm pastel light and tender mood 2026
+Before and after maternity portrait soft glow editing prompt, warm pastel light and tender mood
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — cold harsh-lit maternity frame with blue cast, blocked shadows, creased gown and clutter
@@ -2560,7 +2560,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a cold harsh-lit maternity frame with a blue cast, blocked shadows, a creased gown and a cluttered bedroom behind; right side shows the clean professional after result with warm soft glow, creamy pastel tones and flowing fabric detail. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "MATERNITY GLOW" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a cold harsh-lit maternity frame with a blue cast, blocked shadows, a creased gown and a cluttered bedroom behind; right side shows the clean professional after result with warm soft glow, creamy pastel tones and flowing fabric detail. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "MATERNITY GLOW" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -2574,7 +2574,7 @@ Maternity portrait prompt for warm soft glow, creamy pastel grading and honest b
 ## Prompt #33
 
 **1 · POST TITLE**
-Newborn and Baby Portrait Softening Editing Prompt (2026)
+Newborn and Baby Portrait Softening Editing Prompt
 
 **2 · INTRODUCTION**
 A gentle newborn retouch that calms redness, blotchiness and harsh light while keeping fragile baby skin texture exactly as it is. Written for newborn photographers, home session shooters and parents printing albums themselves. You get soft warm tones, clean pastel colour, a peaceful mood and completely natural, unretouched-looking baby skin.
@@ -2583,7 +2583,7 @@ A gentle newborn retouch that calms redness, blotchiness and harsh light while k
 A close-up portrait of a sleeping newborn on a folded blanket, photographed under harsh uneven window light that casts a hard shadow line across the small face, bright red blotchy uneven skin with patchy newborn rashes around the cheeks, forehead and neck folds, dry flaking skin on the chin, a strong cold colour cast making the lips look blue-grey, flat heavy contrast that crushes detail in the swaddle folds, visible sensor noise across the dark background, distracting household clutter of a laundry basket, charging cable and a plastic bottle at the frame edge, slight camera tilt and soft focus on one tiny hand, ordinary unedited snapshot, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after newborn baby portrait softening prompt, calm redness with natural baby skin texture 2026
+Before and after newborn baby portrait softening prompt, calm redness with natural baby skin texture
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — harsh-lit newborn close-up with red blotchy skin, cold cast and cluttered background
@@ -2640,7 +2640,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a harsh-lit newborn close-up with red blotchy skin, a cold blue cast, crushed swaddle shadow and cluttered household background; right side shows the clean professional after result with calm even tone, soft warm pastel light and preserved delicate texture. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NEWBORN SOFT" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a harsh-lit newborn close-up with red blotchy skin, a cold blue cast, crushed swaddle shadow and cluttered household background; right side shows the clean professional after result with calm even tone, soft warm pastel light and preserved delicate texture. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "NEWBORN SOFT" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -2654,7 +2654,7 @@ Newborn portrait prompt calms redness and harsh light with soft pastel warmth wh
 ## Prompt #34
 
 **1 · POST TITLE**
-Dramatic Black and White Portrait Conversion (2026)
+Dramatic Black and White Portrait Conversion
 
 **2 · INTRODUCTION**
 A monochrome conversion that replaces flat colour mush with a full grayscale range: deep but readable blacks, luminous highlights, sculpted contrast and fine film grain. Made for fine-art printers, actors needing comps and photographers building a dramatic portfolio series. You get gallery-quality black-and-white depth where texture, eyes and shadow all still carry detail.
@@ -2663,7 +2663,7 @@ A monochrome conversion that replaces flat colour mush with a full grayscale ran
 A flat colour portrait of a man under even low-contrast office lighting, dull washed-out warm tones with no separation between face and pale wall, weak tonal range where skin, shirt and background all sit at the same grey brightness, no shadow drama and no highlight structure, lifeless soft eyes with no catchlight, limp undefined cheekbones, a busy colour background of a noticeboard, a hanging jacket and a printed poster with readable text, slight yellowish cast from fluorescent tubes, heavy digital noise reduction smoothing the skin, mild banding across the flat wall, ordinary unedited snapshot, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after dramatic black and white portrait prompt, deep blacks and full grayscale range 2026
+Before and after dramatic black and white portrait prompt, deep blacks and full grayscale range
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — flat colour office portrait with no tonal separation, weak contrast and busy background
@@ -2720,7 +2720,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat colour office portrait with no tonal separation, weak contrast, washed-out skin and a busy background; right side shows the clean professional after result with deep readable blacks, luminous highlights, sculpted contrast and fine grain. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "MONOCHROME DRAMA" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat colour office portrait with no tonal separation, weak contrast, washed-out skin and a busy background; right side shows the clean professional after result with deep readable blacks, luminous highlights, sculpted contrast and fine grain. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "MONOCHROME DRAMA" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -2734,7 +2734,7 @@ Dramatic black and white portrait prompt for full grayscale range, sculpted cont
 ## Prompt #35
 
 **1 · POST TITLE**
-Teeth Whitening and Smile Enhancement Prompt (2026)
+Teeth Whitening and Smile Enhancement Prompt
 
 **2 · INTRODUCTION**
 A smile retouch that cleans and brightens teeth honestly: shade lifted, stains reduced, translucency and gum health preserved so nobody sees the edit. Built for dentists, photographers, bridal teams and anyone publishing a smiling headshot. You get a confident natural smile, believable enamel texture, defined lips and consistent lighting around the mouth.
@@ -2743,7 +2743,7 @@ A smile retouch that cleans and brightens teeth honestly: shade lifted, stains r
 A close-up smiling portrait of a man with visibly stained yellowed teeth, uneven shade where the front teeth are brighter than the corners, coffee and tobacco discolouration along the gum line, a small dark gap and chipped edge on one tooth, dull dry chapped lips with a cracked texture and peeling skin at the corner of the mouth, flat dim indoor lighting that puts the whole mouth area into shadow with no highlight, slight redness and puffiness along the gums, a faint shine of saliva catching light awkwardly on one tooth, ordinary flat indoor smartphone snapshot with mild noise, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after teeth whitening and smile enhancement prompt, natural believable shade lift in 2026
+Before and after teeth whitening and smile enhancement prompt, natural believable shade lift
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — dim close-up smile with stained yellowed teeth, uneven shade and dry chapped lips
@@ -2800,7 +2800,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a dim close-up smile with stained yellowed teeth, uneven shade, dry chapped lips and a shadowed mouth area; right side shows the clean professional after result with natural bright enamel, healthy gums and defined lips. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SMILE ENHANCE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a dim close-up smile with stained yellowed teeth, uneven shade, dry chapped lips and a shadowed mouth area; right side shows the clean professional after result with natural bright enamel, healthy gums and defined lips. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SMILE ENHANCE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning
@@ -2814,7 +2814,7 @@ Teeth whitening prompt brightens stained teeth subtly while keeping enamel textu
 ## Prompt #36
 
 **1 · POST TITLE**
-Outdoor Lifestyle Portrait Polish Prompt for Brands (2026)
+Outdoor Lifestyle Portrait Polish Prompt for Brands
 
 **2 · INTRODUCTION**
 An outdoor portrait polish that balances a shaded subject against a bright sky, keeps foliage honest and adds campaign-quality clarity without neon greens. Built for lifestyle brands, travel couples, family photographers and creators shooting between buildings and trees. You get even light on the face, natural colour, gentle depth and a sunlit authentic finish.
@@ -2823,7 +2823,7 @@ An outdoor portrait polish that balances a shaded subject against a bright sky, 
 An outdoor lifestyle portrait of a woman standing under a large tree on a bright afternoon, her face and shirt sitting in deep uneven shade while the background street behind her is brightly overexposed, dappled harsh patches of sunlight falling across her forehead and shoulder, dull flat outdoor colours with muddy yellowish greens in the leaves, a pale washed sky with no tonal gradation, no glow or depth anywhere in the frame, a distracting background of parked scooters, a plastic chair, a hanging clothesline and an open shop shutter, slightly tilted horizon, visible jpeg banding in the bright sky area, soft detail loss in the shadowed jacket fabric, ordinary unedited phone photo with aggressive sharpening, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after outdoor lifestyle portrait polish prompt, balanced shade and natural green colour 2026
+Before and after outdoor lifestyle portrait polish prompt, balanced shade and natural green colour
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — shaded underexposed subject against a blown street background with dull muddy greens
@@ -2880,7 +2880,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows an underexposed shaded subject against a blown bright street background with muddy dull greens, dappled hotspots and clutter; right side shows the clean professional after result with balanced light, natural foliage colour, soft depth and removed distractions. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "LIFESTYLE POLISH" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows an underexposed shaded subject against a blown bright street background with muddy dull greens, dappled hotspots and clutter; right side shows the clean professional after result with balanced light, natural foliage colour, soft depth and removed distractions. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "LIFESTYLE POLISH" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, HD Enhance
@@ -2894,7 +2894,7 @@ Outdoor lifestyle portrait prompt balances a shaded subject with a bright sky, k
 ## Prompt #37
 
 **1 · POST TITLE**
-Headshot Background Replacement Prompt for Profiles (2026)
+Headshot Background Replacement Prompt for Profiles
 
 **2 · INTRODUCTION**
 A headshot background swap that masks hair and shoulders properly, matches colour temperature and drops the subject onto a clean studio sweep with a real shadow. Made for corporate teams, remote workers, speakers and dating profiles shot at home against clutter. You get a seamless composite nobody can call out as fake, at any zoom level.
@@ -2903,7 +2903,7 @@ A headshot background swap that masks hair and shoulders properly, matches colou
 A professional-looking headshot of a man photographed in front of a messy home background, an open doorway with a dark hallway behind his left shoulder, cluttered shelves holding a water bottle, tangled charging cables, a stack of papers and a hanging jacket, a bright window punching out the right edge of the frame, mismatched ambient light with a cool cast from the window and a warm bulb glow on one side of the face, flat even light on the face with no separation from the wall, visible household paint texture and a taped poster corner behind his head, his loose shirt collar merging into the busy background, slight motion softness at the hair edge where strands overlap the shelf, unedited snapshot, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after headshot background replacement prompt, clean studio sweep and matched light in 2026
+Before and after headshot background replacement prompt, clean studio sweep and matched light
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — headshot against a cluttered home doorway and shelves with mismatched mixed light
@@ -2960,7 +2960,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a headshot against a cluttered home doorway and shelves with mismatched mixed lighting and busy objects; right side shows the clean professional after result on a smooth gradient studio sweep with matched light, soft hair edges and a grounded contact shadow. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BACKGROUND SWAP" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a headshot against a cluttered home doorway and shelves with mismatched mixed lighting and busy objects; right side shows the clean professional after result on a smooth gradient studio sweep with matched light, soft hair edges and a grounded contact shadow. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "BACKGROUND SWAP" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Background Change
@@ -2969,12 +2969,12 @@ Photo Editing, Photo Retouch, Background Change
 headshot-background-replacement-prompt
 
 **13 · SEARCH DESCRIPTION**
-Headshot background replacement prompt for clean studio sweeps with precise hair masking, matched light and a grounded natural shadow 2026.
+Headshot background replacement prompt for clean studio sweeps with precise hair masking, matched light and a grounded natural shadow.
 
 ## Prompt #38
 
 **1 · POST TITLE**
-Vintage Retro Color Grade Prompt for Photos (2026)
+Vintage Retro Color Grade Prompt for Photos
 
 **2 · INTRODUCTION**
 A 1970s-inspired fade that mutes saturation, warms the highlights, cools the shadows and lifts the blacks while adding grain, halation and gentle light leaks. Made for lifestyle brands, wedding films, musicians and creators building a nostalgic identity. You get aged analogue colour that keeps skin believable instead of looking like a filter preset.
@@ -2983,7 +2983,7 @@ A 1970s-inspired fade that mutes saturation, warms the highlights, cools the sha
 A clean modern over-digital photograph of a couple walking through a street market, crisp sterile sharpness with crunchy edge contrast on hair and signage, punchy highly saturated colours in the fruit stalls and shop fronts, high clinical contrast with deep black shadows and clipped white highlights, cold neutral white balance from auto settings, no grain or warmth anywhere in the frame, aggressive in-camera noise reduction smoothing skin into plastic, contemporary smartphone computational look with slight HDR glow along the rooflines, a busy background of bright advertising posters with readable modern branding, flat even daylight with no atmosphere, raw unedited digital image, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after vintage retro color grade prompt, faded 70s tones with grain and light leaks 2026
+Before and after vintage retro color grade prompt, faded 70s tones with grain and light leaks
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — sterile sharp digital frame with saturated colour, clipped highlights and no grain
@@ -3040,7 +3040,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a sterile over-sharp digital frame with punchy saturated colour, clipped highlights, crushed blacks and no grain; right side shows the clean professional after result with faded warm 1970s tones, matte lifted blacks, fine grain and a soft edge light leak. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "RETRO GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a sterile over-sharp digital frame with punchy saturated colour, clipped highlights, crushed blacks and no grain; right side shows the clean professional after result with faded warm 1970s tones, matte lifted blacks, fine grain and a soft edge light leak. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "RETRO GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -3054,7 +3054,7 @@ Vintage retro color grade prompt for faded 1970s tones, matte lifted blacks, fin
 ## Prompt #39
 
 **1 · POST TITLE**
-Body Contour and Pose Refinement Prompt for Full Body (2026)
+Body Contour and Pose Refinement Prompt for Full Body
 
 **2 · INTRODUCTION**
 A restrained full-body retouch that smooths creased clothing, fixes bunched fabric and tidies posture while explicitly refusing to reshape the body itself. Built for fashion lookbooks, e-commerce teams, bridal shoots and personal stylists. You get polished drape, clean lines, even skin tone and flattering light, with proportions exactly as they were photographed.
@@ -3063,7 +3063,7 @@ A restrained full-body retouch that smooths creased clothing, fixes bunched fabr
 A full-body portrait of a woman standing in a casual fitting-room pose, visibly wrinkled and bunched dress fabric across the torso and hips with deep crease shadows, a twisted hem and one flipped seam, awkward collapsed posture with one shoulder rolled forward, uneven lighting that leaves the legs in shade while the chest is bright, stray flyaway hair across both arms, uneven skin tone with visible dry patches on the elbows and shins, a creased belt digging into the fabric, distracting background of a mirrored wall, a discarded plastic cover, shoe boxes and a hanging cloth, slightly tilted framing cutting one foot off at the frame edge, ordinary unedited snapshot, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after body contour and pose refinement prompt, fabric smoothing with honest proportions 2026
+Before and after body contour and pose refinement prompt, fabric smoothing with honest proportions
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — full-body frame with bunched creased fabric, collapsed posture and uneven lighting
@@ -3120,7 +3120,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a full-body frame with bunched creased fabric, collapsed posture, uneven light across the figure and a cluttered fitting-room mirror; right side shows the clean professional after result with smooth drape, tidy lines, balanced light and completely unchanged body proportions. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "POSE REFINEMENT" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a full-body frame with bunched creased fabric, collapsed posture, uneven light across the figure and a cluttered fitting-room mirror; right side shows the clean professional after result with smooth drape, tidy lines, balanced light and completely unchanged body proportions. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "POSE REFINEMENT" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning
@@ -3134,7 +3134,7 @@ Body contour and pose refinement prompt smooths creased fabric and evens light w
 ## Prompt #40
 
 **1 · POST TITLE**
-Eye Enhancement and Iris Detail Prompt for Portraits (2026)
+Eye Enhancement and Iris Detail Prompt for Portraits
 
 **2 · INTRODUCTION**
 A dedicated eye pass that rebuilds iris structure, clears redness from the sclera, sharpens the lash line and places believable catchlights without any glowing AI stare. Made for headshot photographers, beauty retouchers, jewellers of gaze in bridal work and profile-photo sellers. You get bright expressive eyes with honest colour, real moisture and clean detail.
@@ -3143,7 +3143,7 @@ A dedicated eye pass that rebuilds iris structure, clears redness from the scler
 An extreme close-up of a person's eyes that look dull, flat and lifeless, muddy low-detail irises with no visible fibre structure and a soft indistinct limbal ring, slightly red bloodshot whites with visible veins and a yellowish patch in one corner, no catchlight reflections at all from the flat room light, soft undefined lashes with a couple of clumped strands and a smeared lower lid line, faint dark shadowing under both eyes, pale dry lid skin with a flaking edge near one brow, flat weak frontal lighting that gives the iris no depth or sparkle, mild jpeg artefacts around the lash line from a low-resolution smartphone capture, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after eye enhancement and iris detail prompt, natural catchlights and clean sclera in 2026
+Before and after eye enhancement and iris detail prompt, natural catchlights and clean sclera
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — flat close-up eyes with muddy irises, bloodshot whites and no catchlight reflections
@@ -3200,7 +3200,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows flat lifeless close-up eyes with muddy low-detail irises, bloodshot whites, no catchlights and clumped lashes; right side shows the clean professional after result with defined iris fibres, clean sclera, separated lashes and soft natural catchlights. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "EYE DETAIL" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows flat lifeless close-up eyes with muddy low-detail irises, bloodshot whites, no catchlights and clumped lashes; right side shows the clean professional after result with defined iris fibres, clean sclera, separated lashes and soft natural catchlights. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "EYE DETAIL" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, HD Enhance
@@ -3218,7 +3218,7 @@ Eye enhancement prompt rebuilds iris detail, clears sclera redness and adds natu
 ## Prompt #41
 
 **1 · POST TITLE**
-Hair Detail and Shine Enhancement for Portrait Photos (2026)
+Hair Detail and Shine Enhancement for Portrait Photos
 
 **2 · INTRODUCTION**
 A hair-first retouch that rebuilds gloss, strand separation and colour depth instead of painting white streaks on top of the file. Made for salon owners, bridal artists, beauty photographers and haircare brands shooting portraits. You get luminous, healthy-looking hair with real movement, a clean silhouette and a texture that survives full-zoom print inspection.
@@ -3227,7 +3227,7 @@ A hair-first retouch that rebuilds gloss, strand separation and colour depth ins
 A portrait of a woman with dull lifeless frizzy hair that looks dry and unwritten-about, a wide frizz halo standing out against the wall behind her head, no shine or dimension anywhere on the crown, flat muddy colour with a brassy faded mid-length, tangled uncombed strands crossing her cheek and eyeline, a visible split end cluster at one shoulder, flattened hair shape under harsh overhead lighting, greasy-looking scalp showing through a wide parting, stray baby hairs sticking out on both sides, plain painted room background with a light switch and a taped receipt, soft low-detail smartphone rendering with heavy in-camera noise reduction, ordinary unedited snapshot, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after hair detail and shine enhancement prompt, glossy salon-quality strands and colour depth 2026
+Before and after hair detail and shine enhancement prompt, glossy salon-quality strands and colour depth
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — dull frizzy flat hair with no shine, a wide frizz halo and strands falling across the face
@@ -3284,7 +3284,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows dull flat frizzy hair with no shine, a wide halo of stray strands and tangled hair crossing the face; right side shows the clean professional after result with crown gloss, defined strands, deep colour and a tidy silhouette. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "HAIR SHINE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows dull flat frizzy hair with no shine, a wide halo of stray strands and tangled hair crossing the face; right side shows the clean professional after result with crown gloss, defined strands, deep colour and a tidy silhouette. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "HAIR SHINE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, HD Enhance
@@ -3298,7 +3298,7 @@ Hair shine enhancement prompt rebuilds gloss, strand separation and colour depth
 ## Prompt #42
 
 **1 · POST TITLE**
-Real Estate Interior Enhancement Prompt for Listings (2026)
+Real Estate Interior Enhancement Prompt for Listings
 
 **2 · INTRODUCTION**
 An interior edit that fixes dark corners, blown windows and leaning walls for property listings, then brightens the room without faking daylight or inventing furniture. Built for agents, Airbnb hosts, interior designers and listing photographers. You get clean verticals, visible views, accurate white balance and a spacious trustworthy frame buyers believe.
@@ -3307,7 +3307,7 @@ An interior edit that fixes dark corners, blown windows and leaning walls for pr
 A real estate interior photo of a living room shot on a phone in the late afternoon, dark underexposed corners in the left foreground and beneath the window sill, harsh blown-out windows showing pure white with no visible view or frame detail, strongly tilted vertical lines with the wall and door frame leaning right, a warm orange colour cast from mixed tungsten and daylight, flat dull ambient light across the carpet, heavy noise in the shadow areas of the ceiling and sofa underside, a cluttered corner with a charging cable, a shoe and a half-filled water glass on the table, a closed curtain edge intruding at the frame border, dull yellowish white walls, cramped uninviting narrow feel with visible jpeg banding, unedited snapshot, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after real estate interior enhancement prompt, balanced windows and straight verticals for listings 2026
+Before and after real estate interior enhancement prompt, balanced windows and straight verticals for listings
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — dim listing interior with black corners, blown white windows, warm cast and leaning walls
@@ -3364,7 +3364,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a dim listing interior with black corners, blown white windows, an orange cast and clearly leaning wall lines; right side shows the clean professional after result with a visible window view, true whites, even light and straight verticals. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "LISTING EDIT" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a dim listing interior with black corners, blown white windows, an orange cast and clearly leaning wall lines; right side shows the clean professional after result with a visible window view, true whites, even light and straight verticals. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "LISTING EDIT" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -3378,7 +3378,7 @@ Real estate interior prompt fixes blown windows, leaning verticals and orange ca
 ## Prompt #43
 
 **1 · POST TITLE**
-Food Photography Editing Prompt for Appetizing Menus (2026)
+Food Photography Editing Prompt for Appetizing Menus
 
 **2 · INTRODUCTION**
 A food edit that brings back gloss, fresh colour and juicy highlights while cleaning smudges and softening a distracting table. Made for restaurants, cloud kitchens, food bloggers and delivery listings shooting under whatever light the counter has. You get menu-ready dishes that look edible and accurate, never plastic, wax or artificially saturated.
@@ -3387,7 +3387,7 @@ A food edit that brings back gloss, fresh colour and juicy highlights while clea
 A plated restaurant dish photographed under flat dim yellowish kitchen lighting, dull lifeless colour with a strong yellow cast over the whole frame, no glossy highlights so the sauce looks matte and cold, visibly congealed fat on the rim and a smear of sauce dragged across the plate edge, scattered crumbs and a wet drip ring on the table, a greasy fingerprint on the ceramic, a blurred waiter's arm and a stacked tray intruding at the right edge, a busy sharp-focus background of tiled wall, order tickets and a plastic salt shaker, flat unshaped shadows directly under the plate, crushed dull greens in the garnish, over-processed smartphone colour with soft mushy detail in the food texture, ordinary unedited phone photo, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after food photography editing prompt, glossy fresh colour and clean plates for menus 2026
+Before and after food photography editing prompt, glossy fresh colour and clean plates for menus
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — dull matte dish under yellow light with smeared plate rim, crumbs and a busy background
@@ -3444,7 +3444,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a dull matte plated dish under yellow light with smeared rims, crumbs, fingerprints and a busy sharp background; right side shows the clean professional after result with glossy fresh colour, a spotless plate and softly blurred table. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "APPETIZING EDIT" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a dull matte plated dish under yellow light with smeared rims, crumbs, fingerprints and a busy sharp background; right side shows the clean professional after result with glossy fresh colour, a spotless plate and softly blurred table. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "APPETIZING EDIT" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, Color Grading
@@ -3458,7 +3458,7 @@ Food photography editing prompt restores gloss, true ingredient colour and clean
 ## Prompt #44
 
 **1 · POST TITLE**
-Pet Portrait Enhancement for Fur and Eye Detail (2026)
+Pet Portrait Enhancement for Fur and Eye Detail
 
 **2 · INTRODUCTION**
 A pet retouch that sharpens fur into readable individual hairs, adds moisture and catchlights to dull eyes, and softens a chaotic home background. Made for pet photographers, groomers, vets, breeders and memorial print sellers. You get a lively gallery-quality portrait with honest coat texture, balanced light and a face full of personality.
@@ -3467,7 +3467,7 @@ A pet retouch that sharpens fur into readable individual hairs, adds moisture an
 A pet portrait of a dog sitting on a living room floor shot under flat dim indoor ceiling light, dull matted fur with no shine and visible clumping along the flank, patchy blown highlight on the nose and none anywhere on the coat, soft blurry focus with mushy detail across the whiskers and ear edges, flat brown eyes with no catchlight and a slight cloudy reflection, a dull washed-out colour cast over the whole frame, visible tear staining and a dry flaky patch near one ear, busy distracting background of a sofa, tangled charging cables, a shoe pile, laundry basket and a bright doorway punching out the top corner, no depth of field at all, heavy smartphone noise in the shadowed fur, ordinary unedited snapshot, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after pet portrait enhancement prompt, crisp fur texture and bright lively eyes with catchlights 2026
+Before and after pet portrait enhancement prompt, crisp fur texture and bright lively eyes with catchlights
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — flat dull pet portrait with matted fur, no catchlights and a cluttered room behind
@@ -3524,7 +3524,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a dull flat pet portrait with matted fur, blurry whiskers, lifeless eyes with no catchlight and a cluttered living room behind; right side shows the clean professional after result with layered fur, bright matched catchlights and soft background falloff. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PET PORTRAIT" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a dull flat pet portrait with matted fur, blurry whiskers, lifeless eyes with no catchlight and a cluttered living room behind; right side shows the clean professional after result with layered fur, bright matched catchlights and soft background falloff. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "PET PORTRAIT" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, HD Enhance
@@ -3538,7 +3538,7 @@ Pet portrait enhancement prompt rebuilds layered fur, bright catchlights and sof
 ## Prompt #45
 
 **1 · POST TITLE**
-Sun Flare Summer Color Grade Prompt for Travel Photos (2026)
+Sun Flare Summer Color Grade Prompt for Travel Photos
 
 **2 · INTRODUCTION**
 A summer mood grade that turns a flat overcast frame into warm sunlit colour using directional glow, honest lens flare, haze and lifted shadows. Built for travel creators, beach brands, resorts and family photographers posting holiday libraries. You get golden energy, lush greens and sun-kissed skin that still look like the day you shot it.
@@ -3547,7 +3547,7 @@ A summer mood grade that turns a flat overcast frame into warm sunlit colour usi
 An outdoor travel photo shot under flat cool overcast light, dull muted colours across the whole frame, cold bluish grey skin with no warmth at all, drab dark greens in the palms and hedges, a pale featureless white sky with no tonal gradation, low-energy gloomy flat mood, no warm sunlight and no flare anywhere, weak grey shadows directly under the subject, wet-looking dull sand and concrete, a hazy distant treeline with no atmospheric separation, slightly noisy shadows from an underexposed phone capture, visible jpeg banding in the flat sky, a washed-out blue towel and unreadable signage in the background, unedited phone photo, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after sun flare summer color grade prompt, warm golden light with soft natural haze 2026
+Before and after sun flare summer color grade prompt, warm golden light with soft natural haze
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — flat cool overcast travel frame with grey skin, drab greens and a featureless white sky
@@ -3604,7 +3604,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat cool overcast travel frame with grey skin, drab dark greens, a featureless white sky and no warmth; right side shows the clean professional after result with golden directional light, restrained flare, lush natural greens and soft haze. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SUMMER GLOW" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat cool overcast travel frame with grey skin, drab dark greens, a featureless white sky and no warmth; right side shows the clean professional after result with golden directional light, restrained flare, lush natural greens and soft haze. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SUMMER GLOW" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -3618,7 +3618,7 @@ Sun flare summer color grade prompt adds warm directional light, soft haze and l
 ## Prompt #46
 
 **1 · POST TITLE**
-Street Photography Urban Grade Prompt for City Mood (2026)
+Street Photography Urban Grade Prompt for City Mood
 
 **2 · INTRODUCTION**
 A gritty urban grade that gives flat daylight city frames cool shadows, warm highlights, deeper blacks and honest concrete texture. Made for street photographers, travel storytellers, skate and sneaker brands shooting on foot. You get documentary atmosphere with visible grain, balanced mixed lighting and preserved signage, never a polished hollow filter look.
@@ -3627,7 +3627,7 @@ A gritty urban grade that gives flat daylight city frames cool shadows, warm hig
 A city street photograph shot in flat even midday daylight, dull washed-out colour across the whole frame, low contrast with no separation between subject and background, grey muddy asphalt and pale featureless concrete with no texture, lifeless flat shadows directly under pedestrians, a bright blown shopfront reflection on the left, an unbalanced green plastic bin and a discarded cup in the foreground, a leaning lamppost and a tangled mess of overhead cables, wet stain patches on the wall, slight jpeg softness in distant faces, cold neutral auto white balance from a phone camera, a modern readable advertising poster dominating the background, ordinary uninspired snapshot with heavy in-camera sharpening, unedited phone photo, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after street photography urban grade prompt, moody contrast and gritty concrete texture 2026
+Before and after street photography urban grade prompt, moody contrast and gritty concrete texture
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — flat washed city frame with no contrast, muddy grey concrete and foreground litter
@@ -3684,7 +3684,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat washed-out city frame with no contrast, muddy grey concrete, blown shopfront and foreground litter; right side shows the clean professional after result with cool deep shadows, warm highlights, gritty restored texture and removed litter. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "URBAN GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat washed-out city frame with no contrast, muddy grey concrete, blown shopfront and foreground litter; right side shows the clean professional after result with cool deep shadows, warm highlights, gritty restored texture and removed litter. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "URBAN GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -3698,7 +3698,7 @@ Street photography urban grade prompt builds moody contrast, gritty texture and 
 ## Prompt #47
 
 **1 · POST TITLE**
-Soft Glamour Skin Glow Prompt for Romantic Portraits (2026)
+Soft Glamour Skin Glow Prompt for Romantic Portraits
 
 **2 · INTRODUCTION**
 A diffusion-style glamour glow that wraps the whole portrait in airy bloom, then holds skin texture, eyes and lips sharp inside it. Made for bridal albums, romantic anniversary sessions, beauty creators and engagement sets. You get luminous dewy skin, pastel harmony and a dreamy filter finish without fog or fake plastic faces.
@@ -3707,7 +3707,7 @@ A diffusion-style glamour glow that wraps the whole portrait in airy bloom, then
 A portrait of a woman under flat harsh unflattering indoor lighting, dull tired-looking complexion with visible dry patches and uneven redness across the cheeks, hard dark shadows under the brows, nose and chin from a small overhead source, no glow or dewy finish anywhere on the skin, drab muted colour with a slightly green cast from an old room bulb, tight crunchy contrast on pores and fine lines, shiny uneven oil patches on the forehead and nose sides, dull lifeless hair edge against a plain beige wall, visible noise in the shadowed neck area, a distracting coat hook and taped notice in the background, over-smoothed smartphone portrait mode blurring one ear, ordinary unedited phone photo, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after soft glamour skin glow prompt, dreamy diffusion bloom with dewy luminous skin 2026
+Before and after soft glamour skin glow prompt, dreamy diffusion bloom with dewy luminous skin
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — flat harsh indoor portrait with dull tired skin, hard shadows and green cast
@@ -3764,7 +3764,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a harsh flat portrait with dull tired skin, hard shadows, uneven oily shine and a green cast against a plain wall; right side shows the clean professional after result with airy bloom, dewy even skin, pastel harmony and sharp eyes. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SOFT GLOW" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a harsh flat portrait with dull tired skin, hard shadows, uneven oily shine and a green cast against a plain wall; right side shows the clean professional after result with airy bloom, dewy even skin, pastel harmony and sharp eyes. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "SOFT GLOW" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
@@ -3778,7 +3778,7 @@ Soft glamour skin glow prompt wraps portraits in airy diffusion bloom while keep
 ## Prompt #48
 
 **1 · POST TITLE**
-High Key Bright Studio Portrait Editing Prompt Guide (2026)
+High Key Bright Studio Portrait Editing Prompt Guide
 
 **2 · INTRODUCTION**
 A high-key conversion that turns a dim, cast-tinted room portrait into a clean bright commercial frame with a truly white background and airy soft shadows. Built for branding studios, beauty ads, medical and coaching profiles selling confidence. You get fresh optimistic light, controlled white points and crisp faces with no clipped nose.
@@ -3787,7 +3787,7 @@ A high-key conversion that turns a dim, cast-tinted room portrait into a clean b
 A portrait of a man shot in a dim room with dark moody uneven lighting, heavy shadow falling across the left half of the face and under the jaw, a grey dingy wall background with visible paint roller streaks and a scuff mark, dull low contrast across the frame with slightly muddy washed-out clothing tones, a green-yellow colour cast from an old ceiling bulb, underexposed skin with visible texture noise in the shadows, a dark harsh shadow of the subject cast on the wall behind his shoulder, flat soft light on the face with no brightness or separation, a cluttered doorframe edge and a hanging cloth at the frame border, ordinary unedited snapshot with noise reduction smearing the ear detail, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after high key bright studio portrait editing prompt, clean white background and airy light 2026
+Before and after high key bright studio portrait editing prompt, clean white background and airy light
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — dim room portrait with heavy facial shadow, grey dingy wall and green-yellow cast
@@ -3844,7 +3844,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a dim portrait with heavy facial shadow, grey dingy wall, paint streaks and a green-yellow cast; right side shows the clean professional after result with a bright seamless white background, airy even light and fully detailed skin. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "HIGH KEY" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a dim portrait with heavy facial shadow, grey dingy wall, paint streaks and a green-yellow cast; right side shows the clean professional after result with a bright seamless white background, airy even light and fully detailed skin. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "HIGH KEY" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Background Change
@@ -3858,7 +3858,7 @@ High key studio portrait prompt brightens dim frames onto clean white while prot
 ## Prompt #49
 
 **1 · POST TITLE**
-Image Upscale and Resolution Boost Prompt for Prints (2026)
+Image Upscale and Resolution Boost Prompt for Prints
 
 **2 · INTRODUCTION**
 A resolution rebuild that recovers clean edges and believable micro-detail from small, heavily compressed files without painting fake texture. Made for print sellers, archivists, e-commerce teams and social creators reusing old assets. You get crisp print-ready output at your target size, with original colour, grain and identity completely intact.
@@ -3867,7 +3867,7 @@ A resolution rebuild that recovers clean edges and believable micro-detail from 
 A small low-resolution digital image pushed to a larger size, heavy blocky pixelation across the entire frame, visible jpeg compression squares in flat areas such as skin and sky, soft blurry mush where eyelashes and hair strands should separate, jagged staircase edges along a doorframe and a phone outline, smeared unreadable fine text on a product label, mushy facial features with an indistinct mouth corner and merged nostril edges, blotchy banding in the background wall, noise reduction artefacts creating a painted watercolour look over fabric, ringing halos along the highest contrast edges, overall soft low clarity with a flat faded contrast, tiny thumbnail-derived export resized roughly four times, ordinary degraded digital file, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after image upscale and resolution boost prompt, artefact-free print-ready detail 2026
+Before and after image upscale and resolution boost prompt, artefact-free print-ready detail
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — small pixelated low-resolution file with jpeg blocks, jagged edges and mushy features
@@ -3924,7 +3924,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a small pixelated low-resolution file with jpeg blocks, jagged staircase edges, mushy features and smeared label text; right side shows the clean professional after result with smooth tone, crisp continuous edges and natural recovered detail. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "UPSCALE BOOST" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a small pixelated low-resolution file with jpeg blocks, jagged staircase edges, mushy features and smeared label text; right side shows the clean professional after result with smooth tone, crisp continuous edges and natural recovered detail. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "UPSCALE BOOST" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
@@ -3933,12 +3933,12 @@ Photo Editing, Photo Retouch, Photo Cleaning, HD Enhance
 image-upscale-resolution-boost-prompt
 
 **13 · SEARCH DESCRIPTION**
-Image upscale prompt removes jpeg blocks and recovers clean edges for sharp print-ready files while keeping identity and colour 2026.
+Image upscale prompt removes jpeg blocks and recovers clean edges for sharp print-ready files while keeping identity and colour.
 
 ## Prompt #50
 
 **1 · POST TITLE**
-Cinematic Teal and Orange Hero Portrait Grade Prompt (2026)
+Cinematic Teal and Orange Hero Portrait Grade Prompt
 
 **2 · INTRODUCTION**
 A blockbuster hero grade that sculpts a flat face-lit portrait with directional key, rim separation, atmospheric haze and teal-orange colour while protecting skin. Made for founders, musicians, athletes, podcast posters and film key-art work. You get dramatic key-art presence with intense sharp eyes and skin that still looks human.
@@ -3947,7 +3947,7 @@ A blockbuster hero grade that sculpts a flat face-lit portrait with directional 
 A flat ordinary portrait of a man under even low-contrast room lighting, dull muted colours with no cinematic grade anywhere, weak soft shadow that gives the face no shape, a plain bright beige wall background with a visible light switch and a taped paper edge, no rim light or separation behind the shoulders, lifeless neutral expression lighting on a bored subject, slightly underexposed eyes with dull flat irises and no catchlight, faint yellow-green cast from a household bulb, soft undefined hair merging into the pale wall, mild noise in the shadowed collar area, an untidy visible cable running down the background, ordinary unedited snapshot with flat smartphone processing, photorealistic. Aspect Ratio: 3:2
 
 **4 · ALT TEXT — THUMBNAIL IMAGE**
-Before and after cinematic teal and orange hero portrait grade prompt with rim light and haze 2026
+Before and after cinematic teal and orange hero portrait grade prompt with rim light and haze
 
 **5 · ALT TEXT — BEFORE / AFTER IMAGES**
 Before Image Alt: Before editing — flat evenly lit portrait with no shape, dull colour, pale wall background and no rim
@@ -4004,7 +4004,7 @@ Tool-specific tips:
 • Flux: Use Flux.1-dev img2img with guidance scale 3.5
 
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Split-screen image: left side shows a flat evenly lit portrait with dull colour, no facial shape, a pale wall with a light switch and no rim separation; right side shows the clean professional after result with sculpted key light, teal shadows, warm skin, rim glow and soft haze. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "HERO GRADE" with "AI Tutorial 2026" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
+Split-screen image: left side shows a flat evenly lit portrait with dull colour, no facial shape, a pale wall with a light switch and no rim separation; right side shows the clean professional after result with sculpted key light, teal shadows, warm skin, rim glow and soft haze. Dark charcoal background (#1a1a2e) with thin purple divider line (#7c3aed). Bold text overlay "HERO GRADE" with "AI Editing Tutorial" below. Premium AI editing aesthetic, high contrast, 1200x630 px, clean readable typography.
 
 **11 · LABELS (SEO)**
 Photo Editing, Photo Retouch, Color Grading
