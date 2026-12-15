@@ -3,7 +3,7 @@
 **Audit date:** 2026-12-11  
 **Source reviewed:** uploaded `prompt-library-template-v5.0 (4).md` (229 lines; 18,931 bytes)  
 **Deliverable audited:** `prompt-library-template-v5.1.md` (284 lines; 20,788 bytes at audit time)  
-**Scope:** controlled template corrections only; no Engine source changes made for this task.
+**Scope:** controlled template corrections and wiring the v5.1 file into the Engine’s built-in template download; no parser behavior changes.
 
 ## Executive result
 
@@ -31,7 +31,7 @@
 
 ## Runtime/import test
 
-**Status: TESTED — limited to the Engine core parsing and validation routines.** A Node harness extracted the existing `normalizeImportedLibrary` and `PLX.validate` routines from the local `Prompt Library Engine v2.5.5.html`, imported the v5.1 Markdown text, and validated its single Prompt #1 sample.
+**Status: TESTED — limited to the Engine core parsing and validation routines.** A Node harness reconstructed the Engine’s embedded `TEMPLATE_TEXT`, verified it exactly matches `prompt-library-template-v5.1.md` (including its final newline), extracted the existing `normalizeImportedLibrary` and `PLX.validate` routines from `Prompt Library Engine v2.5.5.html`, imported that embedded Markdown, and validated its single Prompt #1 sample.
 
 - Parsed sample prompts: **1**
 - Parsed Step 4 variables: `SUBJECT TYPE`, `FACIAL AREA TO SCULPT`, `LIGHTING FEEL`

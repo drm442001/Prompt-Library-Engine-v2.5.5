@@ -2,7 +2,7 @@
 
 **Base:** uploaded `prompt-library-template-v5.0 (4).md`  
 **Release:** v5.1  
-**Change type:** controlled corrections; no redesign and no Engine/parser edits.
+**Change type:** controlled corrections; no redesign or parser behavior changes. The Engine’s built-in template download now serves the v5.1 file.
 
 ## Changes
 
@@ -13,6 +13,7 @@
 5. **Removed unsupported Flux specificity.** Replaced the Flux-specific setting claim with neutral wording requiring tested, tool-specific compatibility and avoiding invented settings.
 6. **Clarified year-free SEO requirements.** Removed publication-year suffix requirements while retaining genuine version strings such as `v2.5.5`; year-free permalink guidance remains.
 7. **Improved sample usability.** Made Prompt #1 sample title, introduction, permalink, and search description concrete and length-compliant, and kept the thumbnail fallback explanation outside variable-style brackets.
+8. **Wired the template into the Engine.** Replaced the embedded old template with the v5.1 content, updated the download filename to `prompt-library-template-v5.1.md`, and changed UI copy to refer to the generic 13-section template format. Parser behavior is unchanged.
 
 ## Preserved
 
