@@ -1,3757 +1,3011 @@
 # Wedding Edit Prompts (1-50)
 
-Motion Graphics Studio · MGS Prompt Library Engine v2.5.5 Enterprise Production
-
-Category: Photo Editing
-Subcategory: Wedding Edit
-
-Inspired by the Wedding Edit collection on Motion Graphics Studio: romantic, album-ready edits, with emphasis on realistic texture, identity preservation, local cleanup and cohesive colour. These 50 prompts are original, template-structured additions; the live category currently features examples such as wedding portrait grading, dress/veil cleaning and bridal makeup cleanup.
+Category: Wedding Edit
+Blog link: https://www.motiongraphicsstudio.com
+Structure: MGS Prompt Library Engine v2.5.5 Enterprise Production — 13-section format
 
 ---
+
 ## Prompt #1
 
 **1 · POST TITLE**
-Timeless Wedding Portrait Colour Correction Prompt
-
+Professional Bridal Portrait Skin Retouching Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you neutralise a green-blue venue cast and create a restrained timeless grade, while protecting both partners' real skin tones, expressions, gown lace and suit weave. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Your bridal portraits deserve flawless skin that still looks completely real. This AI editing prompt removes blemishes, evens tone, and softens shine while preserving every natural pore and fine texture. It delivers magazine-quality wedding portraits ready for albums, prints, and social media.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing mixed LED light has made skin cyan while the gown highlights look dull; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple's faces and clothing clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Close-up bridal portrait of [BRIDE LOOK] with [EYE DETAIL] under flat [LIGHTING MOOD] light with visible blemishes, uneven skin tone, oily shine on forehead and nose, faint under-eye shadows, dull background, shot on DSLR, raw unedited wedding photo, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing neutralise a green-blue venue cast and create a restrained timeless grade with…
-
+Bridal skin retouching before and after AI edit, blemishes removed with natural pores kept, wedding portrait editing result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Mixed led light has made skin cyan while the gown highlights look dull in an…
-After Image Alt: After wedding photo: Creamy highlights, gentle pastel roll-off and open shadows while preserving both…
-
+Before Image Alt: Raw bridal close-up with blemishes, oily shine and uneven skin tone before editing
+After Image Alt: Flawless bridal portrait with even natural skin tone and preserved pores after editing
 **6 · PROMPT**
-Edit this wedding photograph to neutralise a green-blue venue cast and create a restrained timeless grade. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple's faces and clothing, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Retouch this bridal portrait of [BRIDE LOOK] using professional frequency separation skin work. Remove blemishes, blackheads, and temporary marks while preserving natural pores, fine hair strands, and real skin texture. Even out skin tone, soften oily shine on the T-zone, brighten [EYE DETAIL] subtly, and keep makeup color accuracy intact. Sculpt gently with dodge and burn around cheekbones and jawline without changing facial identity. Maintain soft [LIGHTING MOOD] lighting mood across the face, neck, and shoulders with seamless blending. Deliver a magazine-ready wedding portrait with seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+plastic skin, waxy over-smoothed face, blurred pores, airbrushed doll texture, distorted facial features, fake symmetry, changed eye color, oversaturated makeup, orange skin tint, halos around hair, banding, sharpening artifacts, watermark, text overlay, cartoon look, 3D render effect
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; instruction-based retouching keeps the rest of the frame untouched.
+- Adobe Firefly — Recommended; Photo mode preserves pore texture at subtle strength.
+- Leonardo — Suitable; Canvas inpainting works well at low denoise.
+- Flux — Suitable; Flux.1-dev guidance 3.5 keeps facial identity stable.
+- Midjourney — Limited; style raw needs low stylize to avoid face re-render.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.5.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: mixed LED light has made skin cyan while the gown highlights look dull.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the bridal portrait at highest resolution and crop to head-and-shoulders.
+Step 2: Upload into img2img or Generative Edit, paste this prompt, keep edit strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = neutralise a green-blue venue cast and create a restrained timeless grade / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = both partners' real skin tones, expressions, gown lace and suit weave / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = creamy highlights, gentle pastel roll-off and open shadows / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [BRIDE LOOK] = classic bridal / modern minimal / reception glam
+  -> [EYE DETAIL] = soft kohl eyes / nude eye makeup / smoky reception eyes
+  -> [LIGHTING MOOD] = warm tungsten glow / soft window light / diffused flash
+Step 5: Generate 3-4 variations and compare at 100% zoom.
+Step 6: Refine using the negative prompt if texture looks artificial.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Even natural skin tone
+→ Preserved pores and fine texture
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Keep makeup color unchanged
+• Sharp focus on eyes and jewelry
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side raw bridal portrait with blemishes and shine, right side clean retouched result with natural skin, dark charcoal background with rose gold divider, bold text overlay, premium wedding editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Portrait Editing, Skin Retouch, wedding-editing, before-after
 **12 · PERMALINK**
-timeless-wedding-portrait-colour-correction
-
+professional-bridal-portrait-skin-retouching-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to neutralise a green-blue venue cast and create a restrained; preserve natural detail for polished, album-ready results.
-
+AI bridal skin retouching prompt that removes blemishes and oily shine while keeping pores intact for natural magazine-quality wedding portraits.
 
 ---
 
 ## Prompt #2
 
 **1 · POST TITLE**
-Luxury Wedding Cinematic Album Grade Prompt
-
+Wedding Couple Photo Natural Glow Enhancement Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you shape a polished luxury-film colour grade with controlled contrast, while protecting gown texture, dark suit detail, rings and venue architecture. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Wedding couple photos often lose their warmth under flat reception lighting. This prompt adds a natural radiant glow to skin, outfits, and highlights without any artificial shine. Both faces keep their real identity and texture while the image gains a soft cinematic warmth.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing flat room light, clipped whites and distracting colour spill flatten the scene; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple, rings and venue clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding couple portrait of [COUPLE OUTFIT] with a [GLOW FINISH] look in front of a [BACKDROP TYPE] backdrop under dull mixed lighting with flat grey skin tone, weak highlights, noisy shadows and lifeless background, straight-out-of-camera raw file, unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing shape a polished luxury-film colour grade with controlled contrast with natural…
-
+Wedding couple natural glow enhancement before and after edit, radiant skin with real texture kept, AI wedding photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Flat room light, clipped whites and distracting colour spill flatten the scene in an…
-After Image Alt: After wedding photo: Warm golden highlights, deep but readable blacks and subtle fine grain while…
-
+Before Image Alt: Dull wedding couple portrait with flat grey skin tone and weak highlights before editing
+After Image Alt: Radiant wedding couple portrait with warm natural glow and preserved texture after editing
 **6 · PROMPT**
-Edit this wedding photograph to shape a polished luxury-film colour grade with controlled contrast. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple, rings and venue, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Enhance this wedding couple portrait of [COUPLE OUTFIT] with a natural radiant glow workflow. Lift skin luminosity gently using dodge and burn, add a soft [GLOW FINISH] glow finish to highlights on faces and outfits, and recover warmth in midtones without pushing saturation. Brighten eyes and jewelry sparkle subtly, keep fabric texture and embroidery threads sharp, and balance white balance so skin stays true to life. Refine the [BACKDROP TYPE] backdrop with soft depth so the couple remains the clear focus. Preserve facial identity, fine hair detail, and natural pores throughout. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+plastic shine, oily glare, waxy skin, blurred pores, oversaturated orange tones, halo glow, neon tint, distorted faces, changed outfit color, crushed shadows, banding, HDR artifacts, watermark, text overlay, cartoon render, fake lens flare
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; natural glow instruction edits keep identity intact.
+- Adobe Firefly — Suitable; subtle Photo mode strength adds glow without re-render.
+- Flux — Suitable; Flux.1-dev guidance 3.5 balances warmth well.
+- Leonardo — Suitable; Canvas enhancement at low denoise preserves texture.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: flat room light, clipped whites and distracting colour spill flatten the scene.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the couple photo at highest resolution with original color profile.
+Step 2: Upload into img2img or Generative Edit, paste this prompt, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = shape a polished luxury-film colour grade with controlled contrast / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = gown texture, dark suit detail, rings and venue architecture / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = warm golden highlights, deep but readable blacks and subtle fine grain / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [COUPLE OUTFIT] = red lehenga and sherwani / ivory gown and tuxedo / pastel saree and kurta
+  -> [GLOW FINISH] = soft golden hour / candlelight warm / clean studio glow
+  -> [BACKDROP TYPE] = floral stage / palace courtyard / open garden lawn
+Step 5: Generate 3-4 variations and compare skin tone at 100% zoom.
+Step 6: Refine with the negative prompt if highlights look artificial.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Warm radiant skin glow
+→ True-to-life outfit colors
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Keep white balance natural
+• Soft highlight rolloff on faces
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side dull raw couple portrait with flat lighting, right side glowing warm couple result, deep maroon background with gold divider, bold elegant text overlay, premium wedding aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Color Grading, HD Enhance, wedding-editing, before-after
 **12 · PERMALINK**
-luxury-wedding-cinematic-album-grade
-
+wedding-couple-photo-natural-glow-enhancement-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to shape a polished luxury-film colour grade with controlled; preserve natural detail for polished, album-ready results.
-
+AI wedding couple glow prompt that adds radiant natural light to skin and outfits while keeping real texture and true facial identity intact.
 
 ---
 
 ## Prompt #3
 
 **1 · POST TITLE**
-Natural Bridal Skin Retouch With Real Texture Prompt
-
+Bridal Jewelry Detail Enhancement AI Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you retouch temporary blemishes and uneven shine without redesigning the face, while protecting pores, fine lines, makeup placement and the bride's identity. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Bridal jewelry deserves sharp sparkle in every wedding photograph. This prompt enhances gold, diamond, and stone details while keeping realistic metal tones and natural reflections. The result is crisp, luxurious, and true to life, perfect for close-up bridal portraits and album spreads.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing flash shine, small blemishes and patchy foundation distract from the portrait; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the bride's face and makeup clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Bridal close-up of [JEWELRY TYPE] in [METAL TONE] under soft indoor light with dull metal finish, blurred stone facets, weak sparkle, slight motion softness on edges, raw wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing retouch temporary blemishes and uneven shine without redesigning the face with…
-
+Bridal jewelry enhancement before and after AI edit, gold and diamond sparkle sharpened, wedding photo editing result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Flash shine, small blemishes and patchy foundation distract from the portrait in an…
-After Image Alt: After wedding photo: Even natural skin with soft highlights and authentic texture while preserving pores,…
-
+Before Image Alt: Dull bridal jewelry with blurred stone facets and weak sparkle before editing
+After Image Alt: Crisp bridal jewelry with sharp sparkle and realistic metal tones after editing
 **6 · PROMPT**
-Edit this wedding photograph to retouch temporary blemishes and uneven shine without redesigning the face. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the bride's face and makeup, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Enhance the bridal [JEWELRY TYPE] in this wedding close-up with precision detail work. Sharpen stone facets, restore crisp edges of gold work, and rebuild natural sparkle in [METAL TONE] metal tones without adding fake glitter. Use micro-contrast and clarity selectively on jewelry only, keep skin and fabric soft and untouched. Correct white balance so gold reads warm and authentic, recover highlights on polished surfaces, and remove dullness from shadowed metal areas. Preserve realistic reflections, engraved detailing, and the original design of every piece. Keep the bride's face identity and skin texture fully intact. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+fake glitter, oversharpened edges, blown-out highlights, plastic gold, neon yellow metal, color fringing, distorted jewelry shapes, changed gemstone color, halo artifacts, blurred skin, waxy face, oversaturation, watermark, text overlay, cartoon metal, 3D render look
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; selective detail instruction keeps skin untouched.
+- Leonardo — Recommended; Canvas upscaling sharpens facets cleanly.
+- Adobe Firefly — Suitable; subtle structure boost at Photo mode.
+- Flux — Suitable; Flux.1-dev guidance 3.5 holds fine metal detail.
+- Midjourney — Limited; strong stylize can over-glow metal highlights.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: flash shine, small blemishes and patchy foundation distract from the portrait.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the bridal close-up at highest resolution, crop to jewelry focus area.
+Step 2: Upload into img2img or detail enhancement mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = retouch temporary blemishes and uneven shine without redesigning the face / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = pores, fine lines, makeup placement and the bride's identity / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = even natural skin with soft highlights and authentic texture / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [JEWELRY TYPE] = kundan necklace set / diamond choker / temple gold haar
+  -> [METAL TONE] = warm yellow gold / rose gold / antique matte gold
+Step 5: Generate 3-4 variations and compare facet sharpness at 100% zoom.
+Step 6: Refine with the negative prompt if sparkle looks synthetic.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Sharp stone facets
+→ Authentic warm metal tone
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Mask skin areas before sharpening
+• Preserve engraved detailing
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side dull blurred bridal jewelry close-up, right side sparkling sharp gold jewelry result, black velvet background with gold divider, luxury text overlay, premium jewelry editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Photo Retouch, HD Enhance, wedding-editing, before-after
 **12 · PERMALINK**
-natural-bridal-skin-retouch-with-real-texture
-
+bridal-jewelry-detail-enhancement-ai-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to retouch temporary blemishes and uneven shine without; preserve natural detail for polished, album-ready results.
-
+AI bridal jewelry enhancement prompt that sharpens gold and diamond details while keeping natural sparkle, texture, and realistic metal tones.
 
 ---
 
 ## Prompt #4
 
 **1 · POST TITLE**
-Wedding Veil and Dress Detail Cleaning Prompt
-
+Mehndi Hands Close-Up Detail Enhancement Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you clean fabric marks and repair small veil or gown distractions, while protecting lace repeat, bead placement, translucency, drape and original silhouette. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Mehndi hands are the heart of every wedding close-up, and they deserve crisp, rich detail. This prompt deepens henna lines, evens skin tone, and enhances bangle sparkle without losing natural texture. Your mehndi photos will look rich, warm, and print-ready.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing grass marks, lint, travel creases and a few snags interrupt the fabric; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the gown, veil and train clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Close-up of [SKIN TONE] bridal hands in [HAND POSE] with [MEHNDI STYLE] mehndi under flat indoor light, faded henna lines, uneven skin tone, dull bangles, slight motion softness, raw wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing clean fabric marks and repair small veil or gown distractions with natural…
-
+Mehndi hands detail enhancement before and after AI edit, henna lines deepened with natural skin kept, wedding photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Grass marks, lint, travel creases and a few snags interrupt the fabric in an…
-After Image Alt: After wedding photo: Clean believable fabric with softly restored folds while preserving lace repeat,…
-
+Before Image Alt: Faded mehndi hands with dull henna lines and uneven skin tone before editing
+After Image Alt: Rich mehndi hands with deep henna lines and warm even skin after editing
 **6 · PROMPT**
-Edit this wedding photograph to clean fabric marks and repair small veil or gown distractions. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the gown, veil and train, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Enhance this mehndi hand close-up with [HAND POSE] hands showing [MEHNDI STYLE] mehndi design. Deepen the henna lines to a rich natural stain color, sharpen intricate pattern details, and clean smudged edges without redrawing the design. Even out [SKIN TONE] skin tone across fingers and palms, soften dryness and fine lines gently, and keep real skin texture and fingerprints visible. Add subtle warmth to the overall grade, enhance bangle and ring sparkle naturally, and keep nail color true to life. Preserve every original curve of the mehndi pattern. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+redesigned mehndi pattern, fake henna color, neon green stain, plastic skin, waxy palms, blurred fingerprints, distorted fingers, extra fingers, oversaturated orange skin, sharpening halos, banding, watermark, text overlay, cartoon hands, 3D render texture
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; detail instruction preserves original mehndi pattern.
+- Adobe Firefly — Recommended; Photo mode keeps skin texture natural.
+- Leonardo — Suitable; Canvas inpainting at low denoise cleans edges well.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.5.
+- Midjourney — Limited; can redraw mehndi patterns at high stylize.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: grass marks, lint, travel creases and a few snags interrupt the fabric.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the hand close-up at highest resolution, crop around the mehndi area.
+Step 2: Upload into img2img or Generative Edit, keep edit strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = clean fabric marks and repair small veil or gown distractions / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = lace repeat, bead placement, translucency, drape and original silhouette / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = clean believable fabric with softly restored folds / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [HAND POSE] = open palm / holding garland / ring exchange
+  -> [MEHNDI STYLE] = traditional bridal / arabic minimal / rajasthani dense
+  -> [SKIN TONE] = fair / wheatish / dusky
+Step 5: Generate 3-4 variations and compare pattern accuracy at 100% zoom.
+Step 6: Refine with the negative prompt if henna lines look redrawn.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Rich natural henna stain
+→ Even skin with real texture
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Never redraw the mehndi design
+• Keep bangle colors authentic
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side faded raw mehndi hands close-up, right side rich deep henna detail result, warm maroon background with gold divider, festive text overlay, premium wedding editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Photo Retouch, Portrait Editing, wedding-editing, before-after
 **12 · PERMALINK**
-wedding-veil-and-dress-detail-cleaning
-
+mehndi-hands-close-up-detail-enhancement-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to clean fabric marks and repair small veil or gown distractions; preserve natural detail for polished, album-ready results.
-
+AI mehndi hands enhancement prompt that deepens henna lines and evens skin tone while keeping natural texture and true pattern detail sharp.
 
 ---
 
 ## Prompt #5
 
 **1 · POST TITLE**
-Bridal Makeup Smudge Cleanup Photo Prompt
-
+Wedding Saree Fabric Texture Preservation Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you remove makeup transfer and small cosmetic smudges carefully, while protecting liner direction, lip outline, blush placement and natural skin texture. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Wedding sarees carry rich embroidery that flat editing often destroys. This prompt cleans and enhances the fabric while preserving every thread, zari line, and weave texture. Colors stay authentic, details stay sharp, and the bride's outfit looks luxurious in every frame.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing mascara transfer, lipstick at the mouth corner and flash-set powder are visible; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the eyes, lips and cheek makeup clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Bride in a [COLOR FAMILY] colored [FABRIC TYPE] wedding saree with [EMBROIDERY STYLE] embroidery under mixed indoor light, dull fabric color, blurred zari threads, lint and dust on fabric, slight color cast, raw wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing remove makeup transfer and small cosmetic smudges carefully with natural…
-
+Wedding saree fabric texture preservation before and after edit, embroidery threads sharpened, authentic color AI result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Mascara transfer, lipstick at the mouth corner and flash-set powder are visible in…
-After Image Alt: After wedding photo: Precise cleanup that still looks like the artist's original makeup while preserving…
-
+Before Image Alt: Dull wedding saree with blurred zari threads and color cast before editing
+After Image Alt: Rich wedding saree with sharp embroidery texture and authentic color after editing
 **6 · PROMPT**
-Edit this wedding photograph to remove makeup transfer and small cosmetic smudges carefully. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the eyes, lips and cheek makeup, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Enhance this wedding saree of [FABRIC TYPE] fabric with [EMBROIDERY STYLE] embroidery while preserving the original weave and thread structure. Restore rich [COLOR FAMILY] color tones with accurate saturation, sharpen zari and thread work selectively, and remove lint, dust, and small fabric blemishes without smoothing the texture. Correct the color cast so the saree reads true to life under venue lighting, recover detail in shadowed pleats, and keep the drape fall natural. Preserve the bride's skin texture and jewelry detail untouched. Maintain sharp focus across the pallu and border work. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+smoothed fabric texture, blurred embroidery threads, fake satin sheen, oversaturated color, neon red, color bleeding onto skin, lost zari detail, plastic drape, warped pleats, banding, sharpening halos, watermark, text overlay, cartoon fabric, 3D render cloth
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; texture-preserving instruction keeps weave detail intact.
+- Adobe Firefly — Suitable; Photo mode color correction holds fabric detail.
+- Leonardo — Suitable; Canvas cleanup at low denoise removes lint well.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders thread texture faithfully.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: mascara transfer, lipstick at the mouth corner and flash-set powder are visible.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the saree photo at highest resolution, crop to show fabric detail clearly.
+Step 2: Upload into img2img or Generative Edit, keep edit strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = remove makeup transfer and small cosmetic smudges carefully / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = liner direction, lip outline, blush placement and natural skin texture / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = precise cleanup that still looks like the artist's original makeup / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [FABRIC TYPE] = silk kanjeevaram / banarasi brocade / georgette designer
+  -> [EMBROIDERY STYLE] = heavy zari work / thread resham work / sequin and stone work
+  -> [COLOR FAMILY] = deep maroon / royal red / emerald green
+Step 5: Generate 3-4 variations and compare thread sharpness at 100% zoom.
+Step 6: Refine with the negative prompt if fabric looks smoothed.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Sharp embroidery threads
+→ Authentic saree color tones
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Preserve weave texture completely
+• Keep skin and jewelry untouched
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side dull raw saree with blurred embroidery, right side rich sharp fabric texture result, deep red background with gold divider, elegant text overlay, premium wedding editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Photo Retouch, HD Enhance, wedding-editing, before-after
 **12 · PERMALINK**
-bridal-makeup-smudge-cleanup-photo
-
+wedding-saree-fabric-texture-preservation-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to remove makeup transfer and small cosmetic smudges carefully; preserve natural detail for polished, album-ready results.
-
+AI wedding saree editing prompt that preserves embroidery texture and restores authentic fabric color while removing lint and color cast.
 
 ---
 
 ## Prompt #6
 
 **1 · POST TITLE**
-Wedding Reception Candlelight Colour Edit Prompt
-
+Groom Sherwani Texture and Detail Enhancement Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you balance warm candlelight while retaining romantic ambient warmth, while protecting true complexion, candle flames, floral colour and black attire. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+A groom's sherwani deserves crisp fabric detail and rich, true color in wedding photos. This prompt enhances texture, embroidery, and accessories without smoothing the weave or changing the design. The final image looks sharp, regal, and ready for the wedding album.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing orange casts overwhelm faces and the background loses shadow detail; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame faces and candlelit décor clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Groom in [GROOM ATTIRE] with [FABRIC DETAIL] detailing and [ACCESSORY SET] accessories under warm indoor light, dull fabric tone, blurred embroidery, weak accessory shine, noisy shadows, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing balance warm candlelight while retaining romantic ambient warmth with natural…
-
+Groom sherwani texture enhancement before and after edit, embroidery sharpened with fabric weave kept, wedding photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Orange casts overwhelm faces and the background loses shadow detail in an authentic…
-After Image Alt: After wedding photo: Warm ivory skin, luminous amber practical lights and soft contrast while preserving…
-
+Before Image Alt: Dull groom sherwani with blurred embroidery and weak accessory shine before editing
+After Image Alt: Sharp groom sherwani with rich embroidery detail and true fabric tone after editing
 **6 · PROMPT**
-Edit this wedding photograph to balance warm candlelight while retaining romantic ambient warmth. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to faces and candlelit décor, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Enhance this groom portrait wearing [GROOM ATTIRE] with [FABRIC DETAIL] detailing. Sharpen the fabric weave and embroidery thread work selectively, restore rich true-to-life color, and remove lint, dust, and small creases without flattening the texture. Improve the shine of the [ACCESSORY SET] accessories naturally, keep the groom's skin texture, beard detail, and facial identity fully intact, and balance the warm venue lighting so the outfit color reads accurate. Recover detail in shadowed folds, keep the silhouette crisp, and preserve the natural fabric drape across shoulders and chest. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+smoothed fabric, blurred embroidery, plastic sheen, oversaturated color, changed outfit design, waxy skin, distorted face, fake beard texture, halo edges, crushed shadows, banding, sharpening artifacts, watermark, text overlay, cartoon look, 3D render fabric
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; instruction-based detail work keeps fabric weave real.
+- Adobe Firefly — Recommended; Photo mode color accuracy suits sherwani tones.
+- Leonardo — Suitable; Canvas inpainting at low denoise cleans lint well.
+- Flux — Suitable; Flux.1-dev guidance 3.5 keeps identity stable.
+- Midjourney — Limited; high stylize can repaint fabric patterns.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.5.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: orange casts overwhelm faces and the background loses shadow detail.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the groom portrait at highest resolution, crop to chest-up framing.
+Step 2: Upload into img2img or Generative Edit, keep edit strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = balance warm candlelight while retaining romantic ambient warmth / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = true complexion, candle flames, floral colour and black attire / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = warm ivory skin, luminous amber practical lights and soft contrast / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [GROOM ATTIRE] = classic sherwani / indo-western bandhgala / designer kurta set
+  -> [FABRIC DETAIL] = heavy thread embroidery / subtle self weave / sequin panel work
+  -> [ACCESSORY SET] = brooch and safa / layered necklace and kalgi / pocket square and watch
+Step 5: Generate 3-4 variations and compare fabric detail at 100% zoom.
+Step 6: Refine with the negative prompt if weave looks smoothed.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Crisp embroidery and weave
+→ Accurate outfit color tone
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Keep beard and skin texture natural
+• Preserve original outfit design
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side dull raw groom sherwani photo, right side sharp rich fabric detail result, charcoal background with gold divider, regal text overlay, premium wedding editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Photo Retouch, Color Grading, wedding-editing, before-after
 **12 · PERMALINK**
-wedding-reception-candlelight-colour-edit
-
+groom-sherwani-texture-and-detail-enhancement-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to balance warm candlelight while retaining romantic ambient; preserve natural detail for polished, album-ready results.
-
+AI groom sherwani editing prompt that sharpens embroidery and fabric weave while restoring true outfit color and keeping skin texture natural.
 
 ---
 
 ## Prompt #7
 
 **1 · POST TITLE**
-Outdoor Wedding Harsh Sun Recovery Prompt
-
+Wedding Venue Background Cleanup Photo Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you recover harsh midday highlights and soften hard sun contrast, while protecting face shape, gown embroidery, foliage and the direction of sunlight. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Busy wedding venues often hide clutter and equipment behind beautiful moments. This prompt carefully cleans distracting background elements while keeping the decor, lighting, and atmosphere fully authentic. The couple stays sharp and untouched while the venue looks polished, elegant, and perfectly staged.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing forehead and dress are blown while eye sockets and suit shadows are harsh; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple in direct sunlight clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding couple at [VENUE TYPE] venue with [CLUTTER TYPE] clutter in the background under [TIME OF DAY] light, distracting elements, messy edges, uneven exposure, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing recover harsh midday highlights and soften hard sun contrast with natural…
-
+Wedding venue background cleanup before and after edit, clutter removed with decor kept natural, AI photo editing result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Forehead and dress are blown while eye sockets and suit shadows are harsh in an…
-After Image Alt: After wedding photo: Balanced daylight with gentle open shadows and clean whites while preserving face…
-
+Before Image Alt: Messy wedding venue background with clutter and distracting objects before editing
+After Image Alt: Clean polished wedding venue background with natural decor after editing
 **6 · PROMPT**
-Edit this wedding photograph to recover harsh midday highlights and soften hard sun contrast. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple in direct sunlight, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Clean the background of this wedding photo taken at a [VENUE TYPE] venue while keeping the couple in the foreground completely untouched. Remove [CLUTTER TYPE] clutter and distracting objects, patch the affected areas with matching [TIME OF DAY] lighting, wall texture, and floor pattern so the fill looks invisible. Preserve the original decor, drapes, flowers, and ambient lighting mood. Keep the couple's faces, outfits, skin texture, and shadows natural and identical to the original. Fix uneven exposure in the background and straighten tilted horizons subtly. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+cloned background patterns, repeated tiles, smeared walls, mismatched lighting, warped decor, floating objects, cutout edges around couple, changed couple face, distorted architecture, blurred flowers, banding, halos, watermark, text overlay, cartoon background, 3D render venue
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; generative fill removes clutter with matched lighting.
+- Adobe Firefly — Recommended; Generative Fill blends venue textures convincingly.
+- Leonardo — Suitable; Canvas inpainting works well on defined clutter areas.
+- Stable Diffusion — Suitable; inpainting CFG 7-8 keeps surrounding decor intact.
+- Flux — Limited; large-area fills can mismatch repeated decor patterns.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: forehead and dress are blown while eye sockets and suit shadows are harsh.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the venue photo at highest resolution, note the clutter regions.
+Step 2: Mask the clutter areas, paste this prompt into Generative Fill or inpainting.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = recover harsh midday highlights and soften hard sun contrast / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = face shape, gown embroidery, foliage and the direction of sunlight / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = balanced daylight with gentle open shadows and clean whites / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [VENUE TYPE] = banquet hall / open lawn mandap / palace courtyard
+  -> [CLUTTER TYPE] = photographer equipment / extra chairs and bags / wiring and stands
+  -> [TIME OF DAY] = warm evening / bright afternoon / golden hour
+Step 5: Generate 3-4 variations and compare fill edges at 100% zoom.
+Step 6: Refine with the negative prompt if patched areas look repeated.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Clean distraction-free background
+→ Untouched natural couple
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Mask couple edges carefully
+• Match lighting direction in fills
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side raw venue photo with clutter and equipment, right side clean polished venue result, dark teal background with warm gold divider, bold text overlay, premium editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Object Removal, Background Replacement, wedding-editing, background-clean
 **12 · PERMALINK**
-outdoor-wedding-harsh-sun-recovery
-
+wedding-venue-background-cleanup-photo-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to recover harsh midday highlights and soften hard sun contrast; preserve natural detail for polished, album-ready results.
-
+AI wedding venue cleanup prompt that removes background clutter and distractions while keeping decor, lighting, and the couple completely natural.
 
 ---
 
 ## Prompt #8
 
 **1 · POST TITLE**
-Wedding Reception Low-Light Noise Cleanup Prompt
-
+Varmala Ceremony Moment Color Enhancement Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you reduce high-ISO noise while retaining intimate reception atmosphere, while protecting skin pores, hair, fabric texture, string lights and natural darkness. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+The varmala moment is pure emotion, and its colors should feel as vibrant as the memory. This prompt enriches garland flowers, outfit tones, and stage lighting while keeping faces natural. Every frame gains warmth, depth, and celebratory energy without looking over-processed.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing dark reception exposure shows chroma speckle and soft facial detail; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple at the reception clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Varmala ceremony shot of [CEREMONY MOMENT] with [GARLAND TYPE] garlands and a [COLOR MOOD] look under mixed stage light, washed-out flower colors, dull outfit tones, flat contrast, noisy shadows, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing reduce high-ISO noise while retaining intimate reception atmosphere with…
-
+Varmala ceremony color enhancement before and after AI edit, garland and outfit colors enriched, wedding photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Dark reception exposure shows chroma speckle and soft facial detail in an authentic…
-After Image Alt: After wedding photo: Clean shadows, crisp eyes and restrained light ambience while preserving skin pores,…
-
+Before Image Alt: Washed-out varmala ceremony shot with dull garland colors and flat contrast before editing
+After Image Alt: Vibrant varmala ceremony shot with rich garland colors and warm depth after editing
 **6 · PROMPT**
-Edit this wedding photograph to reduce high-ISO noise while retaining intimate reception atmosphere. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple at the reception, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Enhance this varmala ceremony photograph of [CEREMONY MOMENT] with a vibrant yet natural color workflow. Enrich the [GARLAND TYPE] garland flower colors, restore petal texture and freshness, and bring back rich tones in the couple's outfits without oversaturation. Apply a soft [COLOR MOOD] color mood across the frame, lift contrast gently, recover noisy shadows, and keep every skin tone true to life. Preserve facial expressions and identity exactly, sharpen the garland details and jewelry sparkle, and balance the stage lighting so highlights stay controlled. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+oversaturated flowers, neon colors, orange skin, changed flower type, crushed shadows, blown highlights, distorted faces, fake expressions, halo glow, color bleeding, banding, HDR artifacts, watermark, text overlay, cartoon petals, 3D render look
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; color instruction keeps faces natural and vivid.
+- Adobe Firefly — Suitable; Photo mode color boost stays controlled.
+- Leonardo — Suitable; Canvas enhancement at low denoise lifts contrast well.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders flower texture richly.
+- Midjourney — Limited; vivid styles can oversaturate stage lighting.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: dark reception exposure shows chroma speckle and soft facial detail.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the varmala photo at highest resolution with original color profile.
+Step 2: Upload into img2img or color grading mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = reduce high-ISO noise while retaining intimate reception atmosphere / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = skin pores, hair, fabric texture, string lights and natural darkness / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = clean shadows, crisp eyes and restrained light ambience / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [CEREMONY MOMENT] = garland exchange / laughing candid / stage wide shot
+  -> [GARLAND TYPE] = red rose and marigold / white jasmine and orchid / mixed seasonal flowers
+  -> [COLOR MOOD] = warm festive / rich cinematic / bright traditional
+Step 5: Generate 3-4 variations and compare skin tone at 100% zoom.
+Step 6: Refine with the negative prompt if colors look oversaturated.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Rich natural flower colors
+→ True-to-life skin tones
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Protect skin from saturation boost
+• Keep petal texture sharp
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side washed-out raw varmala ceremony shot, right side vibrant rich color result, festive maroon background with gold divider, celebratory text overlay, premium wedding aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Color Grading, Photo Retouch, wedding-editing, color-correction
 **12 · PERMALINK**
-wedding-reception-low-light-noise-cleanup
-
+varmala-ceremony-moment-color-enhancement-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to reduce high-ISO noise while retaining intimate reception; preserve natural detail for polished, album-ready results.
-
+AI varmala color enhancement prompt that enriches garland flowers and outfit tones with warm natural depth while keeping faces and skin true to life.
 
 ---
 
 ## Prompt #9
 
 **1 · POST TITLE**
-Wedding Dress White Balance and Texture Recovery Prompt
-
+Wedding Reception Flash Portrait Skin Softening Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you restore gown whites and recover fine fabric detail, while protecting fabric undertone, lace edges, pleats and skin colour. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Direct reception flash often leaves harsh shine and sharp shadows on faces. This prompt softens flash glare, evens skin, and rebuilds flattering light while keeping every pore and real feature intact. Reception portraits come out polished, natural, beautiful, and ready to share with family.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing mixed light has tinted the dress and bright areas hide its weave; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the bridal gown clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Reception portrait of [SUBJECT TYPE] shot with direct on-camera flash, harsh [FLASH LOOK] flash reflection, [SKIN ISSUE] on face, sharp shadow behind subject, flat grey background, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing restore gown whites and recover fine fabric detail with natural album-ready…
-
+Reception flash skin softening before and after AI edit, harsh shine removed with pores kept, wedding portrait result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Mixed light has tinted the dress and bright areas hide its weave in an authentic…
-After Image Alt: After wedding photo: Clean neutral whites with visible texture and no clipping while preserving fabric…
-
+Before Image Alt: Harsh flash reception portrait with oily shine and sharp shadows before editing
+After Image Alt: Soft flattering reception portrait with even skin and natural light after editing
 **6 · PROMPT**
-Edit this wedding photograph to restore gown whites and recover fine fabric detail. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the bridal gown, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Soften this reception portrait of [SUBJECT TYPE] affected by harsh direct flash. Reduce [SKIN ISSUE] shine and hotspots on the forehead, nose, and cheeks while preserving natural pores, fine lines, and real skin texture. Rebuild flattering soft light across the face using dodge and burn, soften the hard flash shadow behind the subject into a natural falloff, and keep the [FLASH LOOK] flash color temperature balanced and neutral. Maintain makeup accuracy, jewelry sparkle, and hair detail. Keep the background clean and undistorted while the face stays the focus. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+plastic skin, waxy over-smoothed face, blurred pores, airbrushed doll look, flat shadowless face, changed features, ghost double edges, grey cast, oversaturation, sharpening halos, banding, red-eye glow, watermark, text overlay, cartoon skin, 3D render effect
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; targeted shine removal keeps pore texture intact.
+- Adobe Firefly — Recommended; Photo mode softens flash glare naturally.
+- Leonardo — Suitable; Canvas inpainting at low denoise handles hotspots well.
+- Flux — Suitable; Flux.1-dev guidance 3.5 preserves facial identity.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.5.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: mixed light has tinted the dress and bright areas hide its weave.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the flash portrait at highest resolution, crop to head-and-shoulders.
+Step 2: Upload into img2img or Generative Edit, keep edit strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = restore gown whites and recover fine fabric detail / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = fabric undertone, lace edges, pleats and skin colour / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = clean neutral whites with visible texture and no clipping / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [SUBJECT TYPE] = bride close-up / groom close-up / couple together
+  -> [FLASH LOOK] = cool white flash / warm tungsten flash / bounced soft flash
+  -> [SKIN ISSUE] = oily T-zone shine / forehead glare / full-face hotspots
+Step 5: Generate 3-4 variations and compare pores at 100% zoom.
+Step 6: Refine with the negative prompt if skin looks waxy.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Soft even flash lighting
+→ Real pores and texture kept
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Keep makeup color accurate
+• Soften shadows without deleting them
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side harsh flash portrait with oily shine, right side soft natural skin result, deep purple background with silver divider, bold text overlay, premium portrait editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Skin Retouch, Portrait Editing, wedding-editing, skin-retouch
 **12 · PERMALINK**
-wedding-dress-white-balance-and-texture-recovery
-
+wedding-reception-flash-portrait-skin-softening-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to restore gown whites and recover fine fabric detail; preserve natural detail for polished, album-ready results.
-
+AI reception flash skin softening prompt that removes harsh shine and hotspots while keeping real pores and features intact for natural portraits.
 
 ---
 
 ## Prompt #10
 
 **1 · POST TITLE**
-Groom Suit Detail and Tone Recovery Prompt
-
+Night Reception Photo Noise Reduction Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you open suit shadows and recover tailoring detail without flattening black fabric, while protecting natural black value, fabric weave, boutonniere and body proportions. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Night wedding receptions push cameras to their absolute limits, leaving heavy grain and muddy colors. This prompt reduces noise, restores sharp details, and rebuilds warm ambient light without any plastic look. Your night wedding photos become clean, crisp, detailed, and beautifully atmospheric.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing dark suit merges into a shadowed background and lapel detail disappears; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the groom's jacket and trousers clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Night reception photo of [SHOT TYPE] under [LIGHT SOURCE] lighting with [NOISE LEVEL] digital noise, grainy shadows, muddy colors, soft focus, lost detail in dark areas, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing open suit shadows and recover tailoring detail without flattening black fabric…
-
+Night reception noise reduction before and after AI edit, grain removed with details sharpened, wedding photo editing result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Dark suit merges into a shadowed background and lapel detail disappears in an…
-After Image Alt: After wedding photo: Defined tailoring with rich readable blacks while preserving natural black value,…
-
+Before Image Alt: Grainy night reception photo with heavy noise and muddy colors before editing
+After Image Alt: Clean night reception photo with sharp details and warm ambient light after editing
 **6 · PROMPT**
-Edit this wedding photograph to open suit shadows and recover tailoring detail without flattening black fabric. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the groom's jacket and trousers, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Restore this night reception wedding photo of [SHOT TYPE] captured under [LIGHT SOURCE] lighting. Reduce heavy luminance and color noise in [NOISE LEVEL] amount while preserving skin texture, fabric weave, and fine jewelry detail. Recover sharpness lost to high ISO, rebuild warm ambient light and glow around decorative bulbs, and restore natural colors in faces and outfits. Clean muddy shadows without crushing blacks, keep bokeh highlights round and soft, and maintain the original night atmosphere. Avoid any plastic smoothing on faces or clothes. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+plastic smoothing, waxy faces, blurred pores, oversharpened edges, crushed blacks, color speckles, chroma noise, fake daylight, changed lighting mood, halo around lights, banding, moiré patterns, watermark, text overlay, cartoon crowd, 3D render night scene
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- Adobe Firefly — Recommended; Photo mode denoise keeps texture while cleaning grain.
+- Stable Diffusion — Recommended; img2img denoise 0.3 restores detail predictably.
+- ChatGPT Images — Suitable; noise cleanup works with clear texture instructions.
+- Leonardo — Suitable; Canvas enhancement at low denoise sharpens recoverable detail.
+- Flux — Limited; aggressive cleanup can flatten fine grain texture.
+- Midjourney — Limited; night scenes often get repainted at higher stylize.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: dark suit merges into a shadowed background and lapel detail disappears.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the night photo at highest resolution, avoid extra sharpening first.
+Step 2: Upload into img2img or denoise mode, keep strength low to moderate.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = open suit shadows and recover tailoring detail without flattening black fabric / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = natural black value, fabric weave, boutonniere and body proportions / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = defined tailoring with rich readable blacks / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [SHOT TYPE] = couple first dance / stage wide shot / candid guest moment
+  -> [LIGHT SOURCE] = warm fairy lights / stage spotlights / chandelier glow
+  -> [NOISE LEVEL] = moderate grain / heavy grain / extreme low-light grain
+Step 5: Generate 3-4 variations and compare fabric detail at 100% zoom.
+Step 6: Refine with the negative prompt if faces look plastic.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Clean noise-free shadows
+→ Sharp preserved fabric detail
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Denoise before sharpening
+• Protect bokeh highlight shapes
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side grainy noisy night reception photo, right side clean sharp night result, dark navy background with warm amber divider, bold text overlay, premium night editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, HD Enhance, Photo Retouch, wedding-editing, hd-enhance
 **12 · PERMALINK**
-groom-suit-detail-and-tone-recovery
-
+night-reception-photo-noise-reduction-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to open suit shadows and recover tailoring detail without; preserve natural detail for polished, album-ready results.
-
+AI night reception noise reduction prompt that removes heavy grain and restores sharp detail while keeping warm ambient light and texture intact.
 
 ---
 
 ## Prompt #11
 
 **1 · POST TITLE**
-Wedding Ring and Hand Detail Enhancement Prompt
-
+Wedding Couple Cinematic Color Grading Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you enhance ring clarity and gently correct minor hand distractions, while protecting ring design, finger shape, skin creases and exact hand pose. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Turn flat wedding couple photos into cinematic frames with rich depth and mood. This prompt applies film-like color grading while keeping skin tones, outfit colors, and faces completely natural. The result feels like a still from a romantic wedding film.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing rings are soft, reflections are harsh and hands are underexposed; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple's joined hands and rings clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding couple [SHOT TYPE] in [GRADE STYLE] setting with a [SKIN MOOD] skin mood under flat mixed light, washed-out colors, low contrast, greyish skin tone, lifeless sky and background, straight-out-of-camera raw file, unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing enhance ring clarity and gently correct minor hand distractions with natural…
-
+Wedding couple cinematic color grading before and after edit, film-like depth with natural skin tones, AI grading result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Rings are soft, reflections are harsh and hands are underexposed in an authentic…
-After Image Alt: After wedding photo: Clean specular sparkle with realistic metal and skin while preserving ring design,…
-
+Before Image Alt: Flat wedding couple photo with washed-out colors and low contrast before editing
+After Image Alt: Cinematic wedding couple photo with rich depth and natural skin tones after editing
 **6 · PROMPT**
-Edit this wedding photograph to enhance ring clarity and gently correct minor hand distractions. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple's joined hands and rings, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Apply a cinematic color grade to this wedding couple [SHOT TYPE] photo set in a [GRADE STYLE] setting. Build rich film-like depth with controlled contrast, soft highlight rolloff, and deep clean shadows while keeping skin tones natural and true to life. Enhance outfit colors with restrained saturation, add a subtle [SKIN MOOD] skin mood warmth to faces, and keep eyes, jewelry, and fabric texture sharp and honest. Balance mixed lighting so the couple separates gently from the background, preserve natural grain, and avoid heavy teal-orange over-processing. Keep facial identity and expressions untouched. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+oversaturated colors, orange skin, teal cast on faces, crushed blacks, blown highlights, HDR halos, fake film damage, distorted faces, changed outfit color, plastic skin, blurred pores, banding, heavy vignette, watermark, text overlay, cartoon grade, 3D render look
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; grading instruction keeps skin tones natural.
+- Adobe Firefly — Recommended; Photo mode color tools grade gently and accurately.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders rich filmic depth.
+- Leonardo — Suitable; Canvas color enhancement at low denoise holds detail.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
+- Midjourney — Limited; cinematic styles can push skin too orange.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: rings are soft, reflections are harsh and hands are underexposed.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the couple photo at highest resolution with flat profile applied.
+Step 2: Upload into img2img or color grading mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = enhance ring clarity and gently correct minor hand distractions / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = ring design, finger shape, skin creases and exact hand pose / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = clean specular sparkle with realistic metal and skin / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [SHOT TYPE] = walking candid / posed portrait / dance moment
+  -> [GRADE STYLE] = palace evening / garden daylight / lakeside dusk
+  -> [SKIN MOOD] = warm golden / neutral true-to-life / soft peachy
+Step 5: Generate 3-4 variations and compare skin tone at 100% zoom.
+Step 6: Refine with the negative prompt if the grade looks heavy.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Rich cinematic depth
+→ Natural protected skin tones
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Keep saturation restrained
+• Preserve natural film grain
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side flat washed-out couple photo, right side cinematic rich graded result, deep charcoal background with copper divider, film-style text overlay, premium cinematic aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Color Grading, HD Enhance, wedding-editing, color-correction
 **12 · PERMALINK**
-wedding-ring-and-hand-detail-enhancement
-
+wedding-couple-cinematic-color-grading-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to enhance ring clarity and gently correct minor hand; preserve natural detail for polished, album-ready results.
-
+AI cinematic color grading prompt for wedding couple photos that adds film-like depth and mood while keeping skin tones and outfits true.
 
 ---
 
 ## Prompt #12
 
 **1 · POST TITLE**
-Wedding Bouquet Colour and Petal Detail Edit Prompt
-
+Traditional Red Wedding Outfit Color Correction Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you restore flower colour and local detail without artificial saturation, while protecting individual petal shapes, greenery, ribbon and original bouquet design. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Traditional red wedding outfits often turn orange or pink under venue lighting. This prompt carefully restores the rich, authentic red and maroon tones while keeping skin natural and fabric texture sharp. Every bridal frame looks regal, true to color, and album-ready.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing bouquet petals look muddy and small highlights are washed out; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the bridal bouquet clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Bride in [OUTFIT COLOR] [FABRIC TYPE] wedding outfit with [SKIN TONE] skin under warm tungsten venue light, shifted red tone, orange cast on fabric, dull embroidery, uneven white balance, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing restore flower colour and local detail without artificial saturation with…
-
+Red wedding outfit color correction before and after edit, rich authentic tones with skin kept natural, bridal photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Bouquet petals look muddy and small highlights are washed out in an authentic event…
-After Image Alt: After wedding photo: Fresh believable colour with delicate petal separation while preserving individual…
-
+Before Image Alt: Red wedding outfit with orange cast and dull embroidery under venue light before editing
+After Image Alt: Rich authentic red wedding outfit with true tones and sharp embroidery after editing
 **6 · PROMPT**
-Edit this wedding photograph to restore flower colour and local detail without artificial saturation. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the bridal bouquet, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Correct the color of this bridal photo featuring a [OUTFIT COLOR] [FABRIC TYPE] wedding outfit worn by a bride with [SKIN TONE] skin. Restore rich authentic red and maroon tones in the fabric, remove the orange and pink color cast from venue lighting, and rebalance white balance so both the outfit and skin read true to life. Keep embroidery, zari, and thread texture sharp and detailed, preserve the original design and shade of the outfit, and maintain natural shadows and highlights across the drape. Keep the bride's face, makeup, and jewelry colors accurate. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+neon red, magenta shift, orange skin, changed outfit shade, washed-out fabric, blurred embroidery threads, plastic sheen, oversaturation, color bleeding onto skin, banding, halos, distorted drape, watermark, text overlay, cartoon fabric, 3D render cloth
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; targeted color correction keeps fabric detail intact.
+- Adobe Firefly — Recommended; Photo mode white balance tools are precise.
+- Leonardo — Suitable; Canvas color fix at low denoise preserves weave.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
+- Flux — Suitable; Flux.1-dev guidance 3.5 holds red channel detail well.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: bouquet petals look muddy and small highlights are washed out.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the bridal photo at highest resolution with original color profile.
+Step 2: Upload into img2img or color correction mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = restore flower colour and local detail without artificial saturation / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = individual petal shapes, greenery, ribbon and original bouquet design / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = fresh believable colour with delicate petal separation / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [OUTFIT COLOR] = classic red / deep maroon / crimson bridal red
+  -> [FABRIC TYPE] = silk lehenga / banarasi saree / velvet gown
+  -> [SKIN TONE] = fair / wheatish / dusky
+Step 5: Generate 3-4 variations and compare fabric shade at 100% zoom.
+Step 6: Refine with the negative prompt if red looks neon.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Rich authentic red tones
+→ Natural true-to-life skin
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Match outfit to real fabric sample
+• Keep embroidery threads sharp
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side orange-cast raw red outfit photo, right side rich authentic red result, deep red background with gold divider, elegant text overlay, premium bridal editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Color Grading, Photo Retouch, wedding-editing, color-correction
 **12 · PERMALINK**
-wedding-bouquet-colour-and-petal-detail-edit
-
+traditional-red-wedding-outfit-color-correction-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to restore flower colour and local detail without artificial; preserve natural detail for polished, album-ready results.
-
+AI wedding outfit color correction prompt that restores rich red and maroon tones while keeping skin natural and fabric texture sharp.
 
 ---
 
 ## Prompt #13
 
 **1 · POST TITLE**
-Wedding Ceremony Aisle Distraction Cleanup Prompt
-
+Mandap Decoration Background Enhancement Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you remove small aisle distractions while preserving the real ceremony scene, while protecting aisle perspective, floral arrangements, guests and ceremony geometry. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+The mandap sets the stage for the most sacred wedding moments. This prompt enriches flowers, drapes, and lighting in the background while keeping the couple sharp and natural. Your ceremony photos gain depth, warmth, and a beautifully decorated, festive atmosphere.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing loose cables, a stray bottle and floor marks draw attention from the vows; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the ceremony aisle around the couple clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding ceremony at mandap with [DECOR ELEMENT] and [FLOWER TYPE] flowers under [LIGHT STYLE] light, dull decor colors, flat background, weak lighting glow, noisy shadows, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing remove small aisle distractions while preserving the real ceremony scene with…
-
+Mandap decoration enhancement before and after AI edit, flowers and lighting enriched naturally, wedding ceremony result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Loose cables, a stray bottle and floor marks draw attention from the vows in an…
-After Image Alt: After wedding photo: A clean unobtrusive aisle with natural floor texture while preserving aisle…
-
+Before Image Alt: Dull mandap background with flat decor colors and weak lighting before editing
+After Image Alt: Rich mandap background with vibrant decor and warm glowing light after editing
 **6 · PROMPT**
-Edit this wedding photograph to remove small aisle distractions while preserving the real ceremony scene. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the ceremony aisle around the couple, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Enhance the mandap decoration background of this wedding ceremony photo featuring [DECOR ELEMENT] with [FLOWER TYPE] flowers. Enrich the decor colors naturally, restore freshness and petal texture in the flowers, strengthen the [LIGHT STYLE] lighting glow around the structure, and clean dull noisy shadows behind the couple. Keep the couple in the foreground completely untouched with their real faces, outfits, and skin texture. Balance the overall exposure so the mandap looks festive and warm without oversaturation, preserve drapes and fabric folds in the decor, and keep architectural lines straight and clean. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+oversaturated flowers, neon decor, changed flower types, warped architecture, cloned decor patterns, floating objects, distorted couple faces, crushed shadows, halos around lights, banding, blur on couple, watermark, text overlay, cartoon decor, 3D render stage
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; background enhancement keeps the couple untouched.
+- Adobe Firefly — Recommended; Generative Fill blends decor textures well.
+- Leonardo — Suitable; Canvas enhancement lifts decor color cleanly.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders flower detail richly.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: loose cables, a stray bottle and floor marks draw attention from the vows.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the ceremony photo at highest resolution, note decor regions.
+Step 2: Upload into img2img or background enhancement mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = remove small aisle distractions while preserving the real ceremony scene / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = aisle perspective, floral arrangements, guests and ceremony geometry / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = a clean unobtrusive aisle with natural floor texture / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [DECOR ELEMENT] = draped fabric canopy / carved wooden mandap / floral arch structure
+  -> [FLOWER TYPE] = marigold and rose / white jasmine and tuberose / mixed seasonal blooms
+  -> [LIGHT STYLE] = warm fairy lights / golden spotlights / soft evening ambient
+Step 5: Generate 3-4 variations and compare flower detail at 100% zoom.
+Step 6: Refine with the negative prompt if decor looks synthetic.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Rich festive decor colors
+→ Untouched natural couple
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Mask couple edges carefully
+• Keep architecture lines straight
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side dull raw mandap decor photo, right side rich festive enhanced result, warm maroon background with gold divider, celebratory text overlay, premium wedding aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Background Replacement, Color Grading, wedding-editing, background-clean
 **12 · PERMALINK**
-wedding-ceremony-aisle-distraction-cleanup
-
+mandap-decoration-background-enhancement-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to remove small aisle distractions while preserving the real; preserve natural detail for polished, album-ready results.
-
+AI mandap decoration enhancement prompt that enriches flowers, drapes, and lighting in wedding photos while keeping the couple sharp and natural.
 
 ---
 
 ## Prompt #14
 
 **1 · POST TITLE**
-Wedding Group Portrait Consistent Skin Tone Prompt
-
+Wedding Candid Photo Exposure Fixing Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you balance complexion and exposure across a large family group, while protecting each person's identity, age, expression, clothing and complexion. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Candid wedding moments happen fast, and exposure often suffers. This prompt recovers dark or blown-out candid photos with balanced natural light while keeping faces, outfits, and texture real. These precious spontaneous moments become very clear, bright, detailed, and beautifully album-ready.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing mixed shade and sun create uneven face brightness and colour casts; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame all family members in the group clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding candid [SHOT TYPE] with [EXPOSURE PROBLEM] under [LIGHT SOURCE] lighting, lost detail in shadows or highlights, muddy colors, harsh contrast, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing balance complexion and exposure across a large family group with natural…
-
+Wedding candid exposure fixing before and after AI edit, balanced natural light with details recovered, photo editing result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Mixed shade and sun create uneven face brightness and colour casts in an authentic…
-After Image Alt: After wedding photo: Cohesive natural tones without making faces identical while preserving each person's…
-
+Before Image Alt: Dark wedding candid with lost shadow detail and muddy colors before editing
+After Image Alt: Balanced wedding candid with recovered detail and natural light after editing
 **6 · PROMPT**
-Edit this wedding photograph to balance complexion and exposure across a large family group. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to all family members in the group, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Fix the exposure of this wedding candid [SHOT TYPE] photo affected by [EXPOSURE PROBLEM] under [LIGHT SOURCE] lighting. Recover detail from crushed shadows and blown highlights, rebuild balanced natural light across faces and outfits, and restore clean true-to-life colors. Keep skin texture, fabric weave, hair strands, and jewelry detail sharp and realistic while lifting dark areas smoothly. Even out harsh contrast, protect highlight detail on white outfits and jewelry, and keep the original moment, expressions, and composition untouched. Maintain the atmosphere of the venue lighting naturally. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+flat HDR look, grey washed shadows, blown highlights, plastic skin, blurred pores, oversaturation, changed expressions, distorted faces, halo edges, banding, noise boost, crushed blacks, watermark, text overlay, cartoon exposure, 3D render flat look
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; exposure recovery keeps textures honest and clean.
+- Adobe Firefly — Recommended; Photo mode exposure tools recover detail smoothly.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4 lifts shadows well.
+- Leonardo — Suitable; Canvas enhancement at low denoise recovers highlights.
+- Flux — Limited; strong recovery can flatten natural contrast.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: mixed shade and sun create uneven face brightness and colour casts.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the candid photo at highest resolution straight from camera.
+Step 2: Upload into img2img or exposure recovery mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = balance complexion and exposure across a large family group / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = each person's identity, age, expression, clothing and complexion / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = cohesive natural tones without making faces identical / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [SHOT TYPE] = laughing couple / dancing guests / emotional parents moment
+  -> [EXPOSURE PROBLEM] = heavy underexposure / blown highlights / mixed harsh contrast
+  -> [LIGHT SOURCE] = window backlight / stage spotlight / open shade
+Step 5: Generate 3-4 variations and compare shadow detail at 100% zoom.
+Step 6: Refine with the negative prompt if the image looks flat.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Balanced natural exposure
+→ Recovered shadow and highlight detail
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Protect white outfit highlights
+• Keep the moment composition unchanged
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side dark underexposed raw candid photo, right side bright balanced recovered result, dark slate background with warm gold divider, bold text overlay, premium editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, HD Enhance, Color Grading, wedding-editing, hd-enhance
 **12 · PERMALINK**
-wedding-group-portrait-consistent-skin-tone
-
+wedding-candid-photo-exposure-fixing-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to balance complexion and exposure across a large family group; preserve natural detail for polished, album-ready results.
-
+AI wedding exposure fixing prompt that recovers dark or blown-out candid photos with balanced light while keeping faces, outfits, and texture real.
 
 ---
 
 ## Prompt #15
 
 **1 · POST TITLE**
-Wedding Guest Expression and Eye Detail Recovery Prompt
-
+Bridal Veil Transparency Enhancement Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you gently improve eye clarity in a candid guest photograph, while protecting each guest's expression, eye shape, age and candid moment. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+A bridal veil should look soft, airy, and gracefully transparent in wedding photos. This prompt restores veil transparency and fabric flow while keeping the bride's face and details clear. The result is romantic, delicate, and true to the original moment.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing low light and slight motion make eyes appear dull and faces uneven; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the guests near the couple clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Bride with [VEIL STYLE] veil in [BRIDE LOOK] styling under [LIGHT FEEL] light, veil looking opaque or blown out, lost transparency, harsh white glare, blocked facial detail, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing gently improve eye clarity in a candid guest photograph with natural…
-
+Bridal veil transparency enhancement before and after AI edit, soft airy fabric with face clear, wedding photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Low light and slight motion make eyes appear dull and faces uneven in an authentic…
-After Image Alt: After wedding photo: Clearer eyes with believable sharpness and no invented features while preserving…
-
+Before Image Alt: Opaque blown-out bridal veil blocking facial detail with harsh glare before editing
+After Image Alt: Soft transparent bridal veil with airy fabric flow and clear face after editing
 **6 · PROMPT**
-Edit this wedding photograph to gently improve eye clarity in a candid guest photograph. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the guests near the couple, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Enhance this bridal portrait with a [VEIL STYLE] veil styled in a [BRIDE LOOK] look. Restore soft natural transparency to the veil fabric so the bride's face and hair read clearly through it, fix blown-out white glare on the veil, and rebuild delicate fabric folds and flow. Keep the veil texture, fine mesh pattern, and embroidery edging visible and realistic. Preserve the bride's facial features, makeup, skin texture, and hair detail fully, and maintain the [LIGHT FEEL] lighting feel across the frame with gentle contrast. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+opaque plastic veil, blown white blob, invisible fabric texture, ghost face, distorted features, doubled edges, waxy skin, blurred hair, oversharpened mesh, halos, banding, changed veil color, watermark, text overlay, cartoon fabric, 3D render cloth
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; transparency instruction restores sheer fabric believably.
+- Adobe Firefly — Recommended; Photo mode highlight recovery keeps veil soft.
+- Leonardo — Suitable; Canvas inpainting fixes glare patches well.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders fine mesh texture.
+- Stable Diffusion — Limited; sheer fabric can turn milky at higher denoise.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: low light and slight motion make eyes appear dull and faces uneven.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the veil portrait at highest resolution, crop to head-and-shoulders.
+Step 2: Upload into img2img or Generative Edit, keep edit strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = gently improve eye clarity in a candid guest photograph / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = each guest's expression, eye shape, age and candid moment / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = clearer eyes with believable sharpness and no invented features / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [VEIL STYLE] = long cathedral veil / soft tulle dupatta veil / lace-edged veil
+  -> [BRIDE LOOK] = classic bridal / modern minimal / reception glam
+  -> [LIGHT FEEL] = backlit glow / soft window light / diffused flash
+Step 5: Generate 3-4 variations and compare veil transparency at 100% zoom.
+Step 6: Refine with the negative prompt if the face looks ghosted.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Soft sheer veil transparency
+→ Clear visible facial detail
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Keep mesh texture visible
+• Protect face contrast through fabric
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side raw photo with opaque blown-out veil, right side soft transparent veil result, ivory background with soft rose divider, romantic text overlay, premium bridal aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Photo Retouch, Portrait Editing, wedding-editing, portrait-editing
 **12 · PERMALINK**
-wedding-guest-expression-and-eye-detail-recovery
-
+bridal-veil-transparency-enhancement-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to gently improve eye clarity in a candid guest photograph; preserve natural detail for polished, album-ready results.
-
+AI bridal veil enhancement prompt that restores soft transparency and fabric flow in wedding photos while keeping the bride face and texture natural.
 
 ---
 
 ## Prompt #16
 
 **1 · POST TITLE**
-Wedding Confetti Moment Colour and Clarity Prompt
-
+Wedding Group Photo Face Cleanup and Enhancement Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you clarify a confetti exit while keeping movement and celebration authentic, while protecting confetti shapes, joyful expressions, dress edges and motion direction. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Group wedding photos carry many faces, and every one of them matters. This prompt cleans and enhances all faces in the frame while keeping identities real and skin natural. The whole group looks polished, sharp, and ready for the family album.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing confetti blends into a bright sky and motion haze softens the couple; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple beneath falling confetti clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding group photo of [GROUP SIZE] at [VENUE TYPE] venue with [FACE ISSUE] on multiple faces, uneven lighting, mixed skin tones, dull outfits, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing clarify a confetti exit while keeping movement and celebration authentic with…
-
+Wedding group photo face cleanup before and after AI edit, every face enhanced with real identity kept, group photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Confetti blends into a bright sky and motion haze softens the couple in an authentic…
-After Image Alt: After wedding photo: Lively crisp colour with soft natural motion retained while preserving confetti…
-
+Before Image Alt: Wedding group photo with multiple face issues and uneven lighting before editing
+After Image Alt: Polished wedding group photo with clean natural faces and balanced light after editing
 **6 · PROMPT**
-Edit this wedding photograph to clarify a confetti exit while keeping movement and celebration authentic. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple beneath falling confetti, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Clean up and enhance every face in this wedding group photo of [GROUP SIZE] guests at a [VENUE TYPE] venue. Fix [FACE ISSUE] on all visible faces while preserving each person's unique identity, skin texture, and natural features. Even out the lighting across the group, balance mixed skin tones without flattening them, remove red-eye and flash hotspots, and sharpen eyes and smiles subtly. Keep outfits, jewelry, and hair detail crisp for every guest, and hold the background clean and softly supportive. No face may look cloned or altered in shape. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+cloned faces, swapped features, distorted eyes, plastic skin, waxy smoothing, blurred pores, red-eye glow, flash hotspots, changed expressions, warped body shapes, extra fingers, oversaturation, banding, watermark, text overlay, cartoon crowd, 3D render faces
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; multi-face cleanup keeps each identity distinct.
+- Adobe Firefly — Recommended; Photo mode face cleanup stays subtle per person.
+- Leonardo — Suitable; Canvas inpainting fixes defined face issues well.
+- Flux — Suitable; Flux.1-dev guidance 3.5 holds group identity stable.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
+- Midjourney — Limited; groups often get faces repainted at higher stylize.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: confetti blends into a bright sky and motion haze softens the couple.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the group photo at highest resolution, crop to include all faces.
+Step 2: Upload into img2img or face cleanup mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = clarify a confetti exit while keeping movement and celebration authentic / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = confetti shapes, joyful expressions, dress edges and motion direction / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = lively crisp colour with soft natural motion retained / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [GROUP SIZE] = small family / full baraat group / large reception crowd
+  -> [FACE ISSUE] = flash shine and squinting / red-eye and blur / blemishes and dull tone
+  -> [VENUE TYPE] = banquet hall / open lawn / temple courtyard
+Step 5: Generate 3-4 variations and compare every face at 100% zoom.
+Step 6: Refine with the negative prompt if any face looks altered.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Clean natural faces for all
+→ Real preserved identities
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Check each face at 100% zoom
+• Balance skin tones without flattening
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side raw group photo with face issues, right side clean polished group result, dark green background with gold divider, bold text overlay, premium group editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Face Cleanup, Portrait Editing, wedding-editing, portrait-editing
 **12 · PERMALINK**
-wedding-confetti-moment-colour-and-clarity
-
+wedding-group-photo-face-cleanup-and-enhancement-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to clarify a confetti exit while keeping movement and; preserve natural detail for polished, album-ready results.
-
+AI wedding group photo cleanup prompt that fixes every face in the frame while keeping identities real, skin natural, and outfits sharp and clean.
 
 ---
 
 ## Prompt #17
 
 **1 · POST TITLE**
-Wedding Sparkler Exit Highlight Recovery Prompt
-
+Engagement Ring Close-Up Macro Photo Enhancement Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you control sparkler highlights and reveal the couple in a night exit, while protecting sparkler trails, faces, veil edges and the original night mood. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Engagement ring close-ups capture a lifetime promise in a tiny frame. This prompt sharpens diamond facets and metal shine while keeping realistic reflections and texture. Your ring macros always look luxurious, sparkling, and perfectly detailed for albums and engagement announcements.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing sparkler cores are clipped and faces fall into noisy darkness; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple walking through sparklers clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Macro close-up of [RING TYPE] engagement ring in [METAL TONE] metal on [BACKGROUND TYPE] background, dull diamond facets, weak sparkle, soft focus, dusty metal surface, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing control sparkler highlights and reveal the couple in a night exit with natural…
-
+Engagement ring macro enhancement before and after edit, diamond facets sharpened with realistic sparkle, ring photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Sparkler cores are clipped and faces fall into noisy darkness in an authentic event…
-After Image Alt: After wedding photo: Glowing amber trails with readable faces and clean shadows while preserving sparkler…
-
+Before Image Alt: Dull engagement ring macro with weak sparkle and soft focus before editing
+After Image Alt: Sparkling engagement ring macro with sharp diamond facets after editing
 **6 · PROMPT**
-Edit this wedding photograph to control sparkler highlights and reveal the couple in a night exit. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple walking through sparklers, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Enhance this macro photograph of a [RING TYPE] engagement ring crafted in [METAL TONE] metal, placed on a [BACKGROUND TYPE] background. Sharpen the diamond facets and stone edges, rebuild realistic sparkle and fire inside the gem without fake glitter, and polish the metal surface by removing dust, fingerprints, and tiny scratches. Restore crisp prong, gallery, and setting detail, keep reflections and refractions physically believable, and maintain the soft background falloff that elegantly frames the ring with gentle depth. Preserve the original ring design exactly. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+fake glitter stars, oversharpened facets, plastic diamond, neon sparkle, melted prongs, changed ring design, distorted stone shape, mirrored reflections, halo bloom, banding, blurred metal, watermark, text overlay, cartoon jewelry, 3D render gem
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- Leonardo — Recommended; Canvas upscaling sharpens macro facet detail cleanly.
+- ChatGPT Images — Recommended; precise instruction keeps ring design unchanged.
+- Adobe Firefly — Suitable; Photo mode cleanup removes dust naturally.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders refractions believably.
+- Midjourney — Limited; sparkle styles can add fake glint stars.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: sparkler cores are clipped and faces fall into noisy darkness.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the ring macro at highest resolution, crop tightly around the stone.
+Step 2: Upload into img2img or detail enhancement mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = control sparkler highlights and reveal the couple in a night exit / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = sparkler trails, faces, veil edges and the original night mood / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = glowing amber trails with readable faces and clean shadows / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [RING TYPE] = solitaire diamond / halo diamond / vintage cluster
+  -> [METAL TONE] = platinum white / yellow gold / rose gold
+  -> [BACKGROUND TYPE] = soft velvet / bridal fabric / blurred floral
+Step 5: Generate 3-4 variations and compare facet sharpness at 100% zoom.
+Step 6: Refine with the negative prompt if sparkle looks synthetic.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Sharp brilliant diamond facets
+→ Polished realistic metal shine
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Keep reflections physically believable
+• Never change the ring design
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side dull raw ring macro photo, right side sparkling sharp diamond result, black velvet background with silver divider, luxury text overlay, premium jewelry aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Photo Retouch, HD Enhance, wedding-editing, hd-enhance
 **12 · PERMALINK**
-wedding-sparkler-exit-highlight-recovery
-
+engagement-ring-close-up-macro-enhancement-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to control sparkler highlights and reveal the couple in a night; preserve natural detail for polished, album-ready results.
-
+AI engagement ring prompt that sharpens diamond facets and metal shine in wedding photos while keeping reflections realistic and texture natural.
 
 ---
 
 ## Prompt #18
 
 **1 · POST TITLE**
-Wedding Sunset Portrait Skin and Sky Balance Prompt
-
+Wedding Outfit Stain and Spot Cleanup Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you balance golden-hour skin with a detailed sunset sky, while protecting sun direction, skin undertones, hair rim light and sky gradient. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Small stains and spots can ruin an otherwise perfect wedding outfit photo. This prompt removes marks from dresses and sherwanis while keeping fabric color, weave, and texture completely intact. The garment looks completely flawless, natural, and perfectly ready for the wedding album.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing backlit faces are dark and the sky is close to clipping; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple against the sunset clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding outfit photo of [GARMENT TYPE] in [FABRIC COLOR] with [STAIN TYPE] stains and spots on the fabric, distracting marks, uneven texture, dull lighting, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing balance golden-hour skin with a detailed sunset sky with natural album-ready…
-
+Wedding outfit stain cleanup before and after AI edit, spots removed with fabric weave kept, dress editing result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Backlit faces are dark and the sky is close to clipping in an authentic event scene.
-After Image Alt: After wedding photo: Soft golden backlight with balanced faces and gentle sky colour while preserving sun…
-
+Before Image Alt: Wedding outfit with visible stains and spots distracting from the fabric before editing
+After Image Alt: Flawless wedding outfit with stains removed and weave texture intact after editing
 **6 · PROMPT**
-Edit this wedding photograph to balance golden-hour skin with a detailed sunset sky. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple against the sunset, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Remove [STAIN TYPE] stains and spots from this wedding outfit photo featuring a [GARMENT TYPE] in [FABRIC COLOR] fabric. Clean every mark by rebuilding the surrounding weave, embroidery, and print pattern so the patch is completely invisible. Preserve the original fabric color, thread structure, folds, and drape exactly, and keep lighting and shadows consistent across the repaired area. Do not smooth or blur the texture while cleaning, and keep nearby skin, jewelry, and accessories untouched. Maintain the garment's natural sheen, finish, and original fall. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+cloned texture patches, repeated weave patterns, smeared fabric, blurred embroidery, color mismatch, plastic sheen, warped folds, changed garment color, visible repair edges, banding, halos, watermark, text overlay, cartoon cloth, 3D render fabric
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- Adobe Firefly — Recommended; Generative Fill rebuilds fabric weave invisibly.
+- ChatGPT Images — Recommended; targeted cleanup keeps texture and color stable.
+- Leonardo — Suitable; Canvas inpainting at low denoise handles small spots well.
+- Stable Diffusion — Suitable; inpainting CFG 7-8 preserves surrounding weave.
+- Flux — Limited; large spot fills can repeat visible fabric patterns.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: backlit faces are dark and the sky is close to clipping.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the outfit photo at highest resolution, mark all stain regions.
+Step 2: Mask each stain, paste this prompt into Generative Fill or inpainting.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = balance golden-hour skin with a detailed sunset sky / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = sun direction, skin undertones, hair rim light and sky gradient / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = soft golden backlight with balanced faces and gentle sky colour / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [STAIN TYPE] = makeup smudge / food and drink spot / dust and mud mark
+  -> [GARMENT TYPE] = bridal lehenga / groom sherwani / wedding saree
+  -> [FABRIC COLOR] = deep red / ivory cream / royal blue
+Step 5: Generate 3-4 variations and compare patched areas at 100% zoom.
+Step 6: Refine with the negative prompt if weave looks repeated.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Invisible stain removal
+→ Preserved fabric weave and color
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Mask stains with soft edges
+• Match lighting across patched areas
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side raw outfit photo with visible stains, right side clean flawless fabric result, deep maroon background with cream divider, elegant text overlay, premium outfit editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Object Removal, Photo Retouch, wedding-editing, object-removal
 **12 · PERMALINK**
-wedding-sunset-portrait-skin-and-sky-balance
-
+wedding-outfit-stain-and-spot-cleanup-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to balance golden-hour skin with a detailed sunset sky; preserve natural detail for polished, album-ready results.
-
+AI wedding outfit stain cleanup prompt that removes spots and marks from dresses and sherwanis while keeping fabric color, weave, and texture intact.
 
 ---
 
 ## Prompt #19
 
 **1 · POST TITLE**
-Wedding Window Light Portrait Tone Refinement Prompt
-
+Bridal Hair Flyaway and Frizz Cleanup Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you shape soft window light and correct uneven indoor exposure, while protecting window direction, soft facial shadows, gown fabric and room details. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Every bridal hairstyle deserves a clean, polished finish in wedding photos. This prompt removes flyaways and frizz while keeping natural hair volume, shine, and strand detail realistic. The hair looks beautifully salon-fresh, soft, and elegantly shaped in every single frame.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing one side of the portrait is bright while the far cheek is dull; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple beside a window clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Bridal hair close-up of [HAIR STYLE] hairstyle with [HAIR ISSUE] under [LIGHTING MOOD] light, messy flyaways around the crown, frizz on ends, dull shine, distracting strands over face, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing shape soft window light and correct uneven indoor exposure with natural…
-
+Bridal hair flyaway cleanup before and after AI edit, frizz removed with natural volume kept, wedding hair result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: One side of the portrait is bright while the far cheek is dull in an authentic event…
-After Image Alt: After wedding photo: Natural luminous window light with subtle dimensionality while preserving window…
-
+Before Image Alt: Messy bridal hair with flyaways around the crown and frizzy ends before editing
+After Image Alt: Polished bridal hair with clean shape and natural shine after editing
 **6 · PROMPT**
-Edit this wedding photograph to shape soft window light and correct uneven indoor exposure. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple beside a window, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Clean up this bridal hair close-up featuring a [HAIR STYLE] hairstyle with [HAIR ISSUE]. Remove flyaway strands around the crown and frizz along the ends using gentle edge cleanup, while preserving natural hair volume, soft shine, and individual strand detail. Keep the hairstyle shape, parting, and accessory placement exactly as styled by the artist. Maintain the [LIGHTING MOOD] lighting mood with smooth natural highlight flow along the hair length, keep the face, makeup, and jewelry untouched, and avoid any plastic or painted hair look. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+plastic hair, painted strands, helmet shape, lost volume, blurred hair texture, cutout halo around hair, changed hairstyle, distorted face edges, waxy shine, oversharpened strands, banding, floating hair clumps, watermark, text overlay, cartoon hair, 3D render wig
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; edge cleanup removes flyaways without flattening hair.
+- Adobe Firefly — Recommended; Photo mode cleanup keeps strand texture natural.
+- Leonardo — Suitable; Canvas inpainting handles crown flyaway areas well.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders strand detail faithfully.
+- Stable Diffusion — Limited; hair edges can smudge at higher denoise.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: one side of the portrait is bright while the far cheek is dull.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the hair close-up at highest resolution, crop around crown and ends.
+Step 2: Upload into img2img or cleanup mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = shape soft window light and correct uneven indoor exposure / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = window direction, soft facial shadows, gown fabric and room details / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = natural luminous window light with subtle dimensionality / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [HAIR STYLE] = sleek bun with maang tikka / open curls with flowers / braided bridal updo
+  -> [HAIR ISSUE] = crown flyaways / frizzy ends / loose strands over face
+  -> [LIGHTING MOOD] = warm tungsten glow / soft window light / diffused flash
+Step 5: Generate 3-4 variations and compare strand detail at 100% zoom.
+Step 6: Refine with the negative prompt if hair looks painted.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Clean polished hair shape
+→ Natural volume and strand detail
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Preserve hair accessories in place
+• Keep individual strands visible
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side raw bridal hair with messy flyaways, right side clean polished hairstyle result, soft blush background with gold divider, beauty text overlay, premium hair editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Portrait Editing, Skin Retouch, wedding-editing, portrait-editing
 **12 · PERMALINK**
-wedding-window-light-portrait-tone-refinement
-
+bridal-hair-flyaway-and-frizz-cleanup-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to shape soft window light and correct uneven indoor exposure; preserve natural detail for polished, album-ready results.
-
+AI bridal hair cleanup prompt that removes flyaways and frizz in wedding photos while keeping natural hair volume, shine, and strand detail realistic.
 
 ---
 
 ## Prompt #20
 
 **1 · POST TITLE**
-Wedding Flash Red-Eye and Shine Correction Prompt
-
+Wedding Photo Natural Teeth Whitening Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you correct red-eye and harsh flash shine without changing expressions, while protecting eye colour, catchlights, facial features and real ambient context. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Bright, healthy smiles make wedding photos truly shine, but harsh whitening always looks fake. This prompt gently brightens teeth naturally while keeping real tooth texture and lip color accurate. Every single smile in the frame looks fresh, confident, healthy, and completely believable.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing direct flash creates red pupils, forehead shine and a flat background; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple in a direct-flash photograph clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding portrait of [SUBJECT TYPE] with a [SMILE LEVEL] smile showing dull yellowish teeth under [LIGHTING TYPE] light, uneven tooth tone, slight shadow over smile, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing correct red-eye and harsh flash shine without changing expressions with natural…
-
+Wedding teeth whitening before and after AI edit, natural bright smile with real texture kept, portrait editing result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Direct flash creates red pupils, forehead shine and a flat background in an…
-After Image Alt: After wedding photo: Natural eyes and controlled flash highlights while preserving eye colour,…
-
+Before Image Alt: Wedding portrait with dull yellowish teeth and uneven smile tone before editing
+After Image Alt: Wedding portrait with naturally bright smile and realistic tooth texture after editing
 **6 · PROMPT**
-Edit this wedding photograph to correct red-eye and harsh flash shine without changing expressions. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple in a direct-flash photograph, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Whiten the teeth naturally in this wedding portrait of [SUBJECT TYPE] showing a [SMILE LEVEL] smile under [LIGHTING TYPE] light. Brighten the tooth tone evenly to a healthy natural white, remove yellow and grey discoloration subtly, and keep real tooth texture, edges, and translucency visible at the gum line. Preserve the lip color, smile shape, facial expression, and skin texture exactly as captured. Balance the light around the mouth so the whitening blends invisibly with the rest of the face, and keep braces, dental work, and natural tooth alignment untouched. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+blinding white teeth, glowing dentures, flat tooth texture, changed smile shape, distorted lips, plastic skin around mouth, oversharpened teeth edges, grey gum tint, banding, halo around teeth, changed face expression, watermark, text overlay, cartoon smile, 3D render teeth
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; targeted whitening keeps tooth texture believable.
+- Adobe Firefly — Recommended; Photo mode tone tools brighten subtly and evenly.
+- Leonardo — Suitable; Canvas inpainting at low denoise handles smile area well.
+- Flux — Suitable; Flux.1-dev guidance 3.5 preserves natural tooth edges.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: direct flash creates red pupils, forehead shine and a flat background.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the portrait at highest resolution, crop around the smile area.
+Step 2: Upload into img2img or smile touch-up mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = correct red-eye and harsh flash shine without changing expressions / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = eye colour, catchlights, facial features and real ambient context / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = natural eyes and controlled flash highlights / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [SUBJECT TYPE] = bride close-up / groom close-up / couple smiling together
+  -> [SMILE LEVEL] = wide joyful smile / soft closed-lip smile / laughing candid
+  -> [LIGHTING TYPE] = warm indoor light / soft daylight / diffused flash
+Step 5: Generate 3-4 variations and compare tooth texture at 100% zoom.
+Step 6: Refine with the negative prompt if teeth look glowing.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Natural bright smile
+→ Real tooth texture kept
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Keep gum line translucency natural
+• Match lip color to original
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side raw portrait with dull yellowish teeth, right side naturally bright smile result, warm cream background with rose gold divider, cheerful text overlay, premium smile editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Skin Retouch, Face Cleanup, wedding-editing, skin-retouch
 **12 · PERMALINK**
-wedding-flash-red-eye-and-shine-correction
-
+wedding-photo-natural-teeth-whitening-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to correct red-eye and harsh flash shine without changing; preserve natural detail for polished, album-ready results.
-
+AI wedding teeth whitening prompt that brightens smiles naturally in couple and bridal photos while keeping real tooth texture and lip color accurate.
 
 ---
 
 ## Prompt #21
 
 **1 · POST TITLE**
-Wedding Photo Background Distraction Removal Prompt
-
+Outdoor Pheras Sky Replacement Photo Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you remove isolated background clutter while retaining venue context, while protecting hair edges, architectural lines, guests and original depth. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Outdoor pheras deserve a breathtaking sky above them, but weather rarely cooperates. This prompt replaces flat washed-out skies with natural dramatic ones while keeping the couple and decor completely untouched. The ceremony scene gains beautiful depth, mood, and true cinematic grandeur.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing a sign, bin and loose cable interrupt an otherwise strong frame; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the background behind the couple clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Outdoor pheras [SHOT TYPE] of the couple at [TIME OF DAY] where the sky looks flat and washed out, needing a [SKY TYPE] sky with rich detail, blown highlights above the mandap, dull overall color, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing remove isolated background clutter while retaining venue context with natural…
-
+Outdoor pheras sky replacement before and after AI edit, dramatic natural sky added, wedding couple photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: A sign, bin and loose cable interrupt an otherwise strong frame in an authentic…
-After Image Alt: After wedding photo: A tidy venue background with seamless perspective and texture while preserving hair…
-
+Before Image Alt: Outdoor pheras photo with flat washed-out white sky and blown highlights before editing
+After Image Alt: Outdoor pheras photo with dramatic natural sky and balanced light after editing
 **6 · PROMPT**
-Edit this wedding photograph to remove isolated background clutter while retaining venue context. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the background behind the couple, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Replace the washed-out sky in this outdoor pheras [SHOT TYPE] photo captured at [TIME OF DAY] with a [SKY TYPE] sky that looks natural and photographically believable. Match the new sky's light direction and color temperature to the couple and mandap, blend the horizon seamlessly with no visible cutout edges, and keep the couple, priest, decor, and guests completely untouched with their original faces, outfits, and textures. Balance the exposure so highlights above the mandap recover naturally, enrich overall color gently, and keep shadows grounded. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+pasted sky edges, mismatched light direction, fake clouds, oversaturated blue, floating horizon line, distorted couple faces, changed decor colors, halo around subjects, crushed shadows, banding, watermark, text overlay, cartoon sky, 3D render clouds, painted look, unrealistic glow
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- Adobe Firefly — Recommended; Generative Fill blends new skies with matched lighting.
+- ChatGPT Images — Recommended; sky instruction keeps the couple completely untouched.
+- Leonardo — Suitable; Canvas outpainting handles sky regions cleanly.
+- Stable Diffusion — Suitable; inpainting CFG 7-8 keeps horizon natural.
+- Flux — Limited; sky fills can mismatch light direction on the couple.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: a sign, bin and loose cable interrupt an otherwise strong frame.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the pheras photo at highest resolution with full sky visible.
+Step 2: Mask the sky region, paste this prompt into Generative Fill or inpainting.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = remove isolated background clutter while retaining venue context / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = hair edges, architectural lines, guests and original depth / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = a tidy venue background with seamless perspective and texture / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [SHOT TYPE] = wide ceremony shot / couple close moment / full mandap view
+  -> [TIME OF DAY] = early morning / late afternoon / golden hour
+  -> [SKY TYPE] = dramatic sunset / monsoon clouds / soft golden blue
+Step 5: Generate 3-4 variations and compare horizon blending at 100% zoom.
+Step 6: Refine with the negative prompt if the sky looks pasted.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Natural believable new sky
+→ Untouched couple and decor
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Match light direction carefully
+• Keep horizon blending seamless
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side raw pheras photo with flat white sky, right side dramatic sky replacement result, deep blue background with gold divider, cinematic text overlay, premium outdoor editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Background Replacement, Color Grading, wedding-editing, background-removal
 **12 · PERMALINK**
-wedding-photo-background-distraction-removal
-
+outdoor-pheras-sky-replacement-photo-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to remove isolated background clutter while retaining venue; preserve natural detail for polished, album-ready results.
-
+AI sky replacement prompt for outdoor wedding pheras that adds a natural dramatic sky while keeping the couple and decor completely untouched.
 
 ---
 
 ## Prompt #22
 
 **1 · POST TITLE**
-Wedding Portrait Depth and Background Softening Prompt
-
+Wedding Stage Light Glow Enhancement Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you soften a busy background with realistic depth falloff, while protecting hair strands, shoulders, veil transparency and nearby flowers. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Wedding stage lighting creates magical moments when it glows just right. This prompt adds warm glow and depth to stage decor lighting while keeping the couple sharp and natural. The final frame feels wonderfully festive, deeply dimensional, and beautifully atmospheric.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing busy décor and guests compete with the couple at similar sharpness; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple and layered reception background clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding stage photo of a [STAGE TYPE] stage with [LIGHT COLOR] lights at [GLOW LEVEL] glow, dull lighting, flat decor, weak ambience, noisy shadows behind the couple, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing soften a busy background with realistic depth falloff with natural album-ready…
-
+Wedding stage light glow enhancement before and after AI edit, warm decor lighting enriched, couple photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Busy décor and guests compete with the couple at similar sharpness in an authentic…
-After Image Alt: After wedding photo: Lens-like progressive blur without a cutout halo while preserving hair strands,…
-
+Before Image Alt: Dull wedding stage with flat decor lighting and weak ambience before editing
+After Image Alt: Glowing wedding stage with warm enriched lighting and depth after editing
 **6 · PROMPT**
-Edit this wedding photograph to soften a busy background with realistic depth falloff. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple and layered reception background, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Enhance the stage lighting in this wedding photo featuring a [STAGE TYPE] stage with [LIGHT COLOR] lights. Build a natural [GLOW LEVEL] glow around light sources and decor, add warm dimensional depth to the stage backdrop, and recover detail in noisy shadows behind the couple. Keep the couple in the foreground sharp, fully untouched, and true to their real skin tones and outfit colors. Balance highlights so bulbs and LEDs bloom softly without blowing out, enrich the decor fabric and flower colors gently, and keep the overall atmosphere warm and festive. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+neon glow, blown light blobs, oversaturated decor, crushed shadows, distorted couple faces, changed light color, halo rings around bulbs, plastic sheen on fabric, banding, flicker artifacts, watermark, text overlay, cartoon lights, 3D render stage, flat HDR look, unnatural bloom
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; glow instruction keeps couple faces safe and natural.
+- Adobe Firefly — Recommended; Photo mode lighting tools bloom highlights gently.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders ambient glow richly.
+- Leonardo — Suitable; Canvas enhancement lifts stage lighting cleanly.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: busy décor and guests compete with the couple at similar sharpness.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the stage photo at highest resolution with original lighting.
+Step 2: Upload into img2img or lighting enhancement mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = soften a busy background with realistic depth falloff / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = hair strands, shoulders, veil transparency and nearby flowers / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = lens-like progressive blur without a cutout halo / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [STAGE TYPE] = floral wedding stage / LED screen stage / traditional decorated mandap stage
+  -> [LIGHT COLOR] = warm golden / soft white / blush pink
+  -> [GLOW LEVEL] = subtle soft glow / medium warm glow / rich festive glow
+Step 5: Generate 3-4 variations and compare highlight bloom at 100% zoom.
+Step 6: Refine with the negative prompt if lights look neon.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Warm dimensional stage glow
+→ Sharp natural couple in front
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Protect couple skin from glow
+• Keep bulb bloom soft and round
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side dull raw stage photo with flat lights, right side warm glowing stage result, dark plum background with amber divider, festive text overlay, premium stage editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Color Grading, HD Enhance, wedding-editing, hd-enhance
 **12 · PERMALINK**
-wedding-portrait-depth-and-background-softening
-
+wedding-stage-light-glow-enhancement-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to soften a busy background with realistic depth falloff; preserve natural detail for polished, album-ready results.
-
+AI wedding stage light enhancement prompt that adds warm glow and depth to decor lighting while keeping the couple sharp and natural.
 
 ---
 
 ## Prompt #23
 
 **1 · POST TITLE**
-Wedding Photo Horizon and Perspective Correction Prompt
-
+Sparkler Wedding Exit Photo Enhancement Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you correct a tilted frame and subtle perspective distortion, while protecting body proportions, architecture, headroom and original subject placement. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Sparkler exits light up the night with pure celebration energy. This prompt brightens the moment with warm light trails and clean detail while keeping faces and outfits clear. The final photo glows beautifully with pure joy, movement, and cinematic night magic.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing the aisle horizon leans and vertical venue lines converge awkwardly; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the ceremony room and couple clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Night wedding exit [EXIT MOMENT] with [SPARKLER COUNT] sparklers held by guests under [LIGHT MOOD] light, dark noisy scene, weak sparkler glow, motion blur on faces, muddy colors, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing correct a tilted frame and subtle perspective distortion with natural…
-
+Sparkler wedding exit enhancement before and after AI edit, warm light trails with clear faces, night photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: The aisle horizon leans and vertical venue lines converge awkwardly in an authentic…
-After Image Alt: After wedding photo: Balanced straight geometry with a natural composition while preserving body…
-
+Before Image Alt: Dark sparkler exit photo with weak glow and motion blur on faces before editing
+After Image Alt: Bright sparkler exit photo with warm trails and clear joyful faces after editing
 **6 · PROMPT**
-Edit this wedding photograph to correct a tilted frame and subtle perspective distortion. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the ceremony room and couple, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Enhance this night wedding exit [EXIT MOMENT] photo with [SPARKLER COUNT] sparklers in guest hands under [LIGHT MOOD] light. Brighten the scene naturally, rebuild warm sparkling light trails with realistic streaks and glow, and clean heavy noise from the dark areas while keeping faces and outfits clear and sharp. Recover the couple's expressions and skin texture, keep the sparkler fire color authentic, and balance the exposure so guests in the background remain visible but softly secondary. Preserve the joyful movement and energy of the moment. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+fake sparkler streaks, neon fire color, glowing white faces, plastic skin, blurred expressions, distorted hands, extra sparklers, crushed blacks, oversharpened trails, halo blobs, banding, watermark, text overlay, cartoon sparks, 3D render fire, flattened motion
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; night enhancement keeps faces clear and lively.
+- Adobe Firefly — Recommended; Photo mode denoise and glow work well together.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4 cleans noise.
+- Leonardo — Suitable; Canvas enhancement brightens trails naturally.
+- Flux — Limited; sparkler streaks can get repainted at higher strength.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: the aisle horizon leans and vertical venue lines converge awkwardly.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the exit photo at highest resolution straight from camera.
+Step 2: Upload into img2img or night enhancement mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = correct a tilted frame and subtle perspective distortion / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = body proportions, architecture, headroom and original subject placement / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = balanced straight geometry with a natural composition / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [EXIT MOMENT] = couple walking through the aisle / couple mid-cheer / full crowd waving
+  -> [SPARKLER COUNT] = two rows of / scattered handful of / dense crowd of
+  -> [LIGHT MOOD] = warm amber night / deep blue twilight / mixed reception glow
+Step 5: Generate 3-4 variations and compare face clarity at 100% zoom.
+Step 6: Refine with the negative prompt if streaks look fake.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Warm bright sparkler trails
+→ Clear joyful faces and outfits
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Keep fire color authentic
+• Preserve natural motion energy
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side dark raw sparkler exit photo, right side bright glowing sparkler result, deep black background with warm gold divider, celebratory text overlay, premium night editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, HD Enhance, Color Grading, wedding-editing, before-after
 **12 · PERMALINK**
-wedding-photo-horizon-and-perspective-correction
-
+sparkler-wedding-exit-photo-enhancement-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to correct a tilted frame and subtle perspective distortion; preserve natural detail for polished, album-ready results.
-
+AI sparkler exit photo enhancement prompt that brightens night wedding exits with warm light trails while keeping faces and outfits clear.
 
 ---
 
 ## Prompt #24
 
 **1 · POST TITLE**
-Wedding Album Crop and Edge Completion Prompt
-
+Wedding Couple Portrait Bokeh Enhancement Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you prepare a print-friendly crop while protecting important edge details, while protecting faces, hands, bouquet, veil tip and album-safe breathing room. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Dreamy bokeh backgrounds make wedding couple portraits look effortlessly romantic. This prompt creates creamy soft backgrounds while keeping faces, outfits, and skin texture sharp. The happy couple stands out beautifully with rich cinematic depth, gentle background magic, and a romantic editorial finish.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing the original crop crowds the veil and leaves awkward empty space; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple and surrounding frame clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding couple portrait of [COUPLE OUTFIT] with [BACKGROUND LIGHT] background lights rendered sharp and busy instead of a soft [BOKEH STYLE] bokeh, distracting clutter behind faces, flat depth, harsh edges, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing prepare a print-friendly crop while protecting important edge details with…
-
+Couple portrait bokeh enhancement before and after AI edit, creamy soft background with sharp faces, wedding photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: The original crop crowds the veil and leaves awkward empty space in an authentic…
-After Image Alt: After wedding photo: A considered 3:2 album composition with clean edge spacing while preserving faces,…
-
+Before Image Alt: Busy wedding couple portrait with sharp distracting background and flat depth before editing
+After Image Alt: Romantic couple portrait with creamy bokeh background and sharp faces after editing
 **6 · PROMPT**
-Edit this wedding photograph to prepare a print-friendly crop while protecting important edge details. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple and surrounding frame, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Create a creamy [BOKEH STYLE] bokeh background behind this wedding couple portrait of [COUPLE OUTFIT], softening the distracting [BACKGROUND LIGHT] background lights into smooth round or gentle swirl blur. Keep the couple razor-sharp with real skin texture, hair strands, jewelry, and fabric detail fully preserved. Build natural depth separation so the couple pops from the background without cutout edges or halo artifacts, keep light colors in the bokeh warm and believable, and maintain balanced exposure on faces. Do not blur any part of the couple or their outfits. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+halo cutout edges, smeared couple edges, painted blur, fake bokeh circles, neon background lights, distorted faces, blurred hair strands, plastic skin, oversaturated blur, banding, watermark, text overlay, cartoon background, 3D render blur, hard cutout mask, unnatural swirls
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; depth instruction keeps couple edges clean and sharp.
+- Adobe Firefly — Recommended; Photo mode blur effects blend backgrounds smoothly.
+- Leonardo — Suitable; Canvas blur with masking separates depth well.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders soft bokeh naturally.
+- Stable Diffusion — Limited; depth blur can bleed onto subject edges.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: the original crop crowds the veil and leaves awkward empty space.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the couple portrait at highest resolution with full background visible.
+Step 2: Mask the background, paste this prompt into Generative Edit or blur mode.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = prepare a print-friendly crop while protecting important edge details / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = faces, hands, bouquet, veil tip and album-safe breathing room / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = a considered 3:2 album composition with clean edge spacing / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [COUPLE OUTFIT] = red lehenga and sherwani / white gown and tuxedo / pastel saree and kurta
+  -> [BACKGROUND LIGHT] = fairy lights / lantern glow / city evening lights
+  -> [BOKEH STYLE] = creamy round / soft swirl / gentle anamorphic
+Step 5: Generate 3-4 variations and compare edge blending at 100% zoom.
+Step 6: Refine with the negative prompt if edges look cut out.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Creamy smooth bokeh background
+→ Razor-sharp couple detail
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Mask couple edges with care
+• Keep bokeh light colors warm
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side busy sharp-background raw couple photo, right side creamy bokeh portrait result, soft navy background with rose gold divider, romantic text overlay, premium portrait aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Portrait Editing, Photo Retouch, wedding-editing, portrait-editing
 **12 · PERMALINK**
-wedding-album-crop-and-edge-completion
-
+wedding-couple-portrait-bokeh-enhancement-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to prepare a print-friendly crop while protecting important edge; preserve natural detail for polished, album-ready results.
-
+AI couple portrait bokeh prompt that creates creamy soft backgrounds in wedding photos while keeping faces, outfits, and skin texture sharp.
 
 ---
 
 ## Prompt #25
 
 **1 · POST TITLE**
-Wedding Photo Motion Blur Detail Rescue Prompt
-
+Wedding Guest Background Removal Photo Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you reduce mild motion softness without inventing facial detail, while protecting identity, natural expressions, hand anatomy and existing detail. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Unwanted guests and crowds often wander behind perfect couple shots. This prompt removes distracting people from the background while keeping edges natural and the scene realistic. The happy couple becomes the clear and shining star of a clean, elegant, gallery-ready frame.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing a moving subject has mild blur around eyes, jewellery and fabric edges; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple during a candid dance clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding photo of [SUBJECT TYPE] at a [VENUE TYPE] venue with [CROWD TYPE] guests wandering behind, distracting faces and bodies in background, cluttered scene, uneven light, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing reduce mild motion softness without inventing facial detail with natural…
-
+Wedding guest background removal before and after AI edit, distracting people removed naturally, couple photo editing result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: A moving subject has mild blur around eyes, jewellery and fabric edges in an…
-After Image Alt: After wedding photo: Subtle crispness consistent with the original camera capture while preserving…
-
+Before Image Alt: Wedding photo with distracting guests and crowd clutter behind the couple before editing
+After Image Alt: Clean wedding photo with distracting guests removed and natural scene after editing
 **6 · PROMPT**
-Edit this wedding photograph to reduce mild motion softness without inventing facial detail. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple during a candid dance, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Remove the [CROWD TYPE] guests and distracting people from the background of this wedding photo of [SUBJECT TYPE] at a [VENUE TYPE] venue. Rebuild each cleared area with matching venue floor, wall, decor, and lighting so the fill is completely invisible, keeping edges around the main subjects natural with soft hair and fabric transitions. Preserve the couple's faces, outfits, and shadows exactly as captured, keep the venue atmosphere and depth realistic, and do not alter any decor or architectural detail. Maintain balanced exposure across the frame. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+cloned background patches, repeated decor tiles, floating body parts, cutout edges around hair, smeared walls, mismatched lighting, distorted couple faces, ghost outlines, warped architecture, banding, halos, watermark, text overlay, cartoon background, 3D render venue, hard mask lines
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- Adobe Firefly — Recommended; Generative Fill rebuilds venue backgrounds invisibly.
+- ChatGPT Images — Recommended; removal instruction keeps couple edges natural.
+- Leonardo — Suitable; Canvas inpainting clears defined guest areas well.
+- Stable Diffusion — Suitable; inpainting CFG 7-8 preserves decor detail.
+- Flux — Limited; repeated venue patterns can clone visibly in fills.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: a moving subject has mild blur around eyes, jewellery and fabric edges.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the photo at highest resolution, mark all distracting guests.
+Step 2: Mask each guest, paste this prompt into Generative Fill or inpainting.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = reduce mild motion softness without inventing facial detail / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = identity, natural expressions, hand anatomy and existing detail / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = subtle crispness consistent with the original camera capture / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [SUBJECT TYPE] = couple portrait / bride solo / groom with family
+  -> [CROWD TYPE] = passing waiters / camera crew and guests / random bystanders
+  -> [VENUE TYPE] = banquet hall / open lawn / palace corridor
+Step 5: Generate 3-4 variations and compare fill edges at 100% zoom.
+Step 6: Refine with the negative prompt if patches look repeated.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Clean guest-free background
+→ Natural untouched couple
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Mask hair edges with soft brushes
+• Match floor and wall patterns
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side raw couple photo with crowd behind, right side clean guest-free result, dark grey background with teal divider, bold text overlay, premium removal editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Object Removal, Background Removal, wedding-editing, object-removal
 **12 · PERMALINK**
-wedding-photo-motion-blur-detail-rescue
-
+wedding-guest-background-removal-photo-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to reduce mild motion softness without inventing facial detail; preserve natural detail for polished, album-ready results.
-
+AI wedding background removal prompt that removes distracting guests behind the couple while keeping edges natural and the scene realistic.
 
 ---
 
 ## Prompt #26
 
 **1 · POST TITLE**
-Wedding Photo Low Resolution Album Enhancement Prompt
-
+Underexposed Wedding Photo Brightening Recovery Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you improve a small wedding image for a larger album placement, while protecting facial identity, hair texture, lace and original framing. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Dark wedding photos hold precious moments hiding in the shadows. This prompt brightens underexposed images naturally while keeping noise low, detail sharp, and mood intact. Recovered photos look beautifully clean, warm, and true to exactly how the moment actually felt.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing the source is compressed with ringing, blockiness and soft detail; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple in a low-resolution frame clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding [SHOT TYPE] photo with [DARK LEVEL] underexposure under [LIGHT SOURCE] lighting, faces lost in shadow, muddy dark colors, heavy noise in blacks, lost outfit detail, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing improve a small wedding image for a larger album placement with natural…
-
+Underexposed wedding photo brightening before and after edit, dark image recovered naturally with detail kept, editing result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: The source is compressed with ringing, blockiness and soft detail in an authentic…
-After Image Alt: After wedding photo: Clean upscaling with natural photographic detail while preserving facial identity,…
-
+Before Image Alt: Dark underexposed wedding photo with faces lost in shadow before editing
+After Image Alt: Bright recovered wedding photo with clear faces and preserved mood after editing
 **6 · PROMPT**
-Edit this wedding photograph to improve a small wedding image for a larger album placement. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple in a low-resolution frame, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Recover this underexposed wedding [SHOT TYPE] photo with [DARK LEVEL] darkness under [LIGHT SOURCE] lighting. Lift shadows and midtones naturally to reveal faces, outfits, and decor detail while keeping noise extremely low and textures sharp. Rebuild warm balanced light across the scene, recover skin tone accuracy and fabric color in dark areas, and keep the original night or indoor mood fully intact. Protect highlights from clipping, avoid flat grey lifted blacks, and preserve natural contrast and depth. Keep every face identity and expression unchanged. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+flat grey shadows, boosted noise, plastic skin, blurred pores, blown highlights, washed-out colors, changed expressions, distorted faces, oversaturation, halo lifting, banding, crushed blacks, watermark, text overlay, cartoon brightness, 3D render flat look
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- Adobe Firefly — Recommended; Photo mode exposure recovery keeps noise under control.
+- Stable Diffusion — Recommended; img2img denoise 0.3 lifts shadows predictably.
+- ChatGPT Images — Suitable; brightening instruction preserves mood and detail.
+- Leonardo — Suitable; Canvas enhancement recovers shadow detail well.
+- Flux — Limited; heavy lifting can flatten natural contrast quickly.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: the source is compressed with ringing, blockiness and soft detail.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the dark photo at highest resolution in RAW or flat profile.
+Step 2: Upload into img2img or exposure recovery mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = improve a small wedding image for a larger album placement / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = facial identity, hair texture, lace and original framing / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = clean upscaling with natural photographic detail / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [SHOT TYPE] = couple portrait / ceremony moment / reception candid
+  -> [DARK LEVEL] = slightly dark / heavily dark / extreme low-light
+  -> [LIGHT SOURCE] = candle ambience / stage side light / single window light
+Step 5: Generate 3-4 variations and compare shadow noise at 100% zoom.
+Step 6: Refine with the negative prompt if blacks look grey.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Bright natural recovered image
+→ Low noise with sharp detail
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Lift shadows gradually
+• Preserve original mood and depth
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side dark underexposed raw wedding photo, right side bright naturally recovered result, midnight blue background with warm gold divider, bold text overlay, premium recovery aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, HD Enhance, Photo Retouch, wedding-editing, hd-enhance
 **12 · PERMALINK**
-wedding-photo-low-resolution-album-enhancement
-
+underexposed-wedding-photo-brightening-recovery-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to improve a small wedding image for a larger album placement; preserve natural detail for polished, album-ready results.
-
+AI underexposed wedding photo recovery prompt that brightens dark images naturally while keeping noise low, detail sharp, and mood intact.
 
 ---
 
 ## Prompt #27
 
 **1 · POST TITLE**
-Wedding Photo Dust and Sensor Spot Cleanup Prompt
-
+Wedding Album Cover Photo Design Enhancement Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you remove isolated sensor spots and dust without smoothing the image, while protecting fabric grain, skin texture, hair and fine background detail. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+A wedding album cover sets the tone for the entire love story. This prompt designs elegant covers with rich photo detail while keeping couples and colors natural. The final cover looks truly luxurious, completely timeless, and perfectly ready for professional printing.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing dark sensor spots and stray dust marks appear over the venue; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the full wedding frame clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding album cover candidate photo of [COUPLE MOMENT] in a [COVER STYLE] style with [COLOR THEME] tones, flat lighting, dull colors, weak composition impact, scattered background, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing remove isolated sensor spots and dust without smoothing the image with natural…
-
+Wedding album cover design enhancement before and after AI edit, elegant cover with rich photo detail, album design result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Dark sensor spots and stray dust marks appear over the venue in an authentic event…
-After Image Alt: After wedding photo: Spotless image with unchanged photographic texture while preserving fabric grain,…
-
+Before Image Alt: Flat wedding cover photo with dull colors and weak composition before editing
+After Image Alt: Elegant wedding album cover with rich detail and balanced design after editing
 **6 · PROMPT**
-Edit this wedding photograph to remove isolated sensor spots and dust without smoothing the image. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the full wedding frame, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Design an elegant wedding album cover from this photo of [COUPLE MOMENT] in a [COVER STYLE] style with [COLOR THEME] tones. Enhance photo detail, enrich colors with restrained richness, and clean the composition so the couple commands the frame with balanced negative space for optional titling. Keep faces, outfits, and skin texture fully natural, add a subtle premium finish with gentle contrast and soft vignette control, and prepare the layout at print quality with clean edges and accurate color. Preserve the emotional weight of the original moment. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+cluttered layout, cheesy borders, distorted faces, oversaturated colors, plastic sheen, fake gold foil, heavy vignette, blurred couple, warped text space, banding, halos, watermark, clip art frames, cartoon look, 3D render collage, cluttered overlays
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; design instruction keeps couple photos natural and clean.
+- Adobe Firefly — Recommended; Photo mode finishing suits premium album looks.
+- Leonardo — Suitable; Canvas composition cleanup works well at low denoise.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders rich print-ready color.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: dark sensor spots and stray dust marks appear over the venue.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the cover photo at highest resolution with room for layout.
+Step 2: Upload into img2img or design enhancement mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = remove isolated sensor spots and dust without smoothing the image / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = fabric grain, skin texture, hair and fine background detail / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = spotless image with unchanged photographic texture / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [COUPLE MOMENT] = forehead kiss / ring exchange close-up / regal posed portrait
+  -> [COVER STYLE] = minimal luxury / classic royal / modern editorial
+  -> [COLOR THEME] = gold and ivory / deep maroon and gold / monochrome silver
+Step 5: Generate 3-4 variations and compare composition at 100% zoom.
+Step 6: Refine with the negative prompt if the layout feels cluttered.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Elegant premium cover design
+→ Natural couple detail preserved
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Keep space for optional titling
+• Match color theme to album pages
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side flat dull raw cover photo, right side elegant premium album cover result, cream background with gold divider, luxury text overlay, premium album design aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Photo Retouch, Color Grading, wedding-editing, ai-prompt
 **12 · PERMALINK**
-wedding-photo-dust-and-sensor-spot-cleanup
-
+wedding-album-cover-photo-design-enhancement-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to remove isolated sensor spots and dust without smoothing the; preserve natural detail for polished, album-ready results.
-
+AI wedding album cover enhancement prompt that designs elegant covers with rich photo detail while keeping couples and colors natural.
 
 ---
 
 ## Prompt #28
 
 **1 · POST TITLE**
-Wedding Bouquet Handheld Portrait Retouch Prompt
-
+Old Vintage Wedding Photo Restoration Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you refine a close bouquet portrait and remove tiny distractions, while protecting bouquet arrangement, hands, jewellery and the bride's identity. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Old wedding photos carry irreplaceable family memories. This prompt repairs damaged vintage photos and restores faces and fabric while keeping the classic look completely authentic. Precious heirloom portraits become beautifully clean, crystal clear, and ready to preserve for future generations.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing a few wilted petals, stray stems and uneven exposure distract; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the bride holding her bouquet clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Old vintage wedding photo of [SUBJECT POSE] couple with [DAMAGE TYPE] damage, faded [PHOTO FINISH] finish, scratches and spots across faces, torn corners, yellowed paper tone, scanned archival photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing refine a close bouquet portrait and remove tiny distractions with natural…
-
+Vintage wedding photo restoration before and after AI edit, damage repaired with classic look kept, old photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: A few wilted petals, stray stems and uneven exposure distract in an authentic event…
-After Image Alt: After wedding photo: Polished editorial detail with natural floral colour while preserving bouquet…
-
+Before Image Alt: Damaged vintage wedding photo with scratches, spots and faded tone before editing
+After Image Alt: Restored vintage wedding photo with clean faces and classic character after editing
 **6 · PROMPT**
-Edit this wedding photograph to refine a close bouquet portrait and remove tiny distractions. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the bride holding her bouquet, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Restore this old vintage wedding photo showing a [SUBJECT POSE] couple with [DAMAGE TYPE] damage and a faded [PHOTO FINISH] finish. Repair scratches, spots, tears, and creases across faces, outfits, and background, rebuild missing detail in damaged areas with historically accurate texture, and clean the yellowed paper tone while preserving the classic archival character of the print. Keep facial identity, expressions, and period styling authentic, restore fabric detail in the outfits gently, and maintain soft film grain consistent with the original era look. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+modern plastic faces, changed facial features, oversharpened old film, cartoon restoration, colorized neon tones, warped background, hallucinated jewelry, distorted hands, lost film grain, banding, halos, watermark, text overlay, 3D render skin, fake paper texture, flattened vintage character
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; restoration instruction preserves vintage character well.
+- Adobe Firefly — Recommended; Photo mode cleanup repairs damage without modernizing faces.
+- Leonardo — Suitable; Canvas inpainting rebuilds torn and scratched regions.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4 keeps grain.
+- Flux — Limited; strong restoration can push faces toward modern looks.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: a few wilted petals, stray stems and uneven exposure distract.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Scan the original photo at highest resolution with even lighting.
+Step 2: Upload into img2img or restoration mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = refine a close bouquet portrait and remove tiny distractions / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = bouquet arrangement, hands, jewellery and the bride's identity / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = polished editorial detail with natural floral colour / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [SUBJECT POSE] = standing formal / seated traditional / garland exchange
+  -> [DAMAGE TYPE] = scratches and spots / torn corners / water stains
+  -> [PHOTO FINISH] = sepia classic / faded monochrome / hand-tinted color
+Step 5: Generate 3-4 variations and compare facial identity at 100% zoom.
+Step 6: Refine with the negative prompt if faces look modern.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Clean repaired vintage photo
+→ Authentic period character kept
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Keep original film grain soft
+• Never modernize facial features
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side damaged scratched vintage wedding photo, right side clean restored classic result, sepia background with cream divider, heritage text overlay, premium restoration aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Face Cleanup, Photo Retouch, wedding-editing, before-after
 **12 · PERMALINK**
-wedding-bouquet-handheld-portrait-retouch
-
+old-vintage-wedding-photo-restoration-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to refine a close bouquet portrait and remove tiny distractions; preserve natural detail for polished, album-ready results.
-
+AI vintage wedding photo restoration prompt that repairs old damaged photos and restores faces and fabric while keeping the classic look.
 
 ---
 
 ## Prompt #29
 
 **1 · POST TITLE**
-Wedding Bridal Jewellery Reflection Control Prompt
-
+Wedding Couple Black and White Conversion Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you tame distracting reflections while preserving jewellery craftsmanship, while protecting stone cuts, metal colour, setting geometry and skin. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Black and white wedding photos are timeless, emotional, and cinematic. This prompt converts couple photos into rich monochrome portraits with deep contrast and real texture kept. The final result feels deeply artistic, effortlessly elegant, and truly worthy of a fine-art wedding album.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing flash hotspots obscure gemstones and metal detail; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the bride's earrings and necklace clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding couple [SHOT TYPE] in [COUPLE SCENE] setting, flat color version with dull contrast far from a [B&W STYLE] monochrome look, muddy midtones, weak drama, distracting color casts, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing tame distracting reflections while preserving jewellery craftsmanship with…
-
+Wedding couple black and white conversion before and after edit, rich monochrome with real texture, fine art photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Flash hotspots obscure gemstones and metal detail in an authentic event scene.
-After Image Alt: After wedding photo: Controlled sparkle with crisp authentic jewellery detail while preserving stone…
-
+Before Image Alt: Flat dull color wedding couple photo with weak contrast before editing
+After Image Alt: Rich black and white couple portrait with deep contrast after editing
 **6 · PROMPT**
-Edit this wedding photograph to tame distracting reflections while preserving jewellery craftsmanship. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the bride's earrings and necklace, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Convert this wedding couple [SHOT TYPE] photo from a [COUPLE SCENE] setting into a [B&W STYLE] black and white image. Build rich tonal depth with controlled [CONTRAST LEVEL] contrast, keep faces, skin texture, hair, and fabric detail crisp and expressive, and sculpt the light across the couple with subtle dodge and burn. Preserve emotional expression and body language exactly, avoid muddy grey midtones, and keep highlights on jewelry and outfits clean with smooth tonal transitions. Maintain a luxurious fine-art print quality finish with smooth tonal gradation. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+muddy grey tones, blown white faces, crushed black clothing, color tinting, plastic skin, blurred pores, distorted features, oversharpened edges, posterized gradients, banding, halos, watermark, text overlay, cartoon contrast, 3D render flatness, fake film scratches
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; monochrome conversion keeps texture and expression real.
+- Adobe Firefly — Recommended; Photo mode tonal tools build rich black and white depth.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders elegant tonal transitions.
+- Leonardo — Suitable; Canvas enhancement at low denoise holds fine detail.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: flash hotspots obscure gemstones and metal detail.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the couple photo at highest resolution in color first.
+Step 2: Upload into img2img or monochrome conversion mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = tame distracting reflections while preserving jewellery craftsmanship / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = stone cuts, metal colour, setting geometry and skin / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = controlled sparkle with crisp authentic jewellery detail / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [SHOT TYPE] = posed portrait / walking candid / dance embrace
+  -> [COUPLE SCENE] = palace corridor / garden path / studio backdrop
+  -> [B&W STYLE] = soft fine-art / high-contrast editorial / classic film
+Step 5: Generate 3-4 variations and compare tonal depth at 100% zoom.
+Step 6: Refine with the negative prompt if midtones look muddy.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Rich monochrome tonal depth
+→ Crisp expressive texture kept
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Dodge and burn for dimension
+• Keep jewelry highlights clean
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side flat dull color couple photo, right side rich black and white fine-art result, black background with silver divider, elegant text overlay, premium monochrome aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Color Grading, Portrait Editing, wedding-editing, color-correction
 **12 · PERMALINK**
-wedding-bridal-jewellery-reflection-control
-
+wedding-couple-black-and-white-conversion-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to tame distracting reflections while preserving jewellery; preserve natural detail for polished, album-ready results.
-
+AI black and white wedding photo conversion prompt that creates timeless monochrome portraits with rich contrast and real texture kept.
 
 ---
 
 ## Prompt #30
 
 **1 · POST TITLE**
-Wedding Mehndi Detail and Skin Tone Enhancement Prompt
-
+Remove Lens Flare from Wedding Photo Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you clarify mehndi patterns and balance hand colour naturally, while protecting exact mehndi design, finger shape, skin creases and bangles. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Lens flare can wash out beautiful wedding moments with glare and haze. This prompt removes flare artifacts while keeping natural light, skin, and texture completely real. The final image looks wonderfully clean, crisp, naturally lit, and exactly like it was professionally shot on location.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing warm lighting muddies the henna and hands show uneven flash colour; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the bride's mehndi-covered hands clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding [SHOT TYPE] photo with [FLARE TYPE] lens flare from [LIGHT SOURCE] lighting, washed-out haze across faces, veiling glare over outfits, contrast loss, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing clarify mehndi patterns and balance hand colour naturally with natural…
-
+Wedding lens flare removal before and after AI edit, glare and haze cleaned with natural light kept, photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Warm lighting muddies the henna and hands show uneven flash colour in an authentic…
-After Image Alt: After wedding photo: Clear intricate henna with healthy natural skin tone while preserving exact mehndi…
-
+Before Image Alt: Wedding photo washed out by lens flare haze and veiling glare before editing
+After Image Alt: Clean wedding photo with flare removed and natural light restored after editing
 **6 · PROMPT**
-Edit this wedding photograph to clarify mehndi patterns and balance hand colour naturally. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the bride's mehndi-covered hands, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Remove the [FLARE TYPE] lens flare caused by [LIGHT SOURCE] lighting from this wedding [SHOT TYPE] photo. Clear the veiling haze and glare across faces and outfits, restore contrast and color saturation lost to flare, and rebuild natural light falloff so the scene looks clean and honestly lit. Keep genuine light direction and atmosphere from the original moment, preserve skin texture, fabric detail, and jewelry sparkle, and avoid creating new shadows or changing the mood. Remove ghosting artifacts and colored flare blobs completely. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+added fake flare, new shadows, plastic skin, blurred pores, oversaturated recovery, crushed blacks, distorted faces, changed light direction, halo residue, banding, ghost blobs left behind, watermark, text overlay, cartoon lighting, 3D render haze, flattened contrast
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- Adobe Firefly — Recommended; Photo mode cleanup clears haze while keeping light natural.
+- ChatGPT Images — Recommended; targeted flare removal restores contrast precisely.
+- Leonardo — Suitable; Canvas inpainting handles ghost blobs well.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
+- Flux — Limited; cleanup can repaint the lighting mood entirely.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: warm lighting muddies the henna and hands show uneven flash colour.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the photo at highest resolution with flare fully visible.
+Step 2: Upload into img2img or cleanup mode, mask flare regions if needed.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = clarify mehndi patterns and balance hand colour naturally / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = exact mehndi design, finger shape, skin creases and bangles / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = clear intricate henna with healthy natural skin tone / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [FLARE TYPE] = veiling haze / colored ghost blobs / starburst streaks
+  -> [SHOT TYPE] = couple portrait / ceremony wide shot / backlit candid
+  -> [LIGHT SOURCE] = low sun backlight / stage spotlight / camera flash angle
+Step 5: Generate 3-4 variations and compare contrast recovery at 100% zoom.
+Step 6: Refine with the negative prompt if the mood looks changed.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Clean flare-free image
+→ Natural light and contrast restored
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Keep genuine light direction
+• Remove ghost blobs completely
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side raw photo washed out with lens flare, right side clean crisp flare-free result, dark grey background with orange divider, bold text overlay, premium cleanup aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Photo Cleaning, Photo Retouch, wedding-editing, before-after
 **12 · PERMALINK**
-wedding-mehndi-detail-and-skin-tone-enhancement
-
+remove-lens-flare-from-wedding-photo-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to clarify mehndi patterns and balance hand colour naturally; preserve natural detail for polished, album-ready results.
-
+AI lens flare removal prompt for wedding photos that cleans glare and haze while keeping natural light, skin, and texture completely real.
 
 ---
 
 ## Prompt #31
 
 **1 · POST TITLE**
-Indian Wedding Haldi Portrait Colour Balance Prompt
-
+Wedding Dance Floor Motion Blur Cleanup Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you balance turmeric yellow and skin tones in a lively haldi portrait, while protecting skin undertones, turmeric marks, flowers and candid expressions. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Sangeet and reception dance photos move fast, and blur often creeps in. This prompt sharpens motion-blurred moments while keeping energy, faces, and stage light natural. The dance floor comes alive with crisp, dynamic, celebration-ready frames full of joy and energy.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing yellow spill dominates faces and bright fabrics lose colour separation; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple at the haldi ceremony clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding dance floor [DANCE MOMENT] shot with [BLUR LEVEL] motion blur under [LIGHTING TYPE] lighting, smeared faces and hands, lost fabric detail, trailing light streaks, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing balance turmeric yellow and skin tones in a lively haldi portrait with natural…
-
+Wedding dance motion blur cleanup before and after AI edit, smeared moments sharpened with energy kept, dance photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Yellow spill dominates faces and bright fabrics lose colour separation in an…
-After Image Alt: After wedding photo: Vibrant yet believable yellow with distinct fabric colours while preserving skin…
-
+Before Image Alt: Motion-blurred wedding dance photo with smeared faces and lost detail before editing
+After Image Alt: Sharp wedding dance photo with clear faces and lively energy after editing
 **6 · PROMPT**
-Edit this wedding photograph to balance turmeric yellow and skin tones in a lively haldi portrait. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple at the haldi ceremony, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Clean up the motion blur in this wedding dance floor [DANCE MOMENT] photo affected by [BLUR LEVEL] blur under [LIGHTING TYPE] lighting. Recover face clarity, hand shapes, and fabric detail while preserving the dynamic energy and movement feel of the dance. Sharpen smeared edges selectively, rebuild outfit texture and jewelry detail, and keep stage light colors and glow authentic. Stabilize the composition subtly without freezing the moment into a stiff pose, and keep skin tones natural on every dancer. Preserve the joyful expressions exactly as captured. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+frozen stiff pose, plastic faces, distorted hands and fingers, oversharpened halos, smeared fabric patterns, changed expressions, glowing stage neon, crushed shadows, banding, ghost trails left behind, watermark, text overlay, cartoon dancers, 3D render motion, warped body shapes, fake light streaks
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; blur cleanup restores faces while keeping movement feel.
+- Adobe Firefly — Recommended; Photo mode sharpening recovers detail gently.
+- Leonardo — Suitable; Canvas enhancement at low denoise sharpens defined smears.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
+- Flux — Limited; motion cleanup can stiffen the natural energy.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: yellow spill dominates faces and bright fabrics lose colour separation.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the dance photo at highest resolution, avoid extra sharpening first.
+Step 2: Upload into img2img or deblur mode, keep strength low to moderate.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = balance turmeric yellow and skin tones in a lively haldi portrait / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = skin undertones, turmeric marks, flowers and candid expressions / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = vibrant yet believable yellow with distinct fabric colours / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [DANCE MOMENT] = couple first dance / dhol dance circle / group sangeet performance
+  -> [BLUR LEVEL] = slight motion blur / moderate smear / heavy drag blur
+  -> [LIGHTING TYPE] = colorful stage lights / warm hall lighting / mixed flash and ambient
+Step 5: Generate 3-4 variations and compare face clarity at 100% zoom.
+Step 6: Refine with the negative prompt if poses look frozen.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Sharp clear dance moments
+→ Preserved lively movement energy
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Keep movement feel alive
+• Protect hand shapes from warping
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side smeared raw dance photo, right side sharp lively dance result, deep purple background with gold divider, energetic text overlay, premium dance editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, HD Enhance, Photo Retouch, wedding-editing, hd-enhance
 **12 · PERMALINK**
-indian-wedding-haldi-portrait-colour-balance
-
+wedding-dance-floor-motion-blur-cleanup-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to balance turmeric yellow and skin tones in a lively haldi; preserve natural detail for polished, album-ready results.
-
+AI wedding dance photo blur cleanup prompt that sharpens motion-blurred moments while keeping energy, faces, and stage light natural.
 
 ---
 
 ## Prompt #32
 
 **1 · POST TITLE**
-Indian Wedding Sangeet Stage Light Cleanup Prompt
-
+Bridal Makeup Color Accuracy Enhancement Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you balance colourful stage lighting without erasing the event's energy, while protecting real skin colour, costume embroidery, stage lights and movement. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Bridal makeup colors shift under mixed wedding lighting, but the real shades deserve accuracy. This prompt restores true lipstick and eye makeup tones while keeping skin natural. The bride's look always stays flawless, color-true, and beautifully consistent across the album.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing magenta and blue LEDs tint faces and stage highlights clip; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple on the sangeet stage clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Bridal close-up with [MAKEUP LOOK] makeup on [SKIN TONE] skin under [LIGHT SOURCE] light, shifted lipstick shade, dull eyeshadow color, uneven skin cast, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing balance colourful stage lighting without erasing the event's energy with…
-
+Bridal makeup color accuracy before and after AI edit, true lipstick and eye shades with natural skin, beauty photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Magenta and blue leds tint faces and stage highlights clip in an authentic event…
-After Image Alt: After wedding photo: Controlled jewel tones with readable faces and costume detail while preserving real…
-
+Before Image Alt: Bridal close-up with shifted lipstick shade and dull eyeshadow color before editing
+After Image Alt: Bridal close-up with true makeup shades and natural even skin after editing
 **6 · PROMPT**
-Edit this wedding photograph to balance colourful stage lighting without erasing the event's energy. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple on the sangeet stage, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Restore accurate makeup colors in this bridal close-up featuring [MAKEUP LOOK] makeup on [SKIN TONE] skin under [LIGHT SOURCE] light. Correct the lipstick, eyeshadow, blush, and liner shades to their true designed colors, remove the color cast from venue lighting, and keep skin tone even and natural around the makeup. Preserve skin texture, pores, and fine detail under the makeup layers, keep jewelry and hair colors accurate, and maintain soft realistic highlights on the lips and eyes. Do not change the makeup style or placement. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+changed lipstick shade, neon eyeshadow, orange skin cast, plastic skin, blurred pores, smeared liner edges, altered makeup style, oversaturation, waxy highlights, banding, halos around eyes, changed jewelry color, watermark, text overlay, cartoon makeup, 3D render skin
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; precise color instruction keeps makeup style unchanged.
+- Adobe Firefly — Recommended; Photo mode color tools correct shades accurately.
+- Leonardo — Suitable; Canvas color fix at low denoise preserves skin texture.
+- Flux — Suitable; Flux.1-dev guidance 3.5 holds makeup edge detail.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: magenta and blue LEDs tint faces and stage highlights clip.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the bridal close-up at highest resolution with original colors.
+Step 2: Upload into img2img or color correction mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = balance colourful stage lighting without erasing the event's energy / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = real skin colour, costume embroidery, stage lights and movement / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = controlled jewel tones with readable faces and costume detail / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [MAKEUP LOOK] = classic red lip bridal / soft nude glam / bold reception smoky
+  -> [SKIN TONE] = fair / wheatish / dusky
+  -> [LIGHT SOURCE] = warm tungsten venue / cool white hall / mixed stage lighting
+Step 5: Generate 3-4 variations and compare lipstick shade at 100% zoom.
+Step 6: Refine with the negative prompt if makeup style shifts.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ True designed makeup shades
+→ Natural even skin tone
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Reference the real lipstick shade
+• Keep makeup placement unchanged
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side raw bridal close-up with shifted makeup colors, right side true shade beauty result, soft pink background with gold divider, beauty text overlay, premium makeup editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Skin Retouch, Color Grading, wedding-editing, color-correction
 **12 · PERMALINK**
-indian-wedding-sangeet-stage-light-cleanup
-
+bridal-makeup-color-accuracy-enhancement-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to balance colourful stage lighting without erasing the event's; preserve natural detail for polished, album-ready results.
-
+AI bridal makeup color accuracy prompt that restores true lipstick and eye makeup shades in wedding photos while keeping skin natural.
 
 ---
 
 ## Prompt #33
 
 **1 · POST TITLE**
-Indian Wedding Mandap Detail and Exposure Edit Prompt
-
+Maang Tikka and Sindoor Detail Cleanup Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you recover mandap detail and balance warm ceremonial lighting, while protecting sacred décor, garlands, fire glow, faces and authentic setting. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Maang tikka and sindoor are sacred details in every bridal portrait. This prompt refines these forehead details while keeping jewelry shine and skin texture realistic. The bride's traditional look appears crisp, elegant, timeless, and beautifully respectful of the sacred ritual.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing bright décor clips while dark corners hide floral and wood detail; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple beneath the mandap clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Bridal forehead close-up with [JEWELRY TYPE] and [TRADITION MARK] on [SKIN TONE] skin, smudged sindoor edges, dull tikka shine, uneven forehead skin, stray hair strands, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing recover mandap detail and balance warm ceremonial lighting with natural…
-
+Maang tikka and sindoor cleanup before and after AI edit, refined forehead detail with real skin kept, bridal photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Bright décor clips while dark corners hide floral and wood detail in an authentic…
-After Image Alt: After wedding photo: Balanced warm exposure with rich readable mandap detail while preserving sacred…
-
+Before Image Alt: Smudged sindoor and dull maang tikka on bridal forehead before editing
+After Image Alt: Crisp maang tikka and neat sindoor with natural skin after editing
 **6 · PROMPT**
-Edit this wedding photograph to recover mandap detail and balance warm ceremonial lighting. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple beneath the mandap, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Refine the bridal forehead details in this close-up featuring [JEWELRY TYPE] and [TRADITION MARK] on [SKIN TONE] skin. Clean the sindoor edges into a neat natural line without redrawing the shape, sharpen the tikka metalwork and stone sparkle, and remove stray hair strands crossing the forehead. Even out the forehead skin tone while preserving real pores and texture, keep the tikka chain and parting hair intact and styled, and maintain accurate gold tones in the jewelry. Keep the bride's eyes and expression untouched. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+redrawn sindoor shape, fake gold shine, neon red vermillion, plastic skin, blurred pores, warped tikka chain, distorted hair parting, changed eye area, oversharpened jewelry, halos, banding, watermark, text overlay, cartoon jewelry, 3D render metal
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; detail cleanup keeps sacred markings shape-faithful.
+- Adobe Firefly — Recommended; Photo mode cleanup keeps skin texture natural.
+- Leonardo — Suitable; Canvas inpainting handles stray strands and smudges well.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders metalwork crisply.
+- Stable Diffusion — Limited; fine jewelry chains can distort at higher denoise.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: bright décor clips while dark corners hide floral and wood detail.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the forehead close-up at highest resolution, crop around the tikka area.
+Step 2: Upload into img2img or cleanup mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = recover mandap detail and balance warm ceremonial lighting / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = sacred décor, garlands, fire glow, faces and authentic setting / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = balanced warm exposure with rich readable mandap detail / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [JEWELRY TYPE] = heavy kundan maang tikka / delicate diamond tikka / traditional gold patti
+  -> [TRADITION MARK] = full sindoor line / subtle sindoor touch / bridal tilak accent
+  -> [SKIN TONE] = fair / wheatish / dusky
+Step 5: Generate 3-4 variations and compare detail accuracy at 100% zoom.
+Step 6: Refine with the negative prompt if the sindoor shape changes.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Neat crisp forehead details
+→ Natural skin with real pores
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Never redraw ritual markings
+• Keep gold tones authentic
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side smudged raw bridal forehead detail, right side crisp refined tikka and sindoor result, deep red background with gold divider, traditional text overlay, premium bridal detail aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Portrait Editing, Photo Retouch, wedding-editing, before-after
 **12 · PERMALINK**
-indian-wedding-mandap-detail-and-exposure-edit
-
+maang-tikka-and-sindoor-detail-cleanup-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to recover mandap detail and balance warm ceremonial lighting; preserve natural detail for polished, album-ready results.
-
+AI maang tikka and sindoor cleanup prompt that refines bridal forehead details while keeping jewelry shine and skin texture realistic.
 
 ---
 
 ## Prompt #34
 
 **1 · POST TITLE**
-Indian Wedding Saree Zari and Fabric Detail Prompt
-
+Wedding Photo Chromatic Aberration Removal Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you restore saree colour and fine zari texture without repainting, while protecting woven zari motif, pleats, original hue and natural drape. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Color fringing along edges can cheapen even the best wedding photos. This prompt carefully removes chromatic aberration completely while keeping fine detail and natural color true. The final image looks beautifully clean, crisp, and professionally corrected from corner to corner.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing flash glare flattens the border and folds lose fabric definition; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the bride's saree and border clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding [SHOT TYPE] photo with [FRINGE TYPE] chromatic aberration along [LENS LIGHT] edges, purple and green color fringing on jewelry and hair, high contrast boundary areas, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing restore saree colour and fine zari texture without repainting with natural…
-
+Wedding chromatic aberration removal before and after edit, color fringing cleaned with detail kept, photo correction result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Flash glare flattens the border and folds lose fabric definition in an authentic…
-After Image Alt: After wedding photo: Crisp silk detail with realistic reflective gold thread while preserving woven zari…
-
+Before Image Alt: Wedding photo with purple and green color fringing along bright edges before editing
+After Image Alt: Clean wedding photo with color fringing removed and sharp detail after editing
 **6 · PROMPT**
-Edit this wedding photograph to restore saree colour and fine zari texture without repainting. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the bride's saree and border, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Remove the [FRINGE TYPE] chromatic aberration from this wedding [SHOT TYPE] photo, visible along [LENS LIGHT] edges around jewelry, hair, and high-contrast boundaries. Eliminate purple, green, and blue color fringing completely while keeping edge sharpness, fine detail, and natural color accuracy in fabrics, skin, and metal surfaces. Do not soften the image while correcting fringes, carefully preserve the lens character and corner falloff naturally, and keep skin texture, fabric weave, and jewelry detail crisp. Maintain the original exposure, color depth, and atmospheric mood of the moment. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+softened edges, lost fine detail, desaturated colors, overcorrected grey edges, plastic skin, blurred hair, changed jewelry color, halo outlines, banding, sharpening artifacts, smeared fabric, watermark, text overlay, cartoon edges, 3D render flatness, flattened contrast
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- Adobe Firefly — Recommended; Photo mode optics cleanup removes fringes precisely.
+- ChatGPT Images — Recommended; targeted correction keeps edge detail intact.
+- Leonardo — Suitable; Canvas cleanup handles defined fringe areas well.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
+- Flux — Limited; correction pass can soften fine edge detail.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: flash glare flattens the border and folds lose fabric definition.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the photo at highest resolution without in-camera corrections.
+Step 2: Upload into img2img or optics correction mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = restore saree colour and fine zari texture without repainting / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = woven zari motif, pleats, original hue and natural drape / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = crisp silk detail with realistic reflective gold thread / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [FRINGE TYPE] = purple-green edge / blue-yellow edge / strong corner fringing
+  -> [SHOT TYPE] = jewelry close-up / backlit portrait / wide venue shot
+  -> [LENS LIGHT] = bright backlit / harsh direct light / high-contrast window
+Step 5: Generate 3-4 variations and compare edge sharpness at 100% zoom.
+Step 6: Refine with the negative prompt if edges look softened.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Clean fringe-free edges
+→ Sharp true natural color
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Check corners at 100% zoom
+• Keep edge sharpness intact
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side raw photo with purple green edge fringing, right side clean corrected sharp result, dark navy background with silver divider, technical text overlay, premium correction aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Photo Cleaning, HD Enhance, wedding-editing, photo-alternative
 **12 · PERMALINK**
-indian-wedding-saree-zari-and-fabric-detail
-
+wedding-photo-chromatic-aberration-removal-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to restore saree colour and fine zari texture without repainting; preserve natural detail for polished, album-ready results.
-
+AI chromatic aberration removal prompt for wedding photos that cleans color fringing on edges while keeping detail and natural color true.
 
 ---
 
 ## Prompt #35
 
 **1 · POST TITLE**
-Indian Wedding Turban and Sherwani Detail Prompt
-
+Sangeet Night Photo Color Enhancement Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you enhance sherwani embroidery and turban detail naturally, while protecting embroidery pattern, turban folds, face, boutonniere and silhouette. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Sangeet nights burst with music, dance, and dazzling stage colors. This prompt enriches stage colors and dance energy while keeping faces and outfits natural. Every single performance frame feels wonderfully vibrant, joyful, energetic, and ready for the wedding film edit.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing dark fabric merges with the background and small embellishments blur; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the groom's turban and sherwani clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Sangeet night [PERFORMANCE MOMENT] under [STAGE LIGHT] lighting with a [COLOR MOOD] mood needed, washed-out stage colors, dull costumes, flat contrast, noisy shadows, weak energy, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing enhance sherwani embroidery and turban detail naturally with natural…
-
+Sangeet night color enhancement before and after AI edit, vibrant stage colors with natural faces, performance photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Dark fabric merges with the background and small embellishments blur in an authentic…
-After Image Alt: After wedding photo: Defined traditional attire with natural fabric texture while preserving embroidery…
-
+Before Image Alt: Dull sangeet performance photo with washed-out stage colors before editing
+After Image Alt: Vibrant sangeet photo with rich stage colors and natural faces after editing
 **6 · PROMPT**
-Edit this wedding photograph to enhance sherwani embroidery and turban detail naturally. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the groom's turban and sherwani, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Enhance this sangeet night [PERFORMANCE MOMENT] photo captured under [STAGE LIGHT] lighting. Enrich the stage colors and costume tones with vibrant yet controlled saturation, apply a lively [COLOR MOOD] color mood across the frame, and rebuild the energy of the performance with contrast and depth. Keep every face natural with true skin tones, sharpen costume embroidery and prop detail, and clean noisy shadows without crushing the night atmosphere. Balance colored stage lights so they enhance rather than tint skin, and preserve the motion and joy of the moment. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+neon skin tints, oversaturated costumes, orange faces, crushed blacks, blown stage lights, changed expressions, distorted dancers, fake glow, halos around lights, banding, watermark, text overlay, cartoon crowd, 3D render stage, flattened energy, color bleeding
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; color enhancement keeps faces natural under stage light.
+- Adobe Firefly — Suitable; Photo mode saturation tools stay controlled per channel.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders vibrant costume color.
+- Leonardo — Suitable; Canvas enhancement lifts stage energy cleanly.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
+- Midjourney — Limited; vivid styles tint skin under colored lights.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: dark fabric merges with the background and small embellishments blur.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the sangeet photo at highest resolution with original colors.
+Step 2: Upload into img2img or color enhancement mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = enhance sherwani embroidery and turban detail naturally / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = embroidery pattern, turban folds, face, boutonniere and silhouette / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = defined traditional attire with natural fabric texture / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [PERFORMANCE MOMENT] = bride dance solo / couple performance / group choreography
+  -> [STAGE LIGHT] = purple and blue LEDs / warm golden spots / mixed disco colors
+  -> [COLOR MOOD] = vibrant festive / rich cinematic / bright pop
+Step 5: Generate 3-4 variations and compare skin tone at 100% zoom.
+Step 6: Refine with the negative prompt if skin picks up stage tint.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Vibrant rich stage colors
+→ Natural true skin tones
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Protect skin from color tint
+• Keep costume embroidery sharp
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side dull raw sangeet stage photo, right side vibrant colorful performance result, dark violet background with neon divider, energetic text overlay, premium sangeet editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Color Grading, HD Enhance, wedding-editing, color-correction
 **12 · PERMALINK**
-indian-wedding-turban-and-sherwani-detail
-
+sangeet-night-photo-color-enhancement-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to enhance sherwani embroidery and turban detail naturally; preserve natural detail for polished, album-ready results.
-
+AI sangeet night photo enhancement prompt that enriches stage colors and dance energy while keeping faces and outfits natural.
 
 ---
 
 ## Prompt #36
 
 **1 · POST TITLE**
-Wedding Fireworks Couple Portrait Highlight Edit Prompt
-
+Wedding Couple Silhouette Enhancement Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you recover a fireworks portrait while retaining the night sky, while protecting firework trails, faces, hair outlines and deep night ambience. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Silhouette shots can turn wedding couples into pure poetry against glowing skies. This prompt beautifully deepens dramatic backlit shapes with clean edges and rich sky tones kept natural. The final frame feels truly cinematic, deeply romantic, elegant, and completely timeless.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing firework bursts clip and the couple is underexposed in a noisy frame; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple beneath wedding fireworks clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding couple [SILHOUETTE POSE] against [SKY BACKDROP] sky with [LIGHT EDGE] light edge, weak silhouette contrast, washed sky colors, fuzzy subject edges, grey haze, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing recover a fireworks portrait while retaining the night sky with natural…
-
+Wedding couple silhouette enhancement before and after AI edit, dramatic backlit shapes with rich sky, romantic photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Firework bursts clip and the couple is underexposed in a noisy frame in an authentic…
-After Image Alt: After wedding photo: Balanced exposure with vivid controlled fireworks while preserving firework trails,…
-
+Before Image Alt: Weak wedding couple silhouette with washed-out sky and fuzzy edges before editing
+After Image Alt: Dramatic couple silhouette with clean edges and rich glowing sky after editing
 **6 · PROMPT**
-Edit this wedding photograph to recover a fireworks portrait while retaining the night sky. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple beneath wedding fireworks, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Enhance this wedding couple silhouette of [SILHOUETTE POSE] against a [SKY BACKDROP] sky with a [LIGHT EDGE] light edge. Deepen the silhouette contrast so the couple's shape reads boldly and cleanly, sharpen the subject edges without halos, and enrich the sky tones with natural gradient depth. Keep tiny rim light details like hair strands and veil edges glowing softly, balance the exposure so the sky retains texture and color, and preserve the romantic mood of the backlight. Do not reveal hidden facial detail inside the silhouette. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+visible face detail inside silhouette, halo outlines, pasted sky gradient, oversaturated sunset, fuzzy warped edges, distorted couple shape, floating accessories, crushed sky texture, banding, watermark, text overlay, cartoon silhouette, 3D render sunset, fake rim light, flattened gradient
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; silhouette instruction keeps shapes bold and clean.
+- Adobe Firefly — Recommended; Photo mode contrast tools deepen shapes naturally.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders rich sky gradients.
+- Leonardo — Suitable; Canvas enhancement sharpens subject edges well.
+- Stable Diffusion — Limited; edge halos appear easily at higher denoise.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: firework bursts clip and the couple is underexposed in a noisy frame.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the silhouette photo at highest resolution with full sky range.
+Step 2: Upload into img2img or contrast enhancement mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = recover a fireworks portrait while retaining the night sky / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = firework trails, faces, hair outlines and deep night ambience / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = balanced exposure with vivid controlled fireworks / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [SILHOUETTE POSE] = forehead touch / dip kiss / walking hand in hand
+  -> [SKY BACKDROP] = golden sunset / dramatic monsoon clouds / twilight blue
+  -> [LIGHT EDGE] = warm rim glow / soft halo edge / crisp outline
+Step 5: Generate 3-4 variations and compare edge quality at 100% zoom.
+Step 6: Refine with the negative prompt if edges glow with halos.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Bold clean silhouette shape
+→ Rich natural sky gradient
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Keep facial area fully dark
+• Preserve veil and hair rim light
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side flat weak raw silhouette photo, right side dramatic rich silhouette result, sunset orange background with dark divider, romantic text overlay, premium silhouette aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Color Grading, Portrait Editing, wedding-editing, before-after
 **12 · PERMALINK**
-wedding-fireworks-couple-portrait-highlight-edit
-
+wedding-couple-silhouette-enhancement-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to recover a fireworks portrait while retaining the night sky; preserve natural detail for polished, album-ready results.
-
+AI wedding silhouette enhancement prompt that deepens dramatic backlit couple shapes with clean edges and rich sky tones kept natural.
 
 ---
 
 ## Prompt #37
 
 **1 · POST TITLE**
-Wedding First Dance Spotlight Recovery Prompt
-
+Wedding Food and Dessert Table Cleanup Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you recover a spotlight first-dance image with soft theatrical contrast, while protecting dance pose, gown folds, hands, faces and light direction. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Wedding food tables and dessert displays deserve to look exactly as delicious as they actually taste. This prompt carefully removes clutter and fixes lighting on dessert displays while keeping all the food looking naturally fresh. The final images feel truly editorial, wonderfully appetizing, and completely album-worthy.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing a hot spotlight clips the gown while the audience falls into murky shadow; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple during their first dance clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding [FOOD TYPE] display on a [TABLE STYLE] table under [LIGHT MOOD] light, cluttered plates and cutlery, dull food colors, harsh shadows, messy napkins and tongs, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing recover a spotlight first-dance image with soft theatrical contrast with…
-
+Wedding food table cleanup before and after AI edit, clutter removed with fresh food look, catering photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: A hot spotlight clips the gown while the audience falls into murky shadow in an…
-After Image Alt: After wedding photo: Romantic focused light with detail in shadows and dress while preserving dance pose,…
-
+Before Image Alt: Cluttered wedding dessert table with dull food colors and harsh shadows before editing
+After Image Alt: Clean wedding dessert table with fresh appetizing food and soft light after editing
 **6 · PROMPT**
-Edit this wedding photograph to recover a spotlight first-dance image with soft theatrical contrast. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple during their first dance, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Clean and enhance this wedding [FOOD TYPE] display arranged on a [TABLE STYLE] table under [LIGHT MOOD] light. Remove cluttered plates, used cutlery, messy napkins, and stray serving tools while keeping the food itself untouched and looking fresh. Fix harsh shadows with soft natural light, bring out the natural color and texture of desserts and dishes, keep garnish detail crisp, and tidy the table styling so the display reads like an editorial food photograph. Preserve natural steam, glaze, sheen, and freshness cues exactly as captured. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+plastic food, fake steam, oversaturated colors, cloned plates, smeared garnish, melted desserts, distorted tableware, changed food type, waxy glaze, halos, banding, watermark, text overlay, cartoon food, 3D render dishes, unnatural shadows
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; clutter removal keeps food looking untouched and fresh.
+- Adobe Firefly — Recommended; Generative Fill clears table clutter invisibly.
+- Leonardo — Suitable; Canvas inpainting removes defined objects cleanly.
+- Stable Diffusion — Suitable; inpainting CFG 7-8 preserves food texture.
+- Flux — Limited; food fills can repaint dishes and garnish.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: a hot spotlight clips the gown while the audience falls into murky shadow.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the food photo at highest resolution before touching styling.
+Step 2: Mask clutter items, paste this prompt into Generative Fill or inpainting.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = recover a spotlight first-dance image with soft theatrical contrast / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = dance pose, gown folds, hands, faces and light direction / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = romantic focused light with detail in shadows and dress / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [FOOD TYPE] = dessert counter / live chaat station / main course spread
+  -> [TABLE STYLE] = floral decorated banquet / rustic wooden / luxury white linen
+  -> [LIGHT MOOD] = warm candle glow / bright hall light / soft window daylight
+Step 5: Generate 3-4 variations and compare food freshness at 100% zoom.
+Step 6: Refine with the negative prompt if food looks artificial.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Clean styled food display
+→ Fresh appetizing food look
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Never repaint the food itself
+• Keep garnish and glaze detail
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side cluttered raw dessert table photo, right side clean fresh styled food display, warm cream background with copper divider, foodie text overlay, premium catering aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Object Removal, Photo Cleaning, wedding-editing, object-removal
 **12 · PERMALINK**
-wedding-first-dance-spotlight-recovery
-
+wedding-food-and-dessert-table-cleanup-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to recover a spotlight first-dance image with soft theatrical; preserve natural detail for polished, album-ready results.
-
+AI wedding food table cleanup prompt that removes clutter and fixes lighting on dessert displays while keeping food looking fresh.
 
 ---
 
 ## Prompt #38
 
 **1 · POST TITLE**
-Wedding Cake Cutting Reception Photo Cleanup Prompt
-
+Haldi Ceremony Photo Yellow Tone Correction Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you clean a cake-cutting photo and balance reception light, while protecting cake decoration, knife, hands, expressions and table perspective. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Haldi ceremonies beautifully glow yellow, but cameras often badly overdo the heavy cast. This prompt carefully fixes the yellow color balance while keeping turmeric glow, skin tone, and outfit colors true. The final photos stay cheerful, warm, lively, and naturally festive.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing cake highlights clip and cluttered table items compete with the moment; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple cutting the wedding cake clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Haldi ceremony photo with [OUTFIT TYPE] outfit and [TURMERIC LEVEL] turmeric application on [SKIN TONE] skin, heavy yellow color cast, green-shifted skin, dull whites, muddy shadows, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing clean a cake-cutting photo and balance reception light with natural album-ready…
-
+Haldi ceremony yellow tone correction before and after AI edit, balanced colors with turmeric glow kept, wedding photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Cake highlights clip and cluttered table items compete with the moment in an…
-After Image Alt: After wedding photo: Clear celebratory focus with natural white balance while preserving cake decoration,…
-
+Before Image Alt: Haldi photo with heavy yellow color cast and green-shifted skin before editing
+After Image Alt: Balanced haldi photo with true skin tone and warm turmeric glow after editing
 **6 · PROMPT**
-Edit this wedding photograph to clean a cake-cutting photo and balance reception light. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple cutting the wedding cake, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Correct the yellow color cast in this haldi ceremony photo featuring an [OUTFIT TYPE] outfit with [TURMERIC LEVEL] turmeric application on [SKIN TONE] skin. Neutralize the heavy yellow and green shifts so skin tones read natural and healthy while keeping the warm turmeric glow and festive yellow mood of the ceremony. Restore true white in the outfits, clean muddy shadows, and keep turmeric paste texture and flower detail visible and sharp. Balance the overall white balance carefully without losing the cheerful festive atmosphere of the ceremony. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+bleached yellow mood, grey lifeless skin, changed turmeric color, lost festive warmth, plastic skin, blurred paste texture, oversaturation, blue skin cast, banding, halos, changed outfit colors, watermark, text overlay, cartoon flowers, 3D render flatness, drained colors
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- Adobe Firefly — Recommended; Photo mode white balance fixes casts without losing warmth.
+- ChatGPT Images — Recommended; correction instruction keeps festive mood intact.
+- Leonardo — Suitable; Canvas color fix at low denoise holds texture.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
+- Flux — Suitable; Flux.1-dev guidance 3.5 keeps turmeric tones honest.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: cake highlights clip and cluttered table items compete with the moment.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the haldi photo at highest resolution with original colors.
+Step 2: Upload into img2img or white balance mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = clean a cake-cutting photo and balance reception light / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = cake decoration, knife, hands, expressions and table perspective / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = clear celebratory focus with natural white balance / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [OUTFIT TYPE] = yellow kurta set / white cotton saree / floral print outfit
+  -> [TURMERIC LEVEL] = light glow application / full paste coverage / smeared playful application
+  -> [SKIN TONE] = fair / wheatish / dusky
+Step 5: Generate 3-4 variations and compare skin tone at 100% zoom.
+Step 6: Refine with the negative prompt if the festive warmth drains.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Balanced natural skin tone
+→ Warm festive turmeric glow kept
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Keep the ceremony mood warm
+• Preserve turmeric paste texture
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side raw haldi photo with heavy yellow cast, right side balanced natural color result, sunny yellow background with white divider, festive text overlay, premium haldi editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Color Grading, Photo Cleaning, wedding-editing, color-correction
 **12 · PERMALINK**
-wedding-cake-cutting-reception-photo-cleanup
-
+haldi-ceremony-photo-yellow-tone-correction-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to clean a cake-cutting photo and balance reception light; preserve natural detail for polished, album-ready results.
-
+AI haldi ceremony photo correction prompt that fixes yellow color cast while keeping turmeric glow, skin tone, and outfit colors true.
 
 ---
 
 ## Prompt #39
 
 **1 · POST TITLE**
-Wedding Candid Laugh Portrait Natural Retouch Prompt
-
+Wedding Reception Red-Eye Removal Photo Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you refine a candid laugh while retaining genuine expression, while protecting smile lines, teeth shade, eye shape and candid personality. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Flash photography at receptions leaves red-eye in even the loveliest portraits. This prompt cleans flash red-eye in reception photos while keeping real eye color and skin texture natural. Wedding guests and family members look bright, clear, natural, and refreshingly human.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing flash shine and small temporary blemishes distract from the moment; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the laughing couple clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Reception portrait of [SUBJECT TYPE] with [FLASH ANGLE] flash causing [EYE COLOR]-ish red-eye glow, harsh pupil reflection, flat flash light, dull skin tone, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing refine a candid laugh while retaining genuine expression with natural…
-
+Wedding red-eye removal before and after AI edit, flash glow cleaned with real eye color kept, reception photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Flash shine and small temporary blemishes distract from the moment in an authentic…
-After Image Alt: After wedding photo: Clean, true-to-life skin with expressive detail while preserving smile lines, teeth…
-
+Before Image Alt: Reception portrait with red-eye flash glow and harsh pupil reflection before editing
+After Image Alt: Clear reception portrait with natural eye color and soft light after editing
 **6 · PROMPT**
-Edit this wedding photograph to refine a candid laugh while retaining genuine expression. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the laughing couple, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Remove the red-eye flash glow from this reception portrait of [SUBJECT TYPE] caused by [FLASH ANGLE] flash. Restore the natural [EYE COLOR] eye color and dark pupil look, clean the harsh red reflection from both eyes evenly, and keep real eye texture, catchlights, and lash detail sharp and believable. Soften the flat flash lighting on the face gently, keep skin texture and pores natural, and maintain the original expression and head position exactly. Do not change the eye shape, iris detail, or color family at all. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+black bead eyes, glowing pupils, changed eye color, plastic eyes, distorted eye shape, lost catchlights, waxy skin, blurred lashes, over-darkened eyes, halos, banding, changed expression, watermark, text overlay, cartoon eyes, 3D render face
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; targeted red-eye fix keeps eye texture believable.
+- Adobe Firefly — Recommended; Photo mode cleanup restores eye color naturally.
+- Leonardo — Suitable; Canvas inpainting handles eye reflections precisely.
+- Flux — Suitable; Flux.1-dev guidance 3.5 holds lash detail well.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: flash shine and small temporary blemishes distract from the moment.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the portrait at highest resolution, crop around the eye area.
+Step 2: Upload into img2img or red-eye fix mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = refine a candid laugh while retaining genuine expression / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = smile lines, teeth shade, eye shape and candid personality / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = clean, true-to-life skin with expressive detail / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [SUBJECT TYPE] = bride close-up / groom close-up / guest candid
+  -> [FLASH ANGLE] = direct on-camera / bounced ceiling / side-mounted
+  -> [EYE COLOR] = deep brown / dark black / hazel
+Step 5: Generate 3-4 variations and compare eye texture at 100% zoom.
+Step 6: Refine with the negative prompt if eyes look like beads.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Natural clear eye color
+→ Soft flash light on face
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Keep catchlights alive
+• Match both eyes evenly
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side raw portrait with red-eye flash glow, right side clear natural eyes result, dark maroon background with silver divider, bold text overlay, premium portrait cleanup aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Face Cleanup, Photo Retouch, wedding-editing, before-after
 **12 · PERMALINK**
-wedding-candid-laugh-portrait-natural-retouch
-
+wedding-reception-red-eye-removal-photo-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to refine a candid laugh while retaining genuine expression; preserve natural detail for polished, album-ready results.
-
+AI wedding red-eye removal prompt that cleans flash red-eye in reception photos while keeping real eye color and skin texture natural.
 
 ---
 
 ## Prompt #40
 
 **1 · POST TITLE**
-Wedding Parent and Couple Portrait Tone Matching Prompt
-
+Wedding Invitation Photo Enhancement Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you match exposure across the couple and older family members gently, while protecting age lines, individual identity, clothing colour and expression. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Beautiful wedding invitations always begin with the perfect couple photo, carefully chosen and edited. This prompt professionally prepares your couple photos for elegant invites with refined color grading and print-ready clarity. Your final invitation cards look polished, deeply personal, and beautifully professional.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing faces vary in brightness and mixed light shifts complexions apart; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple with their parents clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding invitation candidate photo of [COUPLE POSE] in [INVITE STYLE] style with [COLOR THEME] tones, dull colors, soft focus, uneven lighting, cluttered background, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing match exposure across the couple and older family members gently with natural…
-
+Wedding invitation photo enhancement before and after AI edit, elegant print-ready couple photo, invite design result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Faces vary in brightness and mixed light shifts complexions apart in an authentic…
-After Image Alt: After wedding photo: Harmonised exposure that respects each person's complexion while preserving age…
-
+Before Image Alt: Dull invitation candidate photo with soft focus and cluttered background before editing
+After Image Alt: Elegant print-ready invitation photo with clean colors and sharp couple after editing
 **6 · PROMPT**
-Edit this wedding photograph to match exposure across the couple and older family members gently. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple with their parents, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Enhance this wedding invitation candidate photo of [COUPLE POSE] in an [INVITE STYLE] style with [COLOR THEME] tones. Refine the couple's photo with elegant color grading, sharpen faces, jewelry, and outfit detail for print clarity, and clean or soften the background so the couple commands the invitation layout. Keep skin texture, fabric weave, and expressions completely natural, balance the lighting across both faces, and deliver a polished print-ready image with clean edges and accurate color reproduction. Preserve the romantic tone of the original moment. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+oversaturated colors, plastic skin, blurred faces, distorted features, changed outfit colors, heavy vignette, printed text artifacts, watermark, banding, halos, cartoon couple, 3D render look, fake gold filters, cluttered background left behind, flattened contrast, cropped limbs
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; invitation polish keeps couple photos natural and clean.
+- Adobe Firefly — Recommended; Photo mode finishing gives elegant print-ready color.
+- Leonardo — Suitable; Canvas cleanup softens cluttered backgrounds well.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders rich detail for print.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: faces vary in brightness and mixed light shifts complexions apart.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the couple photo at highest resolution with print intent.
+Step 2: Upload into img2img or enhancement mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = match exposure across the couple and older family members gently / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = age lines, individual identity, clothing colour and expression / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = harmonised exposure that respects each person's complexion / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [COUPLE POSE] = romantic forehead kiss / elegant side pose / traditional seated pose
+  -> [INVITE STYLE] = minimal modern / classic royal / floral romantic
+  -> [COLOR THEME] = gold and ivory / blush and rose / deep red and gold
+Step 5: Generate 3-4 variations and compare print clarity at 100% zoom.
+Step 6: Refine with the negative prompt if colors look oversaturated.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Elegant print-ready photo
+→ Natural couple detail preserved
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Check sharpness at print size
+• Match color theme to card design
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side dull raw invitation couple photo, right side elegant print-ready result, ivory background with gold divider, invitation text overlay, premium invite design aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Photo Retouch, Color Grading, wedding-editing, ai-prompt
 **12 · PERMALINK**
-wedding-parent-and-couple-portrait-tone-matching
-
+wedding-invitation-photo-enhancement-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to match exposure across the couple and older family members; preserve natural detail for polished, album-ready results.
-
+AI wedding invitation photo enhancement prompt that prepares couple photos for invites with elegant color and print-ready clarity.
 
 ---
 
 ## Prompt #41
 
 **1 · POST TITLE**
-Wedding Veil Backlight Detail and Highlight Recovery Prompt
-
+Wedding Couple Golden Hour Look Color Grading Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you recover a backlit veil while preserving translucency and rim light, while protecting fine netting, hair, facial detail and directional backlight. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Golden hour light makes wedding couple photos glow with romance. This prompt adds warm sunset tones with rich cinematic depth while keeping skin and outfits true. The beautiful result looks naturally sun-kissed, dreamy, warm, and completely believable in every single frame.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing bright veil edges disappear against a washed-out background; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the bride's backlit veil clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding couple [SHOT TYPE] during [GOLDEN LOOK] light with flat grey tones, weak warm glow, dull [SKY MOOD] sky, lifeless skin color, flat contrast, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing recover a backlit veil while preserving translucency and rim light with natural…
-
+Wedding golden hour color grading before and after AI edit, warm sun-kissed glow with natural skin, couple photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Bright veil edges disappear against a washed-out background in an authentic event…
-After Image Alt: After wedding photo: Visible sheer fabric with delicate luminous edges while preserving fine netting,…
-
+Before Image Alt: Flat wedding couple photo with grey tones and weak warm glow before editing
+After Image Alt: Sun-kissed couple photo with warm golden glow and natural skin after editing
 **6 · PROMPT**
-Edit this wedding photograph to recover a backlit veil while preserving translucency and rim light. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the bride's backlit veil, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Grade this wedding couple [SHOT TYPE] photo captured during [GOLDEN LOOK] light with a warm golden hour cinematic treatment. Build rich sunset warmth across the frame with soft highlight rolloff, add a gentle [SKY MOOD] sky mood above, and sculpt golden light on faces and outfits without orange skin. Keep skin tones natural and true, preserve fabric colors and jewelry sparkle, and enhance the natural glow along hair and veil edges. Maintain clean shadows with warm depth and keep the romantic atmosphere honest. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+orange skin, oversaturated sunset, neon golden tint, blown highlights, crushed shadows, changed outfit colors, plastic skin, blurred pores, halos around hair, banding, HDR artifacts, watermark, text overlay, cartoon sky, 3D render glow, flattened romance
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; golden hour grading keeps skin tones natural and warm.
+- Adobe Firefly — Recommended; Photo mode color tools build sunset warmth gently.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders soft golden light well.
+- Leonardo — Suitable; Canvas enhancement lifts warm tones cleanly.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
+- Midjourney — Limited; golden styles often push skin too orange.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: bright veil edges disappear against a washed-out background.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the couple photo at highest resolution with original colors.
+Step 2: Upload into img2img or color grading mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = recover a backlit veil while preserving translucency and rim light / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = fine netting, hair, facial detail and directional backlight / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = visible sheer fabric with delicate luminous edges / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [GOLDEN LOOK] = real sunset hour / late afternoon sun / backlit golden rim
+  -> [SHOT TYPE] = walking together / standing close embrace / laughing candid
+  -> [SKY MOOD] = soft peach sky / dramatic orange clouds / gentle clear blue
+Step 5: Generate 3-4 variations and compare skin tone at 100% zoom.
+Step 6: Refine with the negative prompt if skin turns orange.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Warm sun-kissed golden glow
+→ Natural true skin tones
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Protect skin from orange shift
+• Keep highlight rolloff soft
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side flat grey raw couple photo, right side warm golden hour graded result, sunset orange background with gold divider, romantic text overlay, premium golden hour aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Color Grading, HD Enhance, wedding-editing, color-correction
 **12 · PERMALINK**
-wedding-veil-backlight-detail-and-highlight-recovery
-
+wedding-couple-golden-hour-look-color-grading-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to recover a backlit veil while preserving translucency and rim; preserve natural detail for polished, album-ready results.
-
+AI golden hour color grading prompt for wedding couple photos that adds warm sunset glow while keeping skin tones and outfits true.
 
 ---
 
 ## Prompt #42
 
 **1 · POST TITLE**
-Wedding Rainy Day Portrait Reflection and Tone Edit Prompt
-
+Wedding Photo Watermark and Date Stamp Removal Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you balance a rainy wedding portrait and control wet-surface reflections, while protecting rain atmosphere, skin tones, veil, water reflections and emotion. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Old watermarks and date stamps distract from beautiful wedding memories. This prompt cleans marks and timestamps while keeping image detail fully intact. The beautifully restored photo looks clean, seamless, professional, and completely ready for family albums and large wall prints.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing grey sky, damp fabric and reflective pavement make the frame muddy; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple outdoors in light rain clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding [SHOT TYPE] photo with [MARK TYPE] mark across [SURFACE TYPE] area, distracting timestamp text, visible logo watermark, patched look on details, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing balance a rainy wedding portrait and control wet-surface reflections with…
-
+Wedding watermark and date stamp removal before and after AI edit, marks cleaned with detail kept, photo restoration result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Grey sky, damp fabric and reflective pavement make the frame muddy in an authentic…
-After Image Alt: After wedding photo: Moody clean tones with realistic wet reflections while preserving rain atmosphere,…
-
+Before Image Alt: Wedding photo with distracting watermark and date stamp across the image before editing
+After Image Alt: Clean wedding photo with watermark and timestamp removed seamlessly after editing
 **6 · PROMPT**
-Edit this wedding photograph to balance a rainy wedding portrait and control wet-surface reflections. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple outdoors in light rain, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Remove the [MARK TYPE] mark from this wedding [SHOT TYPE] photo located across the [SURFACE TYPE] area. Erase the watermark, logo, or date stamp text completely and rebuild the underlying texture, fabric, skin, or background so the patch is invisible and seamless. Preserve all original image detail, sharpness, and color around the cleaned area, match the local grain and lighting exactly, and keep the overall photo quality, sharpness, and color depth completely untouched. Do not crop the composition or alter any part of the scene. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+ghost text remains, smeared texture, cloned background patterns, blurred patch edges, color mismatch, lost image detail, warped fabric, changed skin texture, halos, banding, watermark re-appearing, cropped edges, text overlay, cartoon patch, 3D render fill, visible repair seams
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- Adobe Firefly — Recommended; Generative Fill rebuilds texture under marks invisibly.
+- ChatGPT Images — Recommended; targeted erasure keeps surrounding detail intact.
+- Leonardo — Suitable; Canvas inpainting handles text and stamp removal well.
+- Stable Diffusion — Suitable; inpainting CFG 7-8 preserves local grain.
+- Flux — Limited; text erasure can smudge fine texture underneath.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: grey sky, damp fabric and reflective pavement make the frame muddy.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the marked photo at highest resolution without cropping.
+Step 2: Mask the watermark or stamp text, paste this prompt into inpainting.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = balance a rainy wedding portrait and control wet-surface reflections / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = rain atmosphere, skin tones, veil, water reflections and emotion / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = moody clean tones with realistic wet reflections / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [MARK TYPE] = corner logo watermark / burnt-in date stamp / diagonal text overlay
+  -> [SURFACE TYPE] = plain background / fabric and outfit / skin and face area
+  -> [SHOT TYPE] = couple portrait / ceremony wide shot / reception candid
+Step 5: Generate 3-4 variations and compare patched areas at 100% zoom.
+Step 6: Refine with the negative prompt if ghost text remains.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Invisible mark removal
+→ Preserved original image detail
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Mask text precisely with soft edges
+• Match grain across patched areas
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side raw photo with watermark and date stamp, right side clean seamless result, dark grey background with green divider, restoration text overlay, premium cleanup aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Object Removal, Photo Cleaning, wedding-editing, object-removal
 **12 · PERMALINK**
-wedding-rainy-day-portrait-reflection-and-tone-edit
-
+wedding-photo-watermark-and-date-stamp-removal-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to balance a rainy wedding portrait and control wet-surface; preserve natural detail for polished, album-ready results.
-
+AI watermark and date stamp removal prompt for wedding photos that cleans marks and timestamps while keeping image detail fully intact.
 
 ---
 
 ## Prompt #43
 
 **1 · POST TITLE**
-Wedding Beach Portrait Horizon and Colour Edit Prompt
-
+Bridal Dupatta Draping Fix and Cleanup Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you balance a beach wedding portrait and refine sea-sky colour, while protecting horizon level, skin undertones, dress detail and sea texture. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+A gracefully draped dupatta completes the bridal look, but slips and folds happen. This prompt fixes draping and placement while keeping fabric texture and color natural. The beautiful bride looks elegant, polished, graceful, and perfectly styled in every single frame.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing haze washes out the horizon and sand casts yellow onto skin; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple by the sea clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Bride with [DRAPE STYLE] [FABRIC TYPE] dupatta showing [ISSUE TYPE] issues, messy folds, uneven fall over shoulder, distracting creases, dull fabric color, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing balance a beach wedding portrait and refine sea-sky colour with natural…
-
+Bridal dupatta draping fix before and after AI edit, elegant folds with fabric texture kept, bridal photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Haze washes out the horizon and sand casts yellow onto skin in an authentic event…
-After Image Alt: After wedding photo: Soft coastal colour with clean whites and an even horizon while preserving horizon…
-
+Before Image Alt: Messy bridal dupatta with uneven fall and distracting creases before editing
+After Image Alt: Elegant bridal dupatta with graceful drape and natural fabric after editing
 **6 · PROMPT**
-Edit this wedding photograph to balance a beach wedding portrait and refine sea-sky colour. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple by the sea, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Fix the dupatta draping on this bride wearing a [DRAPE STYLE] [FABRIC TYPE] dupatta with [ISSUE TYPE] issues. Reshape the folds and fall so the drape looks graceful and balanced over the shoulder and arm, clean distracting creases and awkward bunching, and keep the fabric texture, embroidery, and border detail sharp and authentic. Preserve the original color, sheen, and texture of the [FABRIC TYPE] fabric, keep the bride's face, jewelry, hair, and skin fully untouched, and maintain soft natural shadows and depth within the folds. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+warped fabric folds, melted embroidery, changed dupatta color, stiff cardboard drape, plastic sheen, distorted border pattern, cloned texture, changed bride face, halo edges, banding, watermark, text overlay, cartoon cloth, 3D render fabric, floating fabric clumps, unnatural shadows
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; drape correction keeps fabric texture and color honest.
+- Adobe Firefly — Recommended; Generative Fill reshapes folds convincingly.
+- Leonardo — Suitable; Canvas inpainting cleans creases at low denoise.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders fabric fall naturally.
+- Stable Diffusion — Limited; fold reshaping can warp embroidery patterns.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: haze washes out the horizon and sand casts yellow onto skin.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the bridal photo at highest resolution with full drape visible.
+Step 2: Mask the problem drape areas, paste this prompt into Generative Edit.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = balance a beach wedding portrait and refine sea-sky colour / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = horizon level, skin undertones, dress detail and sea texture / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = soft coastal colour with clean whites and an even horizon / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [DRAPE STYLE] = over-head traditional / side-shoulder elegant / open-arm flowing
+  -> [FABRIC TYPE] = net dupatta / silk dupatta / organza dupatta
+  -> [ISSUE TYPE] = messy bunching / uneven shoulder fall / distracting creases
+Step 5: Generate 3-4 variations and compare fabric detail at 100% zoom.
+Step 6: Refine with the negative prompt if folds look warped.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Graceful balanced drape fall
+→ Authentic fabric texture kept
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Keep embroidery borders aligned
+• Preserve shadow depth in folds
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side raw bride with messy dupatta folds, right side elegant graceful drape result, blush pink background with gold divider, bridal text overlay, premium drape editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Photo Retouch, Portrait Editing, wedding-editing, before-after
 **12 · PERMALINK**
-wedding-beach-portrait-horizon-and-colour-edit
-
+bridal-dupatta-draping-fix-and-cleanup-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to balance a beach wedding portrait and refine sea-sky colour; preserve natural detail for polished, album-ready results.
-
+AI bridal dupatta draping fix prompt that corrects folds and placement in wedding photos while keeping fabric texture and color natural.
 
 ---
 
 ## Prompt #44
 
 **1 · POST TITLE**
-Wedding Garden Portrait Green Cast Correction Prompt
-
+Wedding Couple Face Symmetry Cleanup Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you remove green foliage spill from faces while keeping garden colour, while protecting natural complexions, foliage, hair edges and dress detail. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Slightly awkward camera angles can easily make faces look uneven in treasured couple photos. This prompt fixes subtle facial asymmetry while keeping identity and skin texture real. Both faces look beautifully balanced, natural, warm, and completely themselves in the final treasured portrait.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing leaf bounce creates green shadows and the lawn looks oversaturated; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the couple in a garden clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding [SUBJECT TYPE] photo at [ANGLE TYPE] angle with [FACE ISSUE] facial asymmetry, uneven eyes or jawline, slight lens distortion, awkward expression freeze, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing remove green foliage spill from faces while keeping garden colour with natural…
-
+Wedding face symmetry cleanup before and after AI edit, balanced natural features with identity kept, couple portrait result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Leaf bounce creates green shadows and the lawn looks oversaturated in an authentic…
-After Image Alt: After wedding photo: Fresh garden greens with neutral skin and delicate contrast while preserving natural…
-
+Before Image Alt: Wedding portrait with uneven facial features and slight distortion before editing
+After Image Alt: Balanced wedding portrait with natural symmetric faces after editing
 **6 · PROMPT**
-Edit this wedding photograph to remove green foliage spill from faces while keeping garden colour. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the couple in a garden, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Balance the facial features in this wedding [SUBJECT TYPE] photo shot at an [ANGLE TYPE] angle with [FACE ISSUE] asymmetry. Gently correct uneven eyes, jawline, and brow alignment to a soft natural balanced state while respecting original facial character and preserving each person's unique identity, skin texture, pores, and real features completely. Remove slight lens distortion around faces, gently balance brow and lip alignment, keep expressions warm and genuine, and maintain natural face proportions without any plastic or altered look. Keep hair, jewelry, outfits, and background untouched and original. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+changed identity, swapped features, plastic surgery look, waxy skin, blurred pores, distorted eyes, fake symmetry, enlarged eyes, altered smile, warped jawline, halos, banding, watermark, text overlay, cartoon face, 3D render mannequin look
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; subtle symmetry work preserves real identity fully.
+- Adobe Firefly — Recommended; Photo mode face tools stay gentle and natural.
+- Leonardo — Suitable; Canvas inpainting corrects defined asymmetry well.
+- Flux — Suitable; Flux.1-dev guidance 3.5 keeps facial identity stable.
+- Stable Diffusion — Limited; face passes can drift identity at higher denoise.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: leaf bounce creates green shadows and the lawn looks oversaturated.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the portrait at highest resolution, crop to face framing.
+Step 2: Upload into img2img or face refine mode, keep strength very low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = remove green foliage spill from faces while keeping garden colour / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = natural complexions, foliage, hair edges and dress detail / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = fresh garden greens with neutral skin and delicate contrast / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [SUBJECT TYPE] = couple together / bride solo / groom solo
+  -> [ANGLE TYPE] = slight side tilt / straight frontal / three-quarter turn
+  -> [FACE ISSUE] = uneven eyes / jawline asymmetry / brow misalignment
+Step 5: Generate 3-4 variations and compare identity at 100% zoom.
+Step 6: Refine with the negative prompt if features drift.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Balanced natural facial features
+→ Fully preserved real identity
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Use very low edit strength
+• Compare identity at 100% zoom
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side raw portrait with uneven facial features, right side balanced natural face result, soft grey background with rose divider, portrait text overlay, premium face refine aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Face Cleanup, Portrait Editing, wedding-editing, portrait-editing
 **12 · PERMALINK**
-wedding-garden-portrait-green-cast-correction
-
+wedding-couple-face-symmetry-cleanup-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to remove green foliage spill from faces while keeping garden; preserve natural detail for polished, album-ready results.
-
+AI wedding face symmetry cleanup prompt that fixes uneven facial features in couple photos while keeping identity and skin texture real.
 
 ---
 
 ## Prompt #45
 
 **1 · POST TITLE**
-Wedding Vintage Family Photo Restoration Prompt
-
+Wedding Photo HDR Enhancement and Tone Mapping Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you restore fading and minor damage in an old wedding photograph, while protecting original faces, period clothing, grain, tonal character and composition. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Wedding scenes hold bright skies and deep shadows in one frame. This prompt balances tone mapping in high dynamic range photos while keeping texture and mood natural. The final image shows beautiful full detail everywhere without ever looking flat or over-processed.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing fading, scratches and dust reduce clarity in a cherished print; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the vintage wedding portrait clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding [SCENE TYPE] scene with [HDR LEVEL] dynamic range, blown bright windows, crushed dark corners, lost detail in outfits and decor, harsh contrast, losing the [MOOD TYPE] mood, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing restore fading and minor damage in an old wedding photograph with natural…
-
+Wedding HDR enhancement and tone mapping before and after edit, balanced detail with natural mood, photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Fading, scratches and dust reduce clarity in a cherished print in an authentic event…
-After Image Alt: After wedding photo: Faithful restored detail without modernising the era while preserving original…
-
+Before Image Alt: Wedding photo with blown highlights and crushed dark corners before editing
+After Image Alt: Balanced wedding photo with full detail and natural mood after editing
 **6 · PROMPT**
-Edit this wedding photograph to restore fading and minor damage in an old wedding photograph. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the vintage wedding portrait, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Balance this wedding [SCENE TYPE] photo with [HDR LEVEL] dynamic range using natural HDR tone mapping. Carefully recover detail in blown bright areas and deep crushed dark corners, expand visible texture in outfits, decor, and architecture, and keep the [MOOD TYPE] mood of the scene completely authentic. Avoid the flat over-processed HDR look, keep skin tones and faces natural, maintain realistic local contrast, and preserve the original light direction and atmosphere. Hold highlights on jewelry, silk, and polished surfaces clean, smooth, and controlled throughout. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+flat HDR look, grey washed-out tone, oversharpened texture, halo around edges, glowing windows, plastic skin, distorted architecture, oversaturation, crunchy local contrast, banding, watermark, text overlay, cartoon depth, 3D render flatness, changed mood, crushed blacks
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- Adobe Firefly — Recommended; Photo mode tone mapping recovers range naturally.
+- ChatGPT Images — Recommended; balanced recovery keeps mood authentic and clean.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4 expands range.
+- Leonardo — Suitable; Canvas enhancement lifts shadow detail well.
+- Flux — Limited; tone expansion can flatten local contrast quickly.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: fading, scratches and dust reduce clarity in a cherished print.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the photo at highest resolution in RAW or flat profile.
+Step 2: Upload into img2img or tone mapping mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = restore fading and minor damage in an old wedding photograph / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = original faces, period clothing, grain, tonal character and composition / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = faithful restored detail without modernising the era / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [SCENE TYPE] = indoor mandap / outdoor lawn / window-lit corridor
+  -> [HDR LEVEL] = moderate range / wide range / extreme mixed light
+  -> [MOOD TYPE] = warm festive / bright airy / dramatic evening
+Step 5: Generate 3-4 variations and compare highlight recovery at 100% zoom.
+Step 6: Refine with the negative prompt if the image looks flat.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Balanced full-range detail
+→ Authentic natural mood kept
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Avoid the crunchy HDR look
+• Keep local contrast realistic
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side raw photo with blown highlights and dark corners, right side balanced HDR result, slate blue background with gold divider, technical text overlay, premium HDR aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, HD Enhance, Color Grading, wedding-editing, hd-enhance
 **12 · PERMALINK**
-wedding-vintage-family-photo-restoration
-
+wedding-photo-hdr-enhancement-and-tone-mapping-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to restore fading and minor damage in an old wedding photograph; preserve natural detail for polished, album-ready results.
-
+AI wedding HDR enhancement prompt that balances tone mapping in photos with wide dynamic range while keeping texture and mood natural.
 
 ---
 
 ## Prompt #46
 
 **1 · POST TITLE**
-Wedding Album Batch Colour Consistency Prompt
-
+Wedding Photo Background Crowd Blur Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you match one wedding frame to a chosen album reference grade, while protecting each image's exposure, skin tone, gown white and venue ambience. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Crowds behind the couple can steal focus from the moment. This prompt softens distracting background guests with natural depth blur while keeping faces and outfits sharp. The happy couple becomes the clear and shining focus of a beautifully composed, romantic frame.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing a selected frame has a different white balance and contrast from the gallery; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the selected couple portrait and reference frame clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding photo of the couple at a [VENUE TYPE] venue with [CROWD LEVEL] crowd behind them, distracting sharp faces in background, busy scene, flat depth, needing a soft [BLUR STYLE] look, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing match one wedding frame to a chosen album reference grade with natural…
-
+Wedding background crowd blur before and after AI edit, soft blurred guests with sharp couple, depth photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: A selected frame has a different white balance and contrast from the gallery in an…
-After Image Alt: After wedding photo: Consistent album colour while preserving each frame's light while preserving each…
-
+Before Image Alt: Busy wedding photo with distracting sharp crowd faces behind the couple before editing
+After Image Alt: Focused wedding photo with softly blurred crowd and sharp couple after editing
 **6 · PROMPT**
-Edit this wedding photograph to match one wedding frame to a chosen album reference grade. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the selected couple portrait and reference frame, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Soften the background crowd in this wedding photo taken at a [VENUE TYPE] venue with [CROWD LEVEL] guests behind the couple. Apply a natural [BLUR STYLE] blur to the background people and scene so they recede softly while the couple stays razor-sharp with real skin, hair, and fabric detail. Build believable depth falloff consistent with the lens, keep background colors and light shapes readable but gentle, and avoid any cutout or mask edges around the couple. Preserve the venue atmosphere and the moment's honesty. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+cutout mask edges, smeared couple outlines, fake uniform blur, painted background, distorted guest faces, floating heads, halo around couple, mushy background colors, banding, watermark, text overlay, cartoon blur, 3D render depth, warped architecture, unnaturally frozen crowd
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; depth blur keeps couple edges clean and natural.
+- Adobe Firefly — Recommended; Photo mode blur effects create believable falloff.
+- Leonardo — Suitable; Canvas masking blur separates depth precisely.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders soft depth smoothly.
+- Stable Diffusion — Limited; background blur can bleed onto subject edges.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: a selected frame has a different white balance and contrast from the gallery.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the photo at highest resolution with the crowd fully visible.
+Step 2: Mask the background, paste this prompt into blur or Generative Edit mode.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = match one wedding frame to a chosen album reference grade / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = each image's exposure, skin tone, gown white and venue ambience / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = consistent album colour while preserving each frame's light / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [VENUE TYPE] = banquet hall / open lawn / temple courtyard
+  -> [CROWD LEVEL] = few scattered guests / medium gathering / dense baraat crowd
+  -> [BLUR STYLE] = creamy bokeh / soft lens blur / gentle motion fade
+Step 5: Generate 3-4 variations and compare edge blending at 100% zoom.
+Step 6: Refine with the negative prompt if edges look cut out.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Soft natural crowd blur
+→ Razor-sharp couple focus
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Match blur to lens depth
+• Keep couple edges fully clean
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side busy raw photo with sharp crowd behind, right side soft blurred crowd with sharp couple, teal background with gold divider, depth text overlay, premium portrait aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Background Removal, Portrait Editing, wedding-editing, background-clean
 **12 · PERMALINK**
-wedding-album-batch-colour-consistency
-
+wedding-photo-background-crowd-blur-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to match one wedding frame to a chosen album reference grade; preserve natural detail for polished, album-ready results.
-
+AI wedding background crowd blur prompt that softens distracting guests behind couples while keeping faces and outfits sharp and clean.
 
 ---
 
 ## Prompt #47
 
 **1 · POST TITLE**
-Wedding Print Soft Proof and Detail Preparation Prompt
-
+Tilak Ceremony Photo Detail Enhancement Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you prepare a wedding image for print with balanced tones and detail, while protecting skin colour, gown texture, black suit detail and safe margins. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Tilak ceremonies hold sacred blessings and heartfelt emotions in small, meaningful details. This prompt sharpens forehead markings and ritual elements while keeping skin texture and traditional colors true. The final ceremony photos look deeply respectful, wonderfully crisp, naturally detailed, and beautifully timeless.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing screen-bright highlights and deep shadows risk losing print detail; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the final album photograph clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Tilak ceremony close-up with [TILAK TYPE] tilak on [FACE DETAIL] face under [LIGHT MOOD] light, smudged markings, dull ritual colors, soft focus on forehead, noisy shadows, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing prepare a wedding image for print with balanced tones and detail with natural…
-
+Tilak ceremony detail enhancement before and after AI edit, sharp sacred markings with natural skin, ritual photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Screen-bright highlights and deep shadows risk losing print detail in an authentic…
-After Image Alt: After wedding photo: Print-friendly contrast with controlled whites and readable shadows while preserving…
-
+Before Image Alt: Tilak ceremony close-up with smudged markings and dull ritual colors before editing
+After Image Alt: Crisp tilak ceremony close-up with sharp sacred details and natural skin after editing
 **6 · PROMPT**
-Edit this wedding photograph to prepare a wedding image for print with balanced tones and detail. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the final album photograph, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Carefully enhance this tilak ceremony close-up featuring a [TILAK TYPE] tilak on a [FACE DETAIL] face under [LIGHT MOOD] light. Sharpen the sacred forehead markings and ritual elements without redrawing their shape, restore rich authentic natural color to the tilak paste and ritual items, and keep the skin texture, pores, and fine facial hair natural and detailed. Clean noisy shadows gently with smooth transitions, keep the eyes and expression respectful and untouched, and maintain the warm ceremonial atmosphere and emotion of the moment fully. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+redrawn ritual marks, neon paste color, plastic skin, blurred pores, changed expression, distorted face, oversharpened edges, lost ceremonial warmth, halos, banding, watermark, text overlay, cartoon ritual, 3D render skin, fake sandalwood texture, altered jewelry
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; detail enhancement keeps ritual markings shape-faithful.
+- Adobe Firefly — Recommended; Photo mode cleanup preserves skin texture naturally.
+- Leonardo — Suitable; Canvas inpainting sharpens smudged marks well.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders paste texture honestly.
+- Stable Diffusion — Limited; fine ritual details can distort at higher denoise.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: screen-bright highlights and deep shadows risk losing print detail.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the ceremony close-up at highest resolution around the forehead.
+Step 2: Upload into img2img or detail enhancement mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = prepare a wedding image for print with balanced tones and detail / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = skin colour, gown texture, black suit detail and safe margins / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = print-friendly contrast with controlled whites and readable shadows / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [TILAK TYPE] = sandalwood tilak / kumkum tilak / rice and turmeric mark
+  -> [FACE DETAIL] = groom receiving / elder blessing / father-son moment
+  -> [LIGHT MOOD] = warm tungsten glow / soft morning light / mixed hall lighting
+Step 5: Generate 3-4 variations and compare marking accuracy at 100% zoom.
+Step 6: Refine with the negative prompt if marks look redrawn.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Sharp authentic ritual details
+→ Natural respectful skin texture
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Never alter ritual mark shapes
+• Keep ceremonial warmth intact
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side smudged raw tilak ceremony close-up, right side crisp sharp ritual detail result, deep saffron background with gold divider, traditional text overlay, premium ritual editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Photo Retouch, Face Cleanup, wedding-editing, before-after
 **12 · PERMALINK**
-wedding-print-soft-proof-and-detail-preparation
-
+tilak-ceremony-photo-detail-enhancement-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to prepare a wedding image for print with balanced tones and; preserve natural detail for polished, album-ready results.
-
+AI tilak ceremony photo enhancement prompt that sharpens sacred forehead details while keeping skin texture and traditional colors true.
 
 ---
 
 ## Prompt #48
 
 **1 · POST TITLE**
-Wedding Couple Portrait Fine Grain and Film Finish Prompt
-
+Wedding Photo Print-Ready Export Enhancement Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you add restrained film character without degrading fine detail, while protecting eyes, lace, skin texture, tonal separation and original colours. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Professional album printing always demands much more than a simple beautiful screen image. This prompt prepares wedding photos for album printing with sharp detail and accurate print color. Every exported file looks beautifully crisp, clean, color-accurate, and truly press-quality from edge to edge.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing digital sharpness and sterile tones feel disconnected from the wedding story; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the final couple portrait clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding [SHOT TYPE] photo prepared for [PRINT SIZE] print with [FINISH TYPE] finish, soft screen-only sharpness, dull print color, banding in gradients, slight noise, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing add restrained film character without degrading fine detail with natural…
-
+Wedding print-ready enhancement before and after AI edit, sharp press-quality detail with accurate color, album photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Digital sharpness and sterile tones feel disconnected from the wedding story in an…
-After Image Alt: After wedding photo: Subtle fine grain, smooth highlight roll-off and timeless warmth while preserving…
-
+Before Image Alt: Soft wedding photo with dull print color and banding before print preparation
+After Image Alt: Sharp press-quality wedding photo with accurate print color after enhancement
 **6 · PROMPT**
-Edit this wedding photograph to add restrained film character without degrading fine detail. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the final couple portrait, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Prepare this wedding [SHOT TYPE] photo for [PRINT SIZE] album printing with a [FINISH TYPE] finish. Enhance fine detail and micro-contrast for press sharpness, correct color for accurate print reproduction with clean gradients and no banding, and control noise so large prints stay smooth and crisp. Keep skin texture, fabric weave, and jewelry detail natural at close inspection, carefully balance the overall tone for smooth paper rendering, and preserve the original mood, depth, and color intent exactly. Export cleanly at print resolution without oversharpening artifacts. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+oversharpened halos, crushed print blacks, color shift on paper, banding in skies, noisy large prints, plastic skin, blurred fine detail, oversaturated print color, clipped highlights, moire patterns, watermark, text overlay, cartoon crispness, 3D render flatness, jagged edges, posterized gradients
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- Adobe Firefly — Recommended; Photo mode finishing delivers accurate print color.
+- ChatGPT Images — Recommended; print preparation keeps detail natural and clean.
+- Leonardo — Suitable; Canvas upscaling sharpens print detail predictably.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4 holds texture.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders smooth clean gradients.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: digital sharpness and sterile tones feel disconnected from the wedding story.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the photo at highest resolution from the original file.
+Step 2: Upload into img2img or print preparation mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = add restrained film character without degrading fine detail / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = eyes, lace, skin texture, tonal separation and original colours / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = subtle fine grain, smooth highlight roll-off and timeless warmth / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [PRINT SIZE] = 12x36 album spread / 8x10 portrait print / 12x18 wall frame
+  -> [FINISH TYPE] = glossy premium / matte fine-art / lustre classic
+  -> [SHOT TYPE] = couple portrait / family group / ceremony wide shot
+Step 5: Generate 3-4 variations and compare detail at print zoom.
+Step 6: Refine with the negative prompt if sharpening looks harsh.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Press-quality sharp detail
+→ Accurate print color reproduction
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Soft-proof for paper type
+• Avoid oversharpening at export
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side soft raw photo for print, right side sharp press-quality result, white background with charcoal divider, print text overlay, premium export aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, HD Enhance, Photo Cleaning, wedding-editing, hd-enhance
 **12 · PERMALINK**
-wedding-couple-portrait-fine-grain-and-film-finish
-
+wedding-photo-print-ready-export-enhancement-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to add restrained film character without degrading fine detail; preserve natural detail for polished, album-ready results.
-
+AI wedding photo print-ready enhancement prompt that prepares images for album printing with sharp detail and accurate print color.
 
 ---
 
 ## Prompt #49
 
 **1 · POST TITLE**
-Wedding Editorial Portrait Background Cleanup Prompt
-
+Wedding Couple Candid Emotion Enhancement Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you remove small set distractions for an editorial-quality portrait, while protecting hair, clothing edges, venue lines and natural contact shadows. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Candid wedding moments carry the truest emotions of the day. This prompt brings out natural joy and warmth in candid frames while keeping faces honest and real. Every single tear, warm laugh, and quiet glance feels vivid, honest, and beautifully preserved forever.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing visible stands, cords and scattered items break the polished frame; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the portrait background clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding candid [SHOT TYPE] of [EMOTION TYPE] emotion with dull flat colors, weak contrast, muted expressions, flat lighting, lifeless tone, needing a [COLOR MOOD] color mood, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing remove small set distractions for an editorial-quality portrait with natural…
-
+Wedding candid emotion enhancement before and after AI edit, vivid natural joy with real faces, candid photo result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Visible stands, cords and scattered items break the polished frame in an authentic…
-After Image Alt: After wedding photo: Clean editorial backdrop with seamless realistic repairs while preserving hair,…
-
+Before Image Alt: Flat wedding candid with dull colors and muted emotional tone before editing
+After Image Alt: Vivid wedding candid with warm emotion and natural honest faces after editing
 **6 · PROMPT**
-Edit this wedding photograph to remove small set distractions for an editorial-quality portrait. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the portrait background, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Enhance the emotional impact of this wedding candid [SHOT TYPE] capturing [EMOTION TYPE] emotion. Enrich the frame with a warm [COLOR MOOD] color mood, build gentle contrast and depth so the moment feels vivid, and bring out the natural expression and warmth in every face without altering features. Keep skin texture, tears, pores, and fine detail honest and real, sharpen eyes subtly, keep outfit colors true, and clean dull noisy shadow areas gently and smoothly. Preserve the raw authenticity of the spontaneous moment completely. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+changed expressions, distorted faces, plastic skin, blurred pores, oversaturated warmth, fake tears, altered body language, crushed shadows, halos, banding, watermark, text overlay, cartoon emotion, 3D render faces, staged look, flattened candid feel
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; emotion enhancement keeps expressions honest and vivid.
+- Adobe Firefly — Recommended; Photo mode color tools add warmth naturally.
+- Flux — Suitable; Flux.1-dev guidance 3.5 renders expressive detail richly.
+- Leonardo — Suitable; Canvas enhancement lifts contrast without distortion.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: visible stands, cords and scattered items break the polished frame.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the candid photo at highest resolution untouched.
+Step 2: Upload into img2img or enhancement mode, keep strength very low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = remove small set distractions for an editorial-quality portrait / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = hair, clothing edges, venue lines and natural contact shadows / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = clean editorial backdrop with seamless realistic repairs / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [SHOT TYPE] = wedding vow moment / bidaai farewell / first look reaction
+  -> [EMOTION TYPE] = joyful tears / heartfelt laughter / quiet emotional glance
+  -> [COLOR MOOD] = warm nostalgic / soft romantic / rich cinematic
+Step 5: Generate 3-4 variations and compare expressions at 100% zoom.
+Step 6: Refine with the negative prompt if faces drift.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Vivid natural emotional warmth
+→ Honest preserved expressions
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Never alter body language
+• Keep tears and texture real
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side flat dull raw candid photo, right side vivid emotional warm result, warm sepia background with gold divider, emotional text overlay, premium candid editing aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Photo Retouch, Color Grading, wedding-editing, before-after
 **12 · PERMALINK**
-wedding-editorial-portrait-background-cleanup
-
+wedding-couple-candid-emotion-enhancement-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to remove small set distractions for an editorial-quality; preserve natural detail for polished, album-ready results.
-
+AI wedding candid emotion enhancement prompt that brings out natural joy and tears in photos while keeping faces honest and real.
 
 ---
 
 ## Prompt #50
 
 **1 · POST TITLE**
-Wedding Family Group Exposure and Colour Harmony Prompt
-
+Wedding Photo Oily Shine and Sweat Cleanup Editing Prompt
 **2 · INTRODUCTION**
-Wedding photos deserve edits that enhance, not rewrite, the moment. This guide helps you harmonise a large family photograph for a cohesive album spread, while protecting every person's face, traditional clothing, age and natural complexion. Adapt the editable choices to your source, then review the result at full size before adding it to an album or print.
-
+Long wedding days leave oily shine and sweat on faces under heavy lights. This prompt removes shine and glare while keeping real skin texture and tone natural. The final portraits look wonderfully fresh, softly matte, natural, and beautifully camera-ready for the album.
 **3 · BEFORE IMAGE PROMPT**
-Unedited wedding photograph showing uneven shade and flash cause varied brightness and unwanted colour casts; uneven natural or venue light, visible tonal flaws and a realistic event background. Frame the complete wedding family group clearly, with camera perspective and original details intact. Aspect Ratio: 3:2. Photorealistic raw capture, not a finished edit. Customize for [EDIT TARGET], [DETAIL TO PROTECT] and [FINISHING LOOK].
-
+Wedding [SUBJECT TYPE] portrait under [LIGHTING TYPE] light with [SHINE AREA] oily shine and sweat glare, hot forehead highlights, sticky skin texture look, harsh reflection, raw unedited wedding photograph, photorealistic, Aspect Ratio: 3:2
 **4 · ALT TEXT - THUMBNAIL IMAGE**
-Wedding photo before and after edit showing harmonise a large family photograph for a cohesive album spread with natural…
-
+Wedding oily shine and sweat cleanup before and after AI edit, matte natural skin with pores kept, portrait editing result
 **5 · ALT TEXT - BEFORE / AFTER IMAGES**
-Before Image Alt: Before wedding photo: Uneven shade and flash cause varied brightness and unwanted colour casts in an…
-After Image Alt: After wedding photo: Balanced group exposure with detailed clothing and authentic faces while preserving…
-
+Before Image Alt: Wedding portrait with oily shine and sweat glare under heavy lights before editing
+After Image Alt: Fresh matte wedding portrait with natural skin texture after editing
 **6 · PROMPT**
-Edit this wedding photograph to harmonise a large family photograph for a cohesive album spread. Treat the source as the factual reference: do not replace people, reconstruct identities or invent details that are absent. Begin by assessing exposure, white balance, local contrast and the direction of available light; correct the visible issue in small, masked passes rather than applying a global effect blindly. Apply [EDIT TARGET] selectively to the complete wedding family group, then protect [DETAIL TO PROTECT] at every boundary. Preserve real skin texture, facial proportions, expressions, hair strands, hands, clothing construction, jewellery, venue geometry and the original camera perspective. Use [FINISHING LOOK] as a restrained finishing direction, not a reason to recolour every object. Retain believable highlights and shadow information, keep whites textured and blacks dimensional, and make repairs follow surrounding grain, focus and light. Compare the result against the untouched source at 100 percent and reduce any edit that looks synthetic. Maintain the original crop unless a deliberate print crop is requested. Deliver balanced exposure, clean colour, sharp authentic details and photorealistic natural texture, seamless editing at the highest practical resolution supported by selected AI tool.
-
+Clean the oily shine and sweat glare from this wedding [SUBJECT TYPE] portrait shot under [LIGHTING TYPE] light with [SHINE AREA] shine hotspots. Reduce the greasy highlights on the forehead, nose, cheeks, and neck while preserving real pores, fine lines, and natural skin texture completely. Rebuild a soft matte skin finish that looks naturally fresh and camera-ready, keep makeup and its color accuracy intact, and balance the light so the face reads evenly without harsh reflections. Keep hair, jewelry, makeup details, and outfits completely untouched. Deliver seamless editing at the highest practical resolution supported by selected AI tool and photorealistic natural texture.
 **7 · NEGATIVE PROMPT**
-plastic skin, waxy smoothing, blurred pores, altered identity, changed face shape, invented facial detail, altered expression, extra fingers, fused hands, distorted rings, duplicated jewellery, fake lace, painted fabric, changed garment design, clipped gown whites, crushed suit blacks, oversaturated colours, harsh halos, banding, patchy cloned textures, cutout edges, mismatched shadows, artificial bokeh, excessive grain, sharpening artifacts, bent architecture, random objects, watermark, text overlay, collage, illustration, CGI appearance
-
+plastic matte skin, waxy over-smoothed face, blurred pores, airbrushed doll look, dried-out skin texture, changed makeup color, flat shadowless face, distorted features, halos, banding, watermark, text overlay, cartoon skin, 3D render face, unnatural grey cast, over-darkened highlights
 **8 · COMPATIBLE AI TOOLS**
-- ChatGPT Images — Suitable; instruction-led edits can work well, but inspect identity and exact detail carefully.
-- Adobe Firefly — Suitable; use Generative Edit selectively and verify preserved source details.
-- Leonardo — Suitable; use low-strength Canvas inpainting for local changes.
-- Flux — Suitable; useful for guided edits, but check whether it re-renders surrounding details.
-- Midjourney — Limited; may restyle the full frame rather than preserve exact wedding-photo details.
-- Stable Diffusion — Suitable; masked img2img at low denoise offers control, with careful identity review.
-
+- ChatGPT Images — Recommended; shine removal keeps pore texture fully believable.
+- Adobe Firefly — Recommended; Photo mode cleanup mattifies skin naturally.
+- Leonardo — Suitable; Canvas inpainting handles highlight hotspots well.
+- Flux — Suitable; Flux.1-dev guidance 3.5 preserves skin detail honestly.
+- Stable Diffusion — Suitable; img2img CFG 7-8 denoise 0.3-0.4.
 **9 · HOW TO USE THIS PROMPT**
-Step 1: Start with the original full-resolution file, duplicate it, and note the issue to fix: uneven shade and flash cause varied brightness and unwanted colour casts.
-Step 2: Upload the image to an image-edit or masked inpainting workflow; select only the area needing change and keep strength low.
-Step 3: Preserve the source crop and perspective; use a 3:2 landscape frame when the original composition supports it.
+Step 1: Export the portrait at highest resolution, crop to face and neck.
+Step 2: Upload into img2img or shine cleanup mode, keep strength low.
+Step 3: Frame everything at 3:2 landscape.
 Step 4: Customize these variables:
-  -> [EDIT TARGET] = harmonise a large family photograph for a cohesive album spread / subtle local correction / stronger but natural correction
-  -> [DETAIL TO PROTECT] = every person's face, traditional clothing, age and natural complexion / faces and hands / clothing and venue details
-  -> [FINISHING LOOK] = balanced group exposure with detailed clothing and authentic faces / true-to-colour documentary / soft neutral album finish
-Step 5: Generate 3-4 variations, compare against the untouched source at 100% zoom, and check edges, skin, fabric and hands.
-Step 6: Refine only failed areas with the negative prompt, then export a full-resolution master and a separate print-sized copy.
+  -> [SUBJECT TYPE] = bride close-up / groom close-up / couple portrait
+  -> [LIGHTING TYPE] = hot stage lighting / direct flash / warm tungsten hall
+  -> [SHINE AREA] = forehead and nose / full T-zone / cheeks and neck
+Step 5: Generate 3-4 variations and compare pores at 100% zoom.
+Step 6: Refine with the negative prompt if skin looks waxy.
 
 **Expected Output:**
-→ A polished wedding photograph with the specified issue corrected
-→ Realistic skin, fabric and scene detail retained
+→ Fresh matte natural skin
+→ Preserved pores and texture
 
 **Tips & Variations:**
-• Keep the edit local and subtle; preserve candid emotion and the couple's real appearance.
-• For a documentary result, choose true-to-colour finishing; for an album spread, match the established gallery grade.
-• Check gown whites and suit shadows on a calibrated display before print.
+• Keep makeup color accurate
+• Soften shine without flattening
 
 Tool-specific tips:
-• ChatGPT Images: Upload the original and state which areas must remain unchanged.
-• Adobe Firefly: Use Generative Edit on a tight selection; inspect fill boundaries.
-• Stable Diffusion: Mask the target; try img2img denoise 0.25-0.40 and review identity.
-• Midjourney: Use image reference cautiously; expect stylistic variation rather than exact retouching.
-• Flux: Use precise local instructions and inspect untouched regions for drift.
-• Leonardo: Use Canvas inpainting at low strength and refine the mask edges.
-
+• ChatGPT Images: Upload reference + photorealistic high detail
+• Adobe Firefly: Photo content type subtle strength
+• Stable Diffusion: img2img CFG 7-8 denoise 0.3-0.5
+• Midjourney: --ar 3:2 --v 6.0 --style raw
+• Flux: Flux.1-dev guidance 3.5
+• Leonardo: Canvas inpainting low strength
 **10 · THUMBNAIL IMAGE GENERATOR PROMPT**
-Create a premium 1200x630 wedding-edit comparison thumbnail, clean cinematic editorial design, elegant ivory and muted gold palette, readable uncluttered layout, subtle central divider, no extra people, preserve image identity and details, FIRST attached image = BEFORE, SECOND attached image = AFTER. Add small title text: Wedding Photo Edit; no other text.
-
+Split-screen 1200x630 wedding editing thumbnail, left side oily shiny raw portrait, right side fresh matte natural skin result, dark charcoal background with rose gold divider, beauty text overlay, premium skin cleanup aesthetic, FIRST attached image = BEFORE and SECOND attached image = AFTER.
 **11 · LABELS (SEO)**
-Photo Editing, Wedding Edit
-
+Wedding Edit, Skin Retouch, Photo Retouch, wedding-editing, skin-retouch
 **12 · PERMALINK**
-wedding-family-group-exposure-and-colour-harmony
-
+wedding-photo-oily-shine-and-sweat-cleanup-editing-prompt
 **13 · SEARCH DESCRIPTION**
-Wedding photo edit prompt to harmonise a large family photograph for a cohesive album; preserve natural detail for polished, album-ready results.
-
+AI wedding oily shine cleanup prompt that removes sweat and glare from faces while keeping real skin texture and tone natural.
